@@ -1,0 +1,7 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:6:6:vc_init	56	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:29:6:vc_request	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:38:6:vc_enable_feedback	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:52:6:vc_arm	12	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:64:6:vc_tick_feedback	32	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:129:6:vc_tick	24	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:134:12:vc_get	40	static

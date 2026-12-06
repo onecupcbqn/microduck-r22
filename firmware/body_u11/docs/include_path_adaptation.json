@@ -1,0 +1,7 @@
+[
+  "microduck/dual_board_validation_20261111/body_firmware/core/trace_shutdown_scenarios.c",
+  "microduck/dual_board_validation_20261111/body_firmware/core/test_button_control.c",
+  "microduck/dual_board_validation_20261111/body_firmware/core/test_uv_shutdown.c",
+  "microduck/dual_board_validation_20261111/body_firmware/core/trace_bus_shutdown.c",
+  "microduck/dual_board_validation_20261111/body_firmware/core/shutdown_bus.h"
+]

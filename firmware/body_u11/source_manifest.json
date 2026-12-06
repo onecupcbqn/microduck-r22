@@ -1,0 +1,257 @@
+[
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates/boot_store.c",
+    "file": "core/boot_store.c",
+    "sha256": "e8add7251829286cab7241938263853ce3c5bb8e9ea8782733e2a41e3f320da3"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates/body_sensor.c",
+    "file": "core/body_sensor.c",
+    "sha256": "e00620364dfb088fb517567d9301976710f0c117323ef9efd71fc31f6bde8744"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates/hub.c",
+    "file": "core/hub.c",
+    "sha256": "9b7b489b13a9f7c4bb56143b10315e4fcc5722b95941131e602f50dcd3750a06"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates/boot_store.h",
+    "file": "core/boot_store.h",
+    "sha256": "6cbf37ff0be6de93ca43c3f1f99a288a4ad4839335219cd921b4268bf16bf31e"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates/hub.h",
+    "file": "core/hub.h",
+    "sha256": "b52aa23afe909b288028236a29c07109d1a8cf0a94179f6b1b375716e0393437"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates/body_sensor.h",
+    "file": "core/body_sensor.h",
+    "sha256": "ef794922c99b279d60122facfeaf0890b6c5102bb0c965c073be56530c18e67d"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/candidates/c011_pinmux.c",
+    "file": "core/c011_pinmux.c",
+    "sha256": "65ec727c7e7b89834ca3d151c4a7d67eb6e3e3d6a91ae6638dbe87c6c39bf3aa"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/candidates/lease.c",
+    "file": "core/lease.c",
+    "sha256": "7d4f5c0076f5188ac1366cbac71700a76683174947cf6b6ee3c79f2c584b171d"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/candidates/link.c",
+    "file": "core/link.c",
+    "sha256": "7cd31091cc4b06deec15a71c14b490d1c3c5473b8b3583bc83709f769b5334ed"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/candidates/link.h",
+    "file": "core/link.h",
+    "sha256": "8f873b6322c83fb9bcaab915becdc606b7a44454578b6e6f002503a9a7eadaf5"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/candidates/c011_pinmux.h",
+    "file": "core/c011_pinmux.h",
+    "sha256": "50c5cd2566369379359ea32150a8c114dfe56344e55beead7ff4628ee532269f"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/candidates/lease.h",
+    "file": "core/lease.h",
+    "sha256": "47e9fae77abca641ea10ccf1c8de02ea3448a5588189540dc16b0ae1ec3900aa"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/trace_shutdown_scenarios.c",
+    "file": "core/trace_shutdown_scenarios.c",
+    "sha256": "95ecf8be8f148deb8dc4db2ade8f0f488b6221e29c7d902786e8ad9d52a1c855"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/test_power_control.c",
+    "file": "core/test_power_control.c",
+    "sha256": "1595ac9a54e022a4fe8297b148deb88c50d2622a1483d6faddaf9ea602d14284"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/completion_pattern.c",
+    "file": "core/completion_pattern.c",
+    "sha256": "6925922b72d430b4d6903080b22de1a2fdab688d00797fd72502e9ca4a685e96"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/test_completion_pattern.c",
+    "file": "core/test_completion_pattern.c",
+    "sha256": "9cf577c667beb970be4b6e2df9c10e425e65e81fe98cdd9e768711ddc9d5a101"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.c",
+    "file": "core/power_control.c",
+    "sha256": "7c2cf9b042a1152f2044c4163615ecd008d87e56e6b9c3e91345a40ca99f9561"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.h",
+    "file": "core/power_control.h",
+    "sha256": "434976e81a3eefc32a448f2d58b8177fdd2e6418cecb9a13f5f65fb3c63e9f97"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/completion_pattern.h",
+    "file": "core/completion_pattern.h",
+    "sha256": "bb6c8a5b8183f7ce29a20e72dad56cfa901afcc60e25887f39e1d0075621a21e"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/test_final_tx.c",
+    "file": "core/test_final_tx.c",
+    "sha256": "ffab8959c5ea718cf9bab659768490c1ed19df54ca724df002e754dd059b537b"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/shutdown_bus.c",
+    "file": "core/shutdown_bus.c",
+    "sha256": "a8ef3933ae370be7ebd3a818403aa88260dc56438222a6684c88af2350969084"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/test_shutdown_bus.c",
+    "file": "core/test_shutdown_bus.c",
+    "sha256": "ff59e4c2ae1a44ab714fd39e13fdbabd59fe954ad07ef61c2f0fa3e9aa4eb73b"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/final_tx.c",
+    "file": "core/final_tx.c",
+    "sha256": "b211322b0bf74fea7e53ccd3ed91e045ffeb9bc0d0eed2b2df17eb43dfa4b7d8"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/trace_bus_shutdown.c",
+    "file": "core/trace_bus_shutdown.c",
+    "sha256": "f7509c28a3424275f5624d31c44aa76d4f6fc30a41e17e49219750c33987f59c"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/test_timed_shutdown.c",
+    "file": "core/test_timed_shutdown.c",
+    "sha256": "72921b487e270900953f5abd433ce1e6bd5eba3152c6f473d9f5df23424fb2dc"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/final_tx.h",
+    "file": "core/final_tx.h",
+    "sha256": "e0a020729149ce7752ab1dd643c8ded3ae32b13700f8c66ac61fb2583077aeed"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/shutdown_bus.h",
+    "file": "core/shutdown_bus.h",
+    "sha256": "32069db6eb8e1c83727f423e594d05abd545a28618bc377a51daa5548a300ed4"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown/uv_shutdown.c",
+    "file": "core/uv_shutdown.c",
+    "sha256": "aa6877eacdec92898677388766a985839f0b1baa44adb1f1b422e35330f3b00f"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown/test_uv_shutdown.c",
+    "file": "core/test_uv_shutdown.c",
+    "sha256": "d8ff199ebb00d39faf64b69d9225c5d24ee4662f8a5743e151c6d6d6484f4cad"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown/uv_shutdown.h",
+    "file": "core/uv_shutdown.h",
+    "sha256": "08568e801c99ecbf385ce57d4f7752c3a2f3a19e4dbf43c40484a78ee8141690"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy/test_prefab_uv.c",
+    "file": "core/test_prefab_uv.c",
+    "sha256": "338e29404acb18ee22c3312efe12159df204f3aedc15825354a9341241d95824"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy/prefab_uv.c",
+    "file": "core/prefab_uv.c",
+    "sha256": "12938c87941bf07f18a5ffb1403847a25bd8b878378a286b5a0bd6dd25c0bc06"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy/prefab_uv.h",
+    "file": "core/prefab_uv.h",
+    "sha256": "cfda341918854b7003f09b2d1e63b38978e60b9318d5afdb29eb31064a2d81d6"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control/test_button_control.c",
+    "file": "core/test_button_control.c",
+    "sha256": "9cff0658a5b3f78e7d4208995c6ae0d82a3761ce9e7f8eca6e8e89cfb4894882"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control/button_control.c",
+    "file": "core/button_control.c",
+    "sha256": "7d22a556e62629f236da597f63e12dafe8319b5413834baea3051e34f21ded67"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control/button_control.h",
+    "file": "core/button_control.h",
+    "sha256": "bd0b6c77392f24c601aadf19575f2f497811dd4a45f2ae102e0da70efc36da9c"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/voltage_control.c",
+    "file": "core/voltage_control.c",
+    "sha256": "38168f361bbc86f3b637cfa15af201e56406e437ea2198bc73e343184893211c"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/test_voltage_control.c",
+    "file": "core/test_voltage_control.c",
+    "sha256": "84a8ab9446c62bdd0d6d7d181f614f065de3b8123a9891b23ccb1561423d7cbf"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/voltage_control.h",
+    "file": "core/voltage_control.h",
+    "sha256": "084bddadc05a2e91469232a456561a447ca8f786273547ddaff67a04db7636bf"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/STMicroelectronics_LICENSE.md",
+    "file": "vendor/STMicroelectronics_LICENSE.md",
+    "sha256": "eed2371e9f6cd0bdfd7ffa3151931c7c904a14e9faa1524af34e62fa17bc135b"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/system_stm32c0xx.c",
+    "file": "vendor/system_stm32c0xx.c",
+    "sha256": "ef7b2cb68648a83b658e6d7471e862d71701e63d640468c2d2930211f6ed490e"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/startup_stm32c011xx.s",
+    "file": "vendor/startup_stm32c011xx.s",
+    "sha256": "a7a86ca405636f94680f8c69b366fb2eb6360cf6620e65db64fa43a1850d9c47"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/ARM-software_LICENSE.txt",
+    "file": "vendor/ARM-software_LICENSE.txt",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/core_cm0plus.h",
+    "file": "vendor/core_cm0plus.h",
+    "sha256": "a09fa9c6b8b21d1920bce15b98aa56182b027e9278cca0b154812bac2aea3cfa"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/cmsis_gcc.h",
+    "file": "vendor/cmsis_gcc.h",
+    "sha256": "43bfd1fe69fbbc2ca70aaf7d43cc3e20f16e0c7f66e1bdef9b51af6dc14b2617"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/stm32c0xx.h",
+    "file": "vendor/stm32c0xx.h",
+    "sha256": "c71d6090e31d69fd0b6f4008c34bee31480be7554970eb28f3c4da1a1457d4ca"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/cmsis_compiler.h",
+    "file": "vendor/cmsis_compiler.h",
+    "sha256": "b51963d271c1571ca3463654c76aa7ea50c4eac5d0a2710df10414ac64d9e0f8"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/mpu_armv7.h",
+    "file": "vendor/mpu_armv7.h",
+    "sha256": "29206b52ee02290ed6f5a5415ebd4187de802cf176d9b3cb844390d8e5571372"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/cmsis_version.h",
+    "file": "vendor/cmsis_version.h",
+    "sha256": "184c19fd3ee73632edf35a0b4d49cd48be75fbf49e6ccb19d9db05fa83bea4b3"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/system_stm32c0xx.h",
+    "file": "vendor/system_stm32c0xx.h",
+    "sha256": "d64e9f7d68d622e037bba98eabbf03b4083814dfdecd091c1beebc616b94cfa0"
+  },
+  {
+    "source": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_pause_c011_20261111/inputs/vendor/stm32c011xx.h",
+    "file": "vendor/stm32c011xx.h",
+    "sha256": "30bb4ccb5a560228684041d7968788407e12be8fdd44da4c8b2f2ead3147be3a"
+  }
+]

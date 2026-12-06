@@ -1,0 +1,256 @@
+{
+  "capture_finished_utc": "2026-11-26T15:00:52+00:00",
+  "meter": {
+    "positive": "TP2",
+    "negative": "TP1",
+    "mV_reported": 7370,
+    "timing": "Value reported before SWD readout; probes requested to stay in place."
+  },
+  "method": "Read-only independent aligned word reads; verified target UID and flash signature, ADC valid flag, advancing sequence, ADC timestamp vs live tick. Earlier block-read attempts on this turn failed freshness criteria and were discarded.",
+  "samples": 20,
+  "seq_range": [
+    55038,
+    55869
+  ],
+  "sys_mV_min_median_max": [
+    7355,
+    7370.0,
+    7392
+  ],
+  "servo_mV_min_median_max": [
+    6781,
+    6797.5,
+    6815
+  ],
+  "vdda_mV_min_median_max": [
+    3284,
+    3292.0,
+    3301
+  ],
+  "ADC_sys_median_minus_meter_mV": 0.0,
+  "boost_PA7": [
+    0
+  ],
+  "raw": [
+    {
+      "t0": 111133,
+      "t1": 111148,
+      "seq": 55038,
+      "stamp": 111137,
+      "bat": 7383,
+      "servo": 6795,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111220,
+      "t1": 111235,
+      "seq": 55081,
+      "stamp": 111223,
+      "bat": 7379,
+      "servo": 6805,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111308,
+      "t1": 111324,
+      "seq": 55124,
+      "stamp": 111313,
+      "bat": 7392,
+      "servo": 6815,
+      "vdda": 3301,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111398,
+      "t1": 111413,
+      "seq": 55169,
+      "stamp": 111402,
+      "bat": 7369,
+      "servo": 6806,
+      "vdda": 3286,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111486,
+      "t1": 111502,
+      "seq": 55212,
+      "stamp": 111490,
+      "bat": 7365,
+      "servo": 6796,
+      "vdda": 3288,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111575,
+      "t1": 111591,
+      "seq": 55256,
+      "stamp": 111579,
+      "bat": 7369,
+      "servo": 6801,
+      "vdda": 3284,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111664,
+      "t1": 111679,
+      "seq": 55300,
+      "stamp": 111668,
+      "bat": 7365,
+      "servo": 6786,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111752,
+      "t1": 111767,
+      "seq": 55343,
+      "stamp": 111755,
+      "bat": 7355,
+      "servo": 6781,
+      "vdda": 3288,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111839,
+      "t1": 111855,
+      "seq": 55387,
+      "stamp": 111843,
+      "bat": 7365,
+      "servo": 6791,
+      "vdda": 3284,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 111928,
+      "t1": 111944,
+      "seq": 55431,
+      "stamp": 111932,
+      "bat": 7369,
+      "servo": 6796,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112017,
+      "t1": 112033,
+      "seq": 55475,
+      "stamp": 112020,
+      "bat": 7370,
+      "servo": 6794,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112105,
+      "t1": 112120,
+      "seq": 55519,
+      "stamp": 112109,
+      "bat": 7384,
+      "servo": 6814,
+      "vdda": 3294,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112193,
+      "t1": 112209,
+      "seq": 55562,
+      "stamp": 112197,
+      "bat": 7379,
+      "servo": 6805,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112282,
+      "t1": 112298,
+      "seq": 55607,
+      "stamp": 112287,
+      "bat": 7374,
+      "servo": 6800,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112370,
+      "t1": 112386,
+      "seq": 55650,
+      "stamp": 112374,
+      "bat": 7379,
+      "servo": 6800,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112459,
+      "t1": 112475,
+      "seq": 55694,
+      "stamp": 112463,
+      "bat": 7360,
+      "servo": 6785,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112547,
+      "t1": 112562,
+      "seq": 55737,
+      "stamp": 112550,
+      "bat": 7370,
+      "servo": 6795,
+      "vdda": 3286,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112635,
+      "t1": 112651,
+      "seq": 55780,
+      "stamp": 112640,
+      "bat": 7379,
+      "servo": 6799,
+      "vdda": 3294,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112724,
+      "t1": 112740,
+      "seq": 55824,
+      "stamp": 112729,
+      "bat": 7365,
+      "servo": 6796,
+      "vdda": 3294,
+      "flags": 65792,
+      "en": 0
+    },
+    {
+      "t0": 112813,
+      "t1": 112828,
+      "seq": 55869,
+      "stamp": 112817,
+      "bat": 7370,
+      "servo": 6799,
+      "vdda": 3292,
+      "flags": 65792,
+      "en": 0
+    }
+  ]
+}

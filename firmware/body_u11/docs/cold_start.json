@@ -1,0 +1,93 @@
+[
+  {
+    "image": "BENCH",
+    "flash_kb": 16,
+    "fixture_bat": false,
+    "fixture_journal": false,
+    "adc_select": [
+      1,
+      2,
+      4,
+      64,
+      1024
+    ],
+    "diag": 0,
+    "drive_writes": []
+  },
+  {
+    "image": "BENCH",
+    "flash_kb": 32,
+    "fixture_bat": false,
+    "fixture_journal": false,
+    "adc_select": [],
+    "diag": 1,
+    "drive_writes": []
+  },
+  {
+    "image": "UNQUALIFIED",
+    "flash_kb": 16,
+    "fixture_bat": false,
+    "fixture_journal": false,
+    "adc_select": [
+      1,
+      2,
+      4,
+      64,
+      1024
+    ],
+    "diag": 512,
+    "drive_writes": []
+  },
+  {
+    "image": "UNQUALIFIED",
+    "flash_kb": 32,
+    "fixture_bat": false,
+    "fixture_journal": false,
+    "adc_select": [],
+    "diag": 1,
+    "drive_writes": []
+  },
+  {
+    "image": "UNQUALIFIED",
+    "flash_kb": 16,
+    "fixture_bat": true,
+    "fixture_journal": false,
+    "adc_select": [
+      1,
+      2,
+      4,
+      64,
+      1024
+    ],
+    "diag": 257,
+    "drive_writes": []
+  },
+  {
+    "image": "UNQUALIFIED",
+    "flash_kb": 16,
+    "fixture_bat": true,
+    "fixture_journal": true,
+    "adc_select": [
+      1,
+      2,
+      4,
+      64,
+      1024
+    ],
+    "diag": 0,
+    "drive_writes": [
+      [
+        134230032,
+        0
+      ],
+      [
+        134230036,
+        0
+      ],
+      [
+        1073821696,
+        301
+      ]
+    ]
+  }
+]

@@ -1,0 +1,1553 @@
+{
+  "checks": [
+    {
+      "name": "real debounced short press ->15 MCU stops -> paused host, common rail retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no host motion is sent after pause stop set completes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "paused robot resumes full IMU/battery telemetry after event receipt",
+      "passed": true,
+      "detail": {
+        "imu_age": 10.000000000000004,
+        "adc_age": 5.000000000000028
+      }
+    },
+    {
+      "name": "second short press resumes after prior stop without a redundant15-stop burst",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "resume does not replay queued or coalesced old targets",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "only newly submitted targets are sent after resume",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "every pause has a new event and its own15-stop set",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "real2s long press during pause -> shutdown stop event -> one injected OS job/ACK",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pause+resume before next grant still stops and clears old targets even though current state is RUNNING",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unqualified pause remains blocked after resume; no fictitious physical stop",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all missing native ACKs report failed masks and zero/invalid elapsed, resume remains inhibited",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duplicate stop report does not erase fresh post-resume target",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lost event report is resent until receipt; no repeated stop burst and telemetry recovers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "missing body response inhibits motion even when transport late-window qualification is true",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "validated body recovery clears loss state and replays no queued targets",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "UV preempts in-progress pause stops without duplicating15 frames; shutdown still meets20ms",
+      "passed": true,
+      "detail": {
+        "pending": 105500,
+        "received": 109300
+      }
+    },
+    {
+      "name": "previous boot receipt is ignored rather than blocking reboot discovery",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "event counter exhaustion latches fault instead of wrapping to a reused pause identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pause event -> all15 stops -> host inhibition across all160 model phases",
+      "passed": true,
+      "detail": {
+        "cases": 160,
+        "max_us": 17400
+      }
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "phase_sweep": [
+    {
+      "delay_us": 100,
+      "phase_us": 0,
+      "latency_us": 5300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 100,
+      "latency_us": 5200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 200,
+      "latency_us": 5100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 300,
+      "latency_us": 5000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 400,
+      "latency_us": 12900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 500,
+      "latency_us": 12800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 600,
+      "latency_us": 12700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 700,
+      "latency_us": 12600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 800,
+      "latency_us": 12500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 900,
+      "latency_us": 12400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1000,
+      "latency_us": 12300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1100,
+      "latency_us": 12200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1200,
+      "latency_us": 12100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1300,
+      "latency_us": 12000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1400,
+      "latency_us": 11900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1500,
+      "latency_us": 11800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1600,
+      "latency_us": 11700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1700,
+      "latency_us": 11600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1800,
+      "latency_us": 11500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1900,
+      "latency_us": 11400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2000,
+      "latency_us": 11300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2100,
+      "latency_us": 11200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2200,
+      "latency_us": 11100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2300,
+      "latency_us": 11000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2400,
+      "latency_us": 10900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2500,
+      "latency_us": 10800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2600,
+      "latency_us": 10700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2700,
+      "latency_us": 10600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2800,
+      "latency_us": 10500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2900,
+      "latency_us": 10400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3000,
+      "latency_us": 10300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3100,
+      "latency_us": 10200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3200,
+      "latency_us": 10100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3300,
+      "latency_us": 10000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3400,
+      "latency_us": 9900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3500,
+      "latency_us": 9800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3600,
+      "latency_us": 9700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3700,
+      "latency_us": 9600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3800,
+      "latency_us": 9500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3900,
+      "latency_us": 9400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4000,
+      "latency_us": 9300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4100,
+      "latency_us": 9200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4200,
+      "latency_us": 9100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4300,
+      "latency_us": 9000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4400,
+      "latency_us": 8900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4500,
+      "latency_us": 8800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4600,
+      "latency_us": 8700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4700,
+      "latency_us": 8600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4800,
+      "latency_us": 8500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4900,
+      "latency_us": 8400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5000,
+      "latency_us": 8300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5100,
+      "latency_us": 8200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5200,
+      "latency_us": 8100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5300,
+      "latency_us": 8000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5400,
+      "latency_us": 7900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5500,
+      "latency_us": 7800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5600,
+      "latency_us": 7700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5700,
+      "latency_us": 7600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5800,
+      "latency_us": 7500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5900,
+      "latency_us": 7400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6000,
+      "latency_us": 7300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6100,
+      "latency_us": 7200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6200,
+      "latency_us": 7100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6300,
+      "latency_us": 7000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6400,
+      "latency_us": 6900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6500,
+      "latency_us": 6800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6600,
+      "latency_us": 6700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6700,
+      "latency_us": 6600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6800,
+      "latency_us": 6500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6900,
+      "latency_us": 6400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7000,
+      "latency_us": 6300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7100,
+      "latency_us": 6200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7200,
+      "latency_us": 6100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7300,
+      "latency_us": 6000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7400,
+      "latency_us": 5900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7500,
+      "latency_us": 5800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7600,
+      "latency_us": 5700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7700,
+      "latency_us": 5600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7800,
+      "latency_us": 5500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7900,
+      "latency_us": 5400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 0,
+      "latency_us": 9800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 100,
+      "latency_us": 9700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 200,
+      "latency_us": 9600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 300,
+      "latency_us": 9500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 400,
+      "latency_us": 17400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 500,
+      "latency_us": 17300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 600,
+      "latency_us": 17200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 700,
+      "latency_us": 17100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 800,
+      "latency_us": 17000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 900,
+      "latency_us": 16900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1000,
+      "latency_us": 16800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1100,
+      "latency_us": 16700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1200,
+      "latency_us": 16600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1300,
+      "latency_us": 16500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1400,
+      "latency_us": 16400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1500,
+      "latency_us": 16300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1600,
+      "latency_us": 16200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1700,
+      "latency_us": 16100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1800,
+      "latency_us": 16000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1900,
+      "latency_us": 15900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2000,
+      "latency_us": 15800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2100,
+      "latency_us": 15700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2200,
+      "latency_us": 15600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2300,
+      "latency_us": 15500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2400,
+      "latency_us": 15400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2500,
+      "latency_us": 15300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2600,
+      "latency_us": 15200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2700,
+      "latency_us": 15100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2800,
+      "latency_us": 15000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2900,
+      "latency_us": 14900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3000,
+      "latency_us": 14800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3100,
+      "latency_us": 14700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3200,
+      "latency_us": 14600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3300,
+      "latency_us": 14500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3400,
+      "latency_us": 14400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3500,
+      "latency_us": 14300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3600,
+      "latency_us": 14200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3700,
+      "latency_us": 14100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3800,
+      "latency_us": 14000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3900,
+      "latency_us": 13900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4000,
+      "latency_us": 13800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4100,
+      "latency_us": 13700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4200,
+      "latency_us": 13600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4300,
+      "latency_us": 13500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4400,
+      "latency_us": 13400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4500,
+      "latency_us": 13300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4600,
+      "latency_us": 13200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4700,
+      "latency_us": 13100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4800,
+      "latency_us": 13000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4900,
+      "latency_us": 12900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5000,
+      "latency_us": 12800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5100,
+      "latency_us": 12700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5200,
+      "latency_us": 12600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5300,
+      "latency_us": 12500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5400,
+      "latency_us": 12400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5500,
+      "latency_us": 12300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5600,
+      "latency_us": 12200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5700,
+      "latency_us": 12100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5800,
+      "latency_us": 12000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5900,
+      "latency_us": 11900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6000,
+      "latency_us": 11800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6100,
+      "latency_us": 11700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6200,
+      "latency_us": 11600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6300,
+      "latency_us": 11500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6400,
+      "latency_us": 11400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6500,
+      "latency_us": 11300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6600,
+      "latency_us": 11200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6700,
+      "latency_us": 11100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6800,
+      "latency_us": 11000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6900,
+      "latency_us": 10900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7000,
+      "latency_us": 10900,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7100,
+      "latency_us": 10800,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7200,
+      "latency_us": 10700,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7300,
+      "latency_us": 10600,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7400,
+      "latency_us": 10500,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7500,
+      "latency_us": 10400,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7600,
+      "latency_us": 10300,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7700,
+      "latency_us": 10200,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7800,
+      "latency_us": 10100,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7900,
+      "latency_us": 10000,
+      "stops": 15,
+      "event": 1,
+      "paused": true,
+      "collisions": 0
+    }
+  ],
+  "scope": "Original debounced key/UV C, native stop lease code and actual UBTECH constructor, modeled timings/ADC/IRQs. No physical motion/torque, target scheduling or real OS action. Full-system pass remains false."
+}

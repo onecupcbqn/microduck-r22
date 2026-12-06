@@ -1,0 +1,4 @@
+﻿板,独立工程位号,历史拼板位号_仅对照,PCB原生标值,PCB原生封装,面,单板不装数量,两套不装数量,处置
+身体板,F5,F5,2.5A FAST,Body_R22C_Actual:FP_F5,Bottom,1,2,DNP，保留焊盘，不购买不补焊
+身体板,FB1,FB1,LOW_DCR_2A,Body_R22C_Actual:FP_FB1,Top,1,2,DNP，保留焊盘，不购买不补焊
+身体板,R37,R37,0,Body_R22C_Actual:FP_R37,Bottom,1,2,DNP，保留焊盘，不购买不补焊

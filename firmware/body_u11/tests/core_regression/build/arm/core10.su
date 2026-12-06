@@ -1,0 +1,13 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:8:13:put32	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:9:13:waiting.isra	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:26:13:power_payload	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:34:13:response	136	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:55:13:receive	56	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:73:6:unload_init	32	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:135:10:unload_take_tx	32	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:157:6:unload_uart_fault	8	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:10:13:observe	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:82:6:unload_tick	56	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:121:6:unload_feed	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:146:6:unload_tx_done	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:161:6:unload_key_sample	16	static

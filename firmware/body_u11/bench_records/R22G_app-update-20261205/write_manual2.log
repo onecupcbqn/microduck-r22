@@ -1,0 +1,7 @@
+2026-12-05T16:21:50 DEBUG stlink_fs_win32.c: Looking for chip description files in C:\Users\Administrator\AppData\Local\Microduck\R22G-Pose\releases\fd6c2fa806fe\sttools\share\stlink\config\chips
+BAD_PAGES_BEFORE [2, 3, 4, 5]
+SR_BEFORE 0x0 CR 0x40000000
+Traceback (most recent call last):
+  File "<stdin>", line 92, in <module>
+  File "<stdin>", line 65, in chk
+OSError: stlink rc -1 at data 2+736

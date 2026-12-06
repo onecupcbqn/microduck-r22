@@ -1,0 +1,198 @@
+#!/usr/bin/env python3
+"""Local client of the single R22 BUS owner."""
+import argparse
+import fcntl
+import select
+import signal
+import socket
+import sys
+import time
+
+SOCKET = '/run/r22-body/control'
+FIELDS = ('boot','epoch','fresh','running','pending','event','stop_acked','adc_fresh',
+          'adc_age_ms','battery_mv','servo_mv','calibrated','voltage_status','requested_mv',
+          'saved_mv','voltage_seq','voltage_flags','qualifiers','adc_seq','click_seq','action')
+LIMITS = {14:(150,230), 15:(158,238)}
+
+class Gated(Exception):
+    """The pending target lost its generation before transmission."""
+
+def command(text):
+    with socket.socket(socket.AF_UNIX,socket.SOCK_SEQPACKET) as channel:
+        channel.settimeout(1)
+        channel.connect(SOCKET)
+        channel.sendall(text.encode('ascii'))
+        reply = channel.recv(512).decode('ascii').split()
+    if reply == ['ERR','gated']:
+        raise Gated()
+    if not reply or reply[0] != 'OK':
+        raise RuntimeError(' '.join(reply) or 'owner returned no reply')
+    return reply[1:]
+
+def status():
+    values = list(map(int,command('STATUS')))
+    if len(values) != len(FIELDS):
+        raise RuntimeError('incompatible status schema')
+    return dict(zip(FIELDS,values))
+
+def set_voltage(mv, timeout=25):
+    if not 7000 <= mv <= 9300:
+        raise ValueError('candidate accepts 7000..9300 mV')
+    s = status()
+    seq, = map(int,command('VOLTAGE {} {}'.format(s['epoch'],mv)))
+    print('submitted boot={} seq={} requested={} mV'.format(s['boot'],seq,mv),flush=True)
+    deadline = time.monotonic()+timeout
+    accepted = False
+    stable = 0
+    previous_sample = None
+    while time.monotonic()<deadline:
+        time.sleep(.1)
+        q = status()
+        if q['boot']!=s['boot'] or q['pending']:
+            raise RuntimeError('boot or power state changed')
+        if not q['fresh'] or not q['voltage_status']:
+            continue
+        if q['voltage_flags']&2:
+            raise RuntimeError('MCU reports persistent store failure')
+        if not q['voltage_flags']&4:
+            raise RuntimeError('regulator disarmed')
+        if q['voltage_flags']&1 and q['voltage_seq']==seq and q['requested_mv']==mv:
+            if not accepted:
+                accepted=True
+                print('accepted; waiting for settled/persisted target',flush=True)
+            if q['voltage_flags']&16 and q['saved_mv']!=mv:
+                raise RuntimeError('accepted; persistent journal rollover deferred until qualified clean shutdown; saved={} mV'.format(q['saved_mv']))
+            within = q['calibrated'] and q['adc_fresh'] and abs(q['servo_mv']-mv)<=100
+            if not within:
+                stable=0
+            elif previous_sample!=q['adc_seq']:
+                stable+=1
+            previous_sample=q['adc_seq']
+            if q['saved_mv']==mv and stable>=3:
+                print('saved={} mV, measured={} mV'.format(mv,q['servo_mv']))
+                return
+    raise RuntimeError('timeout; accepted={}, settled and saved unconfirmed'.format(accepted))
+
+def swing(read=status, tx=command, sleep=time.sleep, clock=time.monotonic, max_legs=None):
+    """Only called explicitly. A resumed leg always starts from fresh actual position."""
+    boot = None
+    servo = 14
+    legs = 0
+    issued=False
+    last_epoch = None
+    try:
+        while max_legs is None or legs<max_legs:
+            st = read()
+            if boot is not None and st['boot'] and boot!=st['boot']:
+                raise RuntimeError('board restarted; start a new action explicitly')
+            if st['pending']:
+                return
+            if st['fresh'] and st.get('voltage_status') and not st['qualifiers']&8:
+                raise RuntimeError('per-unit native STOP qualification is disabled')
+            if not st['running'] or not st['fresh']:
+                sleep(.04)
+                continue
+            if boot is None:
+                boot=st['boot']
+            epoch=st['epoch']
+            lo,hi=LIMITS[servo]
+            try:
+                if last_epoch!=epoch:
+                    for sid in LIMITS:
+                        tx('IDENTIFY {} {}'.format(epoch,sid))
+                def actual():
+                    raw,=map(int,tx('POSITION {} {}'.format(epoch,servo)))
+                    if not lo-2<=raw<=hi+2:
+                        raise RuntimeError('ID {} outside verified empty-horn range ({})'.format(servo,raw))
+                    return raw
+                from_pos=actual()
+                sleep(.025)
+                stable=actual()
+                if abs(from_pos-stable)>2:
+                    if last_epoch==epoch:
+                        raise RuntimeError('unexpected motion before next target')
+                    sleep(.04)
+                    continue
+                # Choose the farther endpoint again after pause/release or a completed leg.
+                to=lo if stable>(lo+hi)//2 else hi
+                issued=True
+                tx('MOVE {} {} {} 5'.format(epoch,servo,to))
+                last_epoch=epoch
+                deadline=clock()+1.0
+                previous=None
+                while clock()<deadline:
+                    sleep(.03)
+                    raw=actual()
+                    if abs(raw-to)<=2 and previous is not None and abs(raw-previous)<=1:
+                        break
+                    previous=raw
+                else:
+                    raise RuntimeError('ID {} travel unconfirmed'.format(servo))
+                servo=29-servo
+                legs+=1
+            except Gated:
+                last_epoch=None
+                sleep(.04)
+    finally:
+        # In PAUSED/shutdown the MCU is already responsible for both STOP frames.
+        for sid in LIMITS if issued else ():
+            try:
+                tx('RELEASE {} {}'.format(boot,sid))
+            except (OSError,RuntimeError,Gated):
+                pass
+
+def run_registered_action():
+    boot=status()['boot']
+    with socket.socket(socket.AF_UNIX,socket.SOCK_SEQPACKET) as membership:
+        membership.settimeout(1)
+        membership.connect(SOCKET)
+        membership.sendall(('BEGIN '+str(boot)).encode('ascii'))
+        reply=membership.recv(128).decode('ascii')
+        if reply!='OK':
+            raise RuntimeError(reply or 'action registration failed')
+        def owned_status():
+            if select.select([membership],[],[],0)[0]:
+                raise RuntimeError('action registration closed')
+            return status()
+        swing(owned_status)
+
+def main():
+    p=argparse.ArgumentParser()
+    sub=p.add_subparsers(dest='cmd',required=True)
+    sub.add_parser('status')
+    sub.add_parser('sensors')
+    sub.add_parser('swing',help='explicit unattended empty-horn sweep, foreground; Ctrl-C to release')
+    v=sub.add_parser('voltage')
+    v.add_argument('mv',type=int)
+    args=p.parse_args()
+    if args.cmd=='status':
+        values=status()
+        values['action']={0:'idle',1:'active',2:'paused'}.get(values['action'],'unknown')
+        print('\n'.join('{}={}'.format(k,v) for k,v in values.items()))
+    elif args.cmd=='sensors':
+        fields=('boot','imu_fresh','imu_seq','sample_uptime_ms','imu_age_ms','acc_x_raw',
+                'acc_y_raw','acc_z_raw','gyro_x_raw','gyro_y_raw','gyro_z_raw',
+                'adc_fresh','adc_seq','adc_age_ms','calibrated','battery_mv','servo_mv',
+                'current_adc_raw','ntc_adc_raw','vdda_mv')
+        values=command('SENSORS')
+        if len(values)!=len(fields):
+            raise RuntimeError('invalid sensor response')
+        print('\n'.join('{}={}'.format(k,v) for k,v in zip(fields,values)))
+    elif args.cmd=='voltage':
+        set_voltage(args.mv)
+    else:
+        # Two action producers must never interleave conflicting targets.
+        with open('/run/r22-body/swing.lock','a') as lock:
+            fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            def interrupted(_sig,_frame):
+                raise KeyboardInterrupt
+            signal.signal(signal.SIGTERM,interrupted)
+            signal.signal(signal.SIGHUP,interrupted)
+            run_registered_action()
+if __name__=='__main__':
+    try:
+        main()
+    except (OSError,ValueError,RuntimeError,Gated) as exc:
+        sys.exit('r22-bodyctl: '+(str(exc) or 'gated'))
+    except KeyboardInterrupt:
+        sys.exit(0)

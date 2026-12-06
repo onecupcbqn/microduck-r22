@@ -1,0 +1,236 @@
+[
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "gerbers",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,B.Cu,F.Mask,B.Mask,F.SilkS,B.SilkS,Edge.Cuts",
+      "--subtract-soldermask",
+      "--precision",
+      "6",
+      "-o",
+      "microduck/independent_fab_20261109/work/gerber_body/",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-F_Cu.gtl'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-In1_Cu.g1'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-In2_Cu.g2'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-In3_Cu.g3'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-In4_Cu.g4'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-B_Cu.gbl'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-F_Silkscreen.gto'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-B_Silkscreen.gbo'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-F_Mask.gts'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-B_Mask.gbs'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-Edge_Cuts.gm1'.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-map",
+      "--generate-report",
+      "--report-path",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/body_钻孔报告.txt",
+      "-o",
+      "microduck/independent_fab_20261109/work/gerber_body/",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Created file 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-PTH.drl'\nCreated file 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-NPTH.drl'\nCreated file 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-PTH-drl_map.pdf'.\nCreated file 'microduck/independent_fab_20261109/work/gerber_body/body_R22G-NPTH-drl_map.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/body_KiCad直接导出位置.csv",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Wrote position data to 'microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/body_KiCad直接导出位置.csv'.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "ipcd356",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/body_电测网表.d356",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Successfully created IPC-D-356 file\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--layers",
+      "F.Fab,F.SilkS,Edge.Cuts",
+      "--mode-single",
+      "--sketch-pads-on-fab-layers",
+      "--crossout-DNP-footprints-on-fab-layers",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/身体板/正面装配参考.pdf",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to 'microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/身体板/正面装配参考.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--layers",
+      "B.Fab,B.SilkS,Edge.Cuts",
+      "--mode-single",
+      "--sketch-pads-on-fab-layers",
+      "--crossout-DNP-footprints-on-fab-layers",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/身体板/背面装配参考_已镜像.pdf",
+      "--mirror",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to 'microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/身体板/背面装配参考_已镜像.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "gerbers",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,In3.Cu,In4.Cu,B.Cu,F.Mask,B.Mask,F.SilkS,B.SilkS,Edge.Cuts",
+      "--subtract-soldermask",
+      "--precision",
+      "6",
+      "-o",
+      "microduck/independent_fab_20261109/work/gerber_extension/",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-F_Cu.gtl'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-In1_Cu.g1'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-In2_Cu.g2'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-In3_Cu.g3'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-In4_Cu.g4'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-B_Cu.gbl'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-F_Silkscreen.gto'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-B_Silkscreen.gbo'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-F_Mask.gts'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-B_Mask.gbs'.\nPlotted to 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-Edge_Cuts.gm1'.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-map",
+      "--generate-report",
+      "--report-path",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/extension_钻孔报告.txt",
+      "-o",
+      "microduck/independent_fab_20261109/work/gerber_extension/",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Created file 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-PTH.drl'\nCreated file 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-NPTH.drl'\nCreated file 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-PTH-drl_map.pdf'.\nCreated file 'microduck/independent_fab_20261109/work/gerber_extension/V13_extension_board-NPTH-drl_map.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/extension_KiCad直接导出位置.csv",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Wrote position data to 'microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/extension_KiCad直接导出位置.csv'.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "ipcd356",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/05检查证据/extension_电测网表.d356",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Successfully created IPC-D-356 file\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--layers",
+      "F.Fab,F.SilkS,Edge.Cuts",
+      "--mode-single",
+      "--sketch-pads-on-fab-layers",
+      "--crossout-DNP-footprints-on-fab-layers",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/扩展板/正面装配参考.pdf",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to 'microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/扩展板/正面装配参考.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--layers",
+      "B.Fab,B.SilkS,Edge.Cuts",
+      "--mode-single",
+      "--sketch-pads-on-fab-layers",
+      "--crossout-DNP-footprints-on-fab-layers",
+      "-o",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/扩展板/背面装配参考_已镜像.pdf",
+      "--mirror",
+      "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "stdout": "Plotted to 'microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/扩展板/背面装配参考_已镜像.pdf'.\nDone.\n",
+    "stderr": ""
+  }
+]

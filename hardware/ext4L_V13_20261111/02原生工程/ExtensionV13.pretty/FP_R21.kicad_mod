@@ -1,0 +1,149 @@
+(footprint "FP_R21"
+(version 20241229)
+(generator "pcbnew")
+		(layer "F.Cu")
+		(descr "Resistor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
+		(tags "resistor")
+		(property "Reference" "R21"
+			(at 0 -1.05 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "44ae08cb-57f6-4dda-884f-4d9e21307895")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "47R"
+			(at 0 1.05 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c7e4e54-9ca2-4114-b647-7acd9bec9a2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "052d1884-501b-4ec8-a2c1-4af6c378b486")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44813dbe-0ca3-4bd8-bedd-979914fa27aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "47R"
+			(at 0 0 270)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3cf50117-6005-42f3-8428-ca9fb66310b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "314683e0-3ca7-48be-b0df-f306f54cabc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_rect
+			(start -0.7 -0.35)
+			(end 0.7 0.35)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "242478b0-3fc3-405a-b5f4-1cfe677524bd")
+		)
+		(fp_rect
+			(start -0.3 -0.15)
+			(end 0.3 0.15)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "660163a5-9700-4447-8f62-fd67fa6726b4")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -0.68 0)
+			(layer "F.Fab")
+			(uuid "7247859c-22a2-4e94-96fc-5ace3e64825c")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at -0.345 0)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(uuid "9f5caada-d6ac-4afd-818e-c8260a46062c")
+		)
+		(pad "" smd rect
+			(at 0.345 0)
+			(size 0.318 0.36)
+			(layers "F.Paste")
+			(uuid "068a0187-1bf0-4ac5-85ab-f2739985d661")
+		)
+		(pad "1" smd rect
+			(at -0.32 0)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(uuid "5a222f71-aeec-4bd4-adba-ad552ca1727e")
+		)
+		(pad "2" smd rect
+			(at 0.32 0)
+			(size 0.46 0.4)
+			(layers "F.Cu" "F.Mask")
+			(uuid "a6ba1277-acb5-46db-bcf3-d8c5a3cbed54")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/kicad/Resistor_SMD.3dshapes/R_0201_0603Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

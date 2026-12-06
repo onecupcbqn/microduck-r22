@@ -1,0 +1,6 @@
+{
+  "exact_muldiv_cases": 166541,
+  "exact_gain_and_reference_cases": 156859,
+  "passed": true,
+  "proof_bounds": "16-bit multiplier; divisor <= UINT32_MAX/3; final result <=UINT32_MAX. Horner remainder <divisor; each temporary <3*divisor. No numeric resolution removed."
+}

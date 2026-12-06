@@ -1,0 +1,12 @@
+{
+  "身体板": {
+    "files_all_byte_identical_to_latest": 194,
+    "library_and_bound_model_paths_exist": true,
+    "missing_bound_models": []
+  },
+  "扩展板": {
+    "files_all_byte_identical_to_latest": 90,
+    "library_and_bound_model_paths_exist": true,
+    "missing_bound_models": []
+  }
+}

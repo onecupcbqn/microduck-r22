@@ -1,0 +1,1915 @@
+{
+  "checks": [
+    {
+      "name": "normal BMI/ADC data still reaches host before shutdown",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MCU emits all15 original UBTECH stop frames under explicit lease",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all15 native ACKs precede request/READY/ACK and common rail stays on",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "first shutdown report and injected OS job occur after last stop transaction",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "leased MCU stop frames do not collide with host or servo replies",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "same shutdown session does not repeatedly broadcast or resend15 stops",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "nominal end-to-end request includes15 stop transactions within20ms",
+      "passed": true,
+      "detail": 9300
+    },
+    {
+      "name": "default unqualified profile sends no stop; reports blocked and never arms ACK timer",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one missing native ACK leaves exact failure mask, no timer/confirmed cut",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "partial host writes and native echo handling: False",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "partial host writes and native echo handling: True",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual6.5V policy -> MCU stop sequence -> received request within20ms",
+      "passed": true,
+      "detail": {
+        "pending": 105100,
+        "received": 117300
+      }
+    },
+    {
+      "name": "100/400us model profiles complete all15 stop ACKs and full request budget across phases",
+      "passed": true,
+      "detail": {
+        "cases": 160,
+        "max_us": 17400
+      }
+    },
+    {
+      "name": "slow profile remains a visible unmet complete-unload requirement",
+      "passed": true,
+      "detail": [
+        {
+          "delay_us": 1000,
+          "phase_us": 0,
+          "latency_us": 9500,
+          "acked": 127,
+          "attempted": 127,
+          "status": 4,
+          "collisions": 0,
+          "fault": null
+        },
+        {
+          "delay_us": 1000,
+          "phase_us": 500,
+          "latency_us": 17000,
+          "acked": 127,
+          "attempted": 127,
+          "status": 4,
+          "collisions": 0,
+          "fault": null
+        }
+      ]
+    },
+    {
+      "name": "qualified100/400us fixtures retain all15 motors at50Hz after deadline admission changes",
+      "passed": true,
+      "detail": [
+        {
+          "delay_us": 100,
+          "frames": 450,
+          "required": 450,
+          "meets": true,
+          "host_fault": null,
+          "collisions": 0
+        },
+        {
+          "delay_us": 400,
+          "frames": 450,
+          "required": 450,
+          "meets": true,
+          "host_fault": null,
+          "collisions": 0
+        }
+      ]
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "phase_sweep": [
+    {
+      "delay_us": 100,
+      "phase_us": 0,
+      "latency_us": 5300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 100,
+      "latency_us": 5200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 200,
+      "latency_us": 5100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 300,
+      "latency_us": 5000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 400,
+      "latency_us": 12900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 500,
+      "latency_us": 12800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 600,
+      "latency_us": 12700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 700,
+      "latency_us": 12600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 800,
+      "latency_us": 12500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 900,
+      "latency_us": 12400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1000,
+      "latency_us": 12300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1100,
+      "latency_us": 12200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1200,
+      "latency_us": 12100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1300,
+      "latency_us": 12000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1400,
+      "latency_us": 11900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1500,
+      "latency_us": 11800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1600,
+      "latency_us": 11700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1700,
+      "latency_us": 11600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1800,
+      "latency_us": 11500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 1900,
+      "latency_us": 11400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2000,
+      "latency_us": 11300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2100,
+      "latency_us": 11200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2200,
+      "latency_us": 11100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2300,
+      "latency_us": 11000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2400,
+      "latency_us": 10900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2500,
+      "latency_us": 10800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2600,
+      "latency_us": 10700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2700,
+      "latency_us": 10600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2800,
+      "latency_us": 10500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 2900,
+      "latency_us": 10400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3000,
+      "latency_us": 10300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3100,
+      "latency_us": 10200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3200,
+      "latency_us": 10100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3300,
+      "latency_us": 10000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3400,
+      "latency_us": 9900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3500,
+      "latency_us": 9800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3600,
+      "latency_us": 9700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3700,
+      "latency_us": 9600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3800,
+      "latency_us": 9500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 3900,
+      "latency_us": 9400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4000,
+      "latency_us": 9300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4100,
+      "latency_us": 9200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4200,
+      "latency_us": 9100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4300,
+      "latency_us": 9000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4400,
+      "latency_us": 8900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4500,
+      "latency_us": 8800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4600,
+      "latency_us": 8700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4700,
+      "latency_us": 8600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4800,
+      "latency_us": 8500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 4900,
+      "latency_us": 8400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5000,
+      "latency_us": 8300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5100,
+      "latency_us": 8200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5200,
+      "latency_us": 8100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5300,
+      "latency_us": 8000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5400,
+      "latency_us": 7900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5500,
+      "latency_us": 7800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5600,
+      "latency_us": 7700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5700,
+      "latency_us": 7600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5800,
+      "latency_us": 7500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 5900,
+      "latency_us": 7400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6000,
+      "latency_us": 7300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6100,
+      "latency_us": 7200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6200,
+      "latency_us": 7100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6300,
+      "latency_us": 7000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6400,
+      "latency_us": 6900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6500,
+      "latency_us": 6800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6600,
+      "latency_us": 6700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6700,
+      "latency_us": 6600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6800,
+      "latency_us": 6500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 6900,
+      "latency_us": 6400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7000,
+      "latency_us": 6300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7100,
+      "latency_us": 6200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7200,
+      "latency_us": 6100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7300,
+      "latency_us": 6000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7400,
+      "latency_us": 5900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7500,
+      "latency_us": 5800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7600,
+      "latency_us": 5700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7700,
+      "latency_us": 5600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7800,
+      "latency_us": 5500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 100,
+      "phase_us": 7900,
+      "latency_us": 5400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 0,
+      "latency_us": 9800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 100,
+      "latency_us": 9700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 200,
+      "latency_us": 9600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 300,
+      "latency_us": 9500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 400,
+      "latency_us": 17400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 500,
+      "latency_us": 17300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 600,
+      "latency_us": 17200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 700,
+      "latency_us": 17100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 800,
+      "latency_us": 17000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 900,
+      "latency_us": 16900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1000,
+      "latency_us": 16800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1100,
+      "latency_us": 16700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1200,
+      "latency_us": 16600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1300,
+      "latency_us": 16500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1400,
+      "latency_us": 16400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1500,
+      "latency_us": 16300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1600,
+      "latency_us": 16200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1700,
+      "latency_us": 16100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1800,
+      "latency_us": 16000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 1900,
+      "latency_us": 15900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2000,
+      "latency_us": 15800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2100,
+      "latency_us": 15700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2200,
+      "latency_us": 15600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2300,
+      "latency_us": 15500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2400,
+      "latency_us": 15400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2500,
+      "latency_us": 15300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2600,
+      "latency_us": 15200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2700,
+      "latency_us": 15100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2800,
+      "latency_us": 15000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 2900,
+      "latency_us": 14900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3000,
+      "latency_us": 14800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3100,
+      "latency_us": 14700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3200,
+      "latency_us": 14600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3300,
+      "latency_us": 14500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3400,
+      "latency_us": 14400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3500,
+      "latency_us": 14300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3600,
+      "latency_us": 14200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3700,
+      "latency_us": 14100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3800,
+      "latency_us": 14000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 3900,
+      "latency_us": 13900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4000,
+      "latency_us": 13800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4100,
+      "latency_us": 13700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4200,
+      "latency_us": 13600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4300,
+      "latency_us": 13500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4400,
+      "latency_us": 13400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4500,
+      "latency_us": 13300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4600,
+      "latency_us": 13200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4700,
+      "latency_us": 13100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4800,
+      "latency_us": 13000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 4900,
+      "latency_us": 12900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5000,
+      "latency_us": 12800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5100,
+      "latency_us": 12700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5200,
+      "latency_us": 12600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5300,
+      "latency_us": 12500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5400,
+      "latency_us": 12400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5500,
+      "latency_us": 12300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5600,
+      "latency_us": 12200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5700,
+      "latency_us": 12100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5800,
+      "latency_us": 12000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 5900,
+      "latency_us": 11900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6000,
+      "latency_us": 11800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6100,
+      "latency_us": 11700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6200,
+      "latency_us": 11600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6300,
+      "latency_us": 11500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6400,
+      "latency_us": 11400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6500,
+      "latency_us": 11300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6600,
+      "latency_us": 11200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6700,
+      "latency_us": 11100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6800,
+      "latency_us": 11000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 6900,
+      "latency_us": 10900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7000,
+      "latency_us": 10800,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7100,
+      "latency_us": 10700,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7200,
+      "latency_us": 10600,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7300,
+      "latency_us": 10500,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7400,
+      "latency_us": 10400,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7500,
+      "latency_us": 10300,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7600,
+      "latency_us": 10200,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7700,
+      "latency_us": 10100,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7800,
+      "latency_us": 10000,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 400,
+      "phase_us": 7900,
+      "latency_us": 9900,
+      "acked": 32767,
+      "attempted": 32767,
+      "status": 1,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 0,
+      "latency_us": 9500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 500,
+      "latency_us": 17000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 1000,
+      "latency_us": 16500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 1500,
+      "latency_us": 16000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 2000,
+      "latency_us": 15500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 2500,
+      "latency_us": 15000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 3000,
+      "latency_us": 14500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 3500,
+      "latency_us": 14000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 4000,
+      "latency_us": 13500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 4500,
+      "latency_us": 13000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 5000,
+      "latency_us": 12500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 5500,
+      "latency_us": 12000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 6000,
+      "latency_us": 11500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 6500,
+      "latency_us": 11000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 7000,
+      "latency_us": 10500,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    },
+    {
+      "delay_us": 1000,
+      "phase_us": 7500,
+      "latency_us": 10000,
+      "acked": 127,
+      "attempted": 127,
+      "status": 4,
+      "collisions": 0,
+      "fault": null
+    }
+  ],
+  "throughput": [
+    {
+      "delay_us": 100,
+      "frames": 450,
+      "required": 450,
+      "meets": true,
+      "host_fault": null,
+      "collisions": 0
+    },
+    {
+      "delay_us": 400,
+      "frames": 450,
+      "required": 450,
+      "meets": true,
+      "host_fault": null,
+      "collisions": 0
+    },
+    {
+      "delay_us": 1000,
+      "frames": 300,
+      "required": 450,
+      "meets": false,
+      "host_fault": null,
+      "collisions": 0
+    }
+  ],
+  "full_function_pass": false,
+  "scope": "Actual C unload/portable power/BMI core and frozen UBTECH stop constructor; software ACK/order proof only. IDs1..15, slave reply, qualified stop semantics/ADC/OE/ISR timing are fixtures; no physical torque, voltage, Linux/ROS or target qualification."
+}

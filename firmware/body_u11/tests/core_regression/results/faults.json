@@ -1,0 +1,125 @@
+{
+  "checks": [
+    {
+      "name": "wrong source cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrong destination cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "short grant cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "small duration cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "large duration cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "wrong version cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "old v1 grant payload cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "future receipt cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "legacy POLL cannot acquire lease or bypass MCU stop gate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stale granted frame uses captured timestamps and is rejected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "READY/ACK cannot authorize countdown before all15 MCU stop transactions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "request_sent is marked only after actual report drain/OE release, without waiting for READY",
+      "passed": true,
+      "detail": 5340
+    },
+    {
+      "name": "host movement defaults off without reply-window qualification",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "UART error latches inhibit; new grant cannot silently clear error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native RX buffer overflow remains bounded and cannot authorize cut",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "failed TX drain inhibits subsequent native/status TX instead of assuming OE released",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "expired grant after main-service stall produces no late body TX",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "MCU native stop and granted-window deadlines survive32bit microsecond wrap",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "first stop at exact microsecond zero is a valid timestamp, not an uninitialized sentinel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "false reply-time qualification is exposed by overlapping late native ACKs",
+      "passed": true,
+      "detail": {
+        "collisions": 1,
+        "status": 3
+      }
+    },
+    {
+      "name": "lost lease response without qualification faults visibly and preserves common rail",
+      "passed": true,
+      "detail": "unqualified late-reply window"
+    },
+    {
+      "name": "all single-bit grant corruptions reject bus ownership",
+      "passed": true,
+      "detail": 224
+    },
+    {
+      "name": "failed/unqualified startup leaves wrapper callbacks inert instead of dereferencing an absent hub",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 23,
+  "total": 23,
+  "scope": "Actual C wrapper/native lease parser and state machine with qualified fixture windows. Not physical UART errors, target watchdog, or actual servo torque qualification."
+}

@@ -1,0 +1,3 @@
+PASS: policy scenarios + 4096 completion traces (cut=13); host build only
+
+STDERR:

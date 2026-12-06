@@ -1,0 +1,16 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core_resource_probe.elf  :
+section            size        addr
+.text             10280   134217728
+.bss               3264   536870912
+.stack             2048   536875008
+.ARM.attributes      44           0
+.debug_frame         32           0
+.debug_line         245           0
+.debug_line_str     151           0
+.debug_info         182           0
+.debug_abbrev       118           0
+.debug_aranges       96           0
+.debug_str          241           0
+Total             16701
+
+

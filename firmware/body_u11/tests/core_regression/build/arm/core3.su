@@ -1,0 +1,14 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:11:6:pm_init	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:20:6:pm_host_booted	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:23:6:pm_toggle_pause	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:27:10:pm_request_shutdown	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:39:6:pm_mark_request_sent	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:44:6:pm_shutdown_ack	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:49:6:pm_enable_prototype_timer	8	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:55:6:pm_shutdown_ack_at	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:65:6:pm_tick	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:74:6:pm_sample_completion_checked	24	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:109:6:pm_sample_completion	8	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:112:6:pm_confirm_final_frame	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:118:6:pm_emergency_cut	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:121:12:pm_get_outputs	20	static

@@ -1,0 +1,39 @@
+{
+  "total_populated": 171,
+  "model_groups": 85,
+  "two_sets_populated_positions": 342,
+  "DNP": 9,
+  "DNP_refs_historical_panel": [
+    "F5",
+    "FB1",
+    "R123",
+    "R125",
+    "R163",
+    "R164",
+    "R165",
+    "R166",
+    "R37"
+  ],
+  "boards": {
+    "body": {
+      "footprints": 138,
+      "populated": 126,
+      "DNP": 3,
+      "non_purchase": 9
+    },
+    "extension": {
+      "footprints": 51,
+      "populated": 45,
+      "DNP": 6,
+      "non_purchase": 0
+    }
+  },
+  "coverage_exact": true,
+  "procurement_snapshot_read_only": "microduck/optimal_sample_20261108/交付_当前163位供料与采购候选/03_明细与证据/本轮85组逐项核价总表.csv",
+  "procurement_snapshot_sha256": "602224dae74e8f925fc5b168a845bcdaec6d3726de8f62117135d76935cdb29c",
+  "PCB_metadata_or_routing_changed": false,
+  "J101_seat_model_unresolved": true,
+  "no_factory_CPL_supplied": true,
+  "raw_native_position_export_in_evidence_only": true,
+  "note": "采购型号继承当前85组快照；不更改原生电路/铜/封装，不把库存核价状态当打板放行。扩展板使用独立位号，例如J1对应历史J101。"
+}

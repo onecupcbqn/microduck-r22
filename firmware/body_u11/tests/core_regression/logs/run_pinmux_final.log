@@ -1,0 +1,15 @@
+PASS cold-entry register writes respect OE-low/remap/open-drain ordering 
+PASS pads14/15 remap to PA9/PA10 USART1 AF1 
+PASS PA8 bus OE is driven inactive only after latch reset 
+PASS PB6/PB7 AF6 open-drain with external pull policy 
+PASS ADC pins are analog; key/dual-IMU IRQ pins are inputs 
+PASS power KILL/PWM/BOOST modes, SWD, HSI divider and unrelated SYSCFG bits are preserved 
+PASS unsafe/active peripheral context1 refuses all writes 
+PASS unsafe/active peripheral context2 refuses all writes 
+PASS unsafe/active peripheral context3 refuses all writes 
+PASS unsafe/active peripheral context4 refuses all writes 
+PASS unsafe/active peripheral context5 refuses all writes 
+PASS unsafe/active peripheral context6 refuses all writes 
+PASS unsafe/active peripheral context7 refuses all writes 
+PASS missing cold-entry qualification or register bank refuses configuration 
+PASS all20 U11 physical nets/pin aliases match independent official UFQFPN20 capability map 

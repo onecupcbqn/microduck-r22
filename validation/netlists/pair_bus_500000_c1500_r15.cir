@@ -1,0 +1,32 @@
+BODY6 + EXT4 bus resistor/capacitor fixture
+VBIAS BIAS 0 3.0
+R42 BIAS BODY 1000
+RBODY_SERIES BODY HEAD 47
+CCABLE1 BODY 0 750.0p
+CCABLE2 HEAD 0 750.0p
+CESD_BODY BODY 0 200p
+CESD_HEAD HEAD 0 200p
+VBDRV BDRV 0 PULSE(0 3.3 1u 2n 2n 1e-06 2e-06)
+RBDRV BDRV BBUF 15
+R40 BBUF BSW 33
+SB BSW BODY BOE 0 SWMOD
+VBOE BOE 0 PWL(0 0 999n 0 1u 3.3 6u 3.3 6.001u 0 16u 0)
+VHDRV HDRV 0 PULSE(0 3.3 8u 2n 2n 1e-06 2e-06)
+RHDRV HDRV HBUF 15
+R21 HBUF HSW 47
+SH HSW HEAD HOE 0 SWMOD
+VHOE HOE 0 PWL(0 0 7.999u 0 8u 3.3 14u 3.3 14.001u 0 16u 0)
+.model SWMOD SW(Ron=.01 Roff=1e12 Vt=1.65 Vh=0)
+
+.control
+set numdgt=15
+set wr_singlescale
+set wr_vecnames
+tran 1n 1.6e-05 0 1n
+meas tran idle_body FIND v(BODY) AT=7.9u
+meas tran head_rx_low FIND v(HEAD) AT=2.8e-06
+meas tran body_rx_low FIND v(BODY) AT=9.8e-06
+wrdata waveforms/pair_bus_500000_c1500_r15.dat v(BODY) v(HEAD) v(BOE) v(HOE)
+quit
+.endc
+.end

@@ -1,0 +1,11 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:3:17:get32	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:8:13:receive	48	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:41:6:hub_init	104	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:57:13:hub_start_from_store	64	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:63:6:hub_tick	32	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:74:6:hub_feed	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:80:10:hub_take_tx	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:85:6:hub_tx_done	8	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:89:10:hub_shutdown_request	8	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:90:6:hub_key_sample	8	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:96:6:hub_uart_fault	8	static

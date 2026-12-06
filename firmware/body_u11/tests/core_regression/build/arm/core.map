@@ -1,0 +1,497 @@
+Archive member included to satisfy reference by file (symbol)
+
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+                              /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o (__gnu_thumb1_case_uqi)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                              /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o (__aeabi_uidiv)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                              /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+/usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+                              /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o (__aeabi_llsl)
+
+Discarded input sections
+
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .text.body_drdy
+                0x00000000       0x2a /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .text.body_adc
+                0x00000000       0x8c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .text.hub_feed
+                0x00000000       0x54 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .text.hub_take_tx
+                0x00000000       0x68 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .text.hub_tx_done
+                0x00000000       0x24 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .text.hub_key_sample
+                0x00000000       0x34 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .text.boot_store_provision
+                0x00000000       0x70 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .text.pm_toggle_pause
+                0x00000000       0x14 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .text.pm_sample_completion_checked
+                0x00000000       0xb2 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .text.pm_sample_completion
+                0x00000000        0xc /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .text.pm_emergency_cut
+                0x00000000        0x6 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .text.sd_disarm
+                0x00000000        0x6 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .text.sd_encode
+                0x00000000       0x88 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .text.prefab_power_config
+                0x00000000       0x14 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .text.prefab_shutdown_bus_config
+                0x00000000       0x14 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .text.prefab_uv_init
+                0x00000000       0x7c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .rodata        0x00000000       0x20 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+ .text.key_sample
+                0x00000000       0xe4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+ .text.vc_tick  0x00000000       0x10 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .text.unload_key_sample
+                0x00000000       0x24 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .text          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o
+ .data          0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o
+ .bss           0x00000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o
+ .comment       0x00000000       0x27 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o
+ .text          0x00000000       0x14 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_line    0x00000000       0x52 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_line_str
+                0x00000000       0x97 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_info    0x00000000       0x31 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .debug_str     0x00000000       0xb9 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .ARM.attributes
+                0x00000000       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_thumb1_case_uqi.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .data          0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+ .bss           0x00000000        0x0 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x08000000         0x00003000         xr
+RAM              0x20000000         0x00001000         xrw
+STACK            0x20001000         0x00000800         rw
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+LOAD /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o
+LOAD /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a
+
+.text           0x08000000     0x2828
+ *(.text*)
+ .text.fail     0x08000000       0x34 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .text.put32    0x08000034       0x10 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .text.body_init
+                0x08000044       0x34 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+                0x08000044                body_init
+ .text.body_tick
+                0x08000078      0x204 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+                0x08000078                body_tick
+ .text.body_crc16
+                0x0800027c       0x3c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+                0x0800027c                body_crc16
+ .text.body_table
+                0x080002b8      0x144 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+                0x080002b8                body_table
+ .text.get32    0x080003fc       0x16 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ *fill*         0x08000412        0x2 
+ .text.receive  0x08000414      0x14c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .text.hub_init
+                0x08000560      0x170 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+                0x08000560                hub_init
+ .text.hub_start_from_store
+                0x080006d0       0x78 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+                0x080006d0                hub_start_from_store
+ .text.hub_tick
+                0x08000748       0xc4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+                0x08000748                hub_tick
+ .text.hub_shutdown_request
+                0x0800080c       0x24 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+                0x0800080c                hub_shutdown_request
+ .text.hub_uart_fault
+                0x08000830       0x4c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+                0x08000830                hub_uart_fault
+ .text.get32    0x0800087c       0x16 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .text.put32    0x08000892       0x10 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .text.page_blank
+                0x080008a2       0x4a /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .text.write_header
+                0x080008ec       0xd0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .text.boot_store_next
+                0x080009bc      0x224 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+                0x080009bc                boot_store_next
+ .text.pm_init  0x08000be0       0x4a /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000be0                pm_init
+ .text.pm_host_booted
+                0x08000c2a        0xc /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000c2a                pm_host_booted
+ .text.pm_request_shutdown
+                0x08000c36       0x36 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000c36                pm_request_shutdown
+ .text.pm_mark_request_sent
+                0x08000c6c       0x1e /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000c6c                pm_mark_request_sent
+ .text.pm_shutdown_ack
+                0x08000c8a       0x28 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000c8a                pm_shutdown_ack
+ .text.pm_enable_prototype_timer
+                0x08000cb2       0x24 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000cb2                pm_enable_prototype_timer
+ .text.pm_shutdown_ack_at
+                0x08000cd6       0x3c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000cd6                pm_shutdown_ack_at
+ .text.pm_tick  0x08000d12       0x30 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000d12                pm_tick
+ .text.pm_confirm_final_frame
+                0x08000d42       0x30 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000d42                pm_confirm_final_frame
+ .text.pm_get_outputs
+                0x08000d72       0x52 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+                0x08000d72                pm_get_outputs
+ .text.sd_crc32c
+                0x08000dc4       0x34 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+                0x08000dc4                sd_crc32c
+ .text.sd_init  0x08000df8       0x44 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+                0x08000df8                sd_init
+ .text.sd_arm   0x08000e3c       0x5e /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+                0x08000e3c                sd_arm
+ *fill*         0x08000e9a        0x2 
+ .text.sd_receive
+                0x08000e9c       0xcc /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+                0x08000e9c                sd_receive
+ .text.sd_receive_for_power
+                0x08000f68       0x48 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+                0x08000f68                sd_receive_for_power
+ .text.sd_apply_to_power
+                0x08000fb0       0x64 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+                0x08000fb0                sd_apply_to_power
+ .text.uv_init  0x08001014       0x62 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+                0x08001014                uv_init
+ .text.uv_tick  0x08001076       0xca /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+                0x08001076                uv_tick
+ .text.prefab_uv_tick
+                0x08001140       0xac /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+                0x08001140                prefab_uv_tick
+ .text.key_init
+                0x080011ec       0x84 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+                0x080011ec                key_init
+ .text.vc_init  0x08001270       0xe4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+                0x08001270                vc_init
+ .text.vc_request
+                0x08001354       0x22 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+                0x08001354                vc_request
+ *fill*         0x08001376        0x2 
+ .text.vc_enable_feedback
+                0x08001378       0x58 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+                0x08001378                vc_enable_feedback
+ .text.vc_arm   0x080013d0       0x3a /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+                0x080013d0                vc_arm
+ *fill*         0x0800140a        0x2 
+ .text.vc_tick_feedback
+                0x0800140c      0x190 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+                0x0800140c                vc_tick_feedback
+ .text.vc_get   0x0800159c       0xd0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+                0x0800159c                vc_get
+ .text.special  0x0800166c       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+ .text.link_reset
+                0x08001698        0x6 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+                0x08001698                link_reset
+ .text.link_init
+                0x0800169e       0x1c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+                0x0800169e                link_init
+ .text.link_feed
+                0x080016ba      0x132 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+                0x080016ba                link_feed
+ .text.link_encode
+                0x080017ec       0xe8 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+                0x080017ec                link_encode
+ .text.put32    0x080018d4       0x10 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .text.waiting.isra.0
+                0x080018e4       0x14 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .text.power_payload
+                0x080018f8       0xb4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .text.response
+                0x080019ac      0x15c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .text.receive  0x08001b08      0x168 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .text.unload_init
+                0x08001c70       0xbc /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+                0x08001c70                unload_init
+ .text.unload_take_tx
+                0x08001d2c       0xc0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+                0x08001d2c                unload_take_tx
+ .text.unload_uart_fault
+                0x08001dec       0x34 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+                0x08001dec                unload_uart_fault
+ .text.observe  0x08001e20       0xa6 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ *fill*         0x08001ec6        0x2 
+ .text.unload_tick
+                0x08001ec8      0x258 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+                0x08001ec8                unload_tick
+ .text.unload_feed
+                0x08002120       0x64 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+                0x08002120                unload_feed
+ .text.unload_tx_done
+                0x08002184       0x7c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+                0x08002184                unload_tx_done
+ .text.c011_pinmux_apply
+                0x08002200      0x1e8 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o
+                0x08002200                c011_pinmux_apply
+ .text.read_store
+                0x080023e8       0x28 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .text.write_store
+                0x08002410        0x4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .text.erase_store
+                0x08002414        0x4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .text.sensor_read
+                0x08002418        0x6 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .text.sensor_write
+                0x0800241e        0x6 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .text.memcpy   0x08002424       0x12 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+                0x08002424                memcpy
+ .text.memset   0x08002436       0x10 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+                0x08002436                memset
+ .text.memcmp   0x08002446       0x1c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+                0x08002446                memcmp
+ *fill*         0x08002462        0x2 
+ .text._start   0x08002464      0x1b8 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+                0x08002464                _start
+ .text.fixed_muldiv16
+                0x0800261c       0x5e /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o
+                0x0800261c                fixed_muldiv16
+ *fill*         0x0800267a        0x2 
+ .text          0x0800267c      0x114 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                0x0800267c                __udivsi3
+                0x0800267c                __aeabi_uidiv
+                0x08002788                __aeabi_uidivmod
+ .text          0x08002790        0x4 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+                0x08002790                __aeabi_ldiv0
+                0x08002790                __aeabi_idiv0
+ .text          0x08002794       0x18 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+                0x08002794                __ashldi3
+                0x08002794                __aeabi_llsl
+ *(.rodata*)
+ .rodata.settings
+                0x080027ac       0x21 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .rodata.receive.str1.1
+                0x080027cd       0x14 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+                                  0x5 (size before relaxing)
+ *fill*         0x080027e1        0x3 
+ .rodata        0x080027e4       0x14 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .rodata.sd_encode.str1.1
+                0x080027f8        0x5 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .rodata.power_payload.str1.1
+                0x080027f8        0x5 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .rodata.response.str1.1
+                0x080027f8        0x5 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .rodata        0x080027f8       0x30 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+
+.glue_7         0x08002828        0x0
+ .glue_7        0x08002828        0x0 linker stubs
+
+.glue_7t        0x08002828        0x0
+ .glue_7t       0x08002828        0x0 linker stubs
+
+.vfp11_veneer   0x08002828        0x0
+ .vfp11_veneer  0x08002828        0x0 linker stubs
+
+.v4_bx          0x08002828        0x0
+ .v4_bx         0x08002828        0x0 linker stubs
+
+.iplt           0x08002828        0x0
+ .iplt          0x08002828        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+
+.rel.dyn        0x08002828        0x0
+ .rel.iplt      0x08002828        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+
+.data
+ *(.data*)
+
+.igot.plt       0x20000000        0x0 load address 0x08002828
+ .igot.plt      0x20000000        0x0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+
+.bss            0x20000000      0xcc0 load address 0x08002828
+ *(.bss*)
+ .bss.probe_allow_pinmux
+                0x20000000        0x1 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ *fill*         0x20000001        0x1 
+ .bss.pwm_probe
+                0x20000002        0x2 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.voltage   0x20000004       0x48 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.uart_fault
+                0x2000004c        0x1 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ *fill*         0x2000004d        0x3 
+ .bss.tick_us   0x20000050        0x4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.tick_ms   0x20000054        0x4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.tail      0x20000058        0x4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.head      0x2000005c        0x4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.tx_buffer
+                0x20000060       0xeb /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ *fill*         0x2000014b        0x1 
+ .bss.rx_ring   0x2000014c      0x800 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.lease     0x2000094c       0xb4 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .bss.hub       0x20000a00      0x2c0 /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ *(COMMON)
+
+.stack          0x20001000      0x800
+                0x20001800                        . = (. + 0x800)
+ *fill*         0x20001000      0x800 
+
+/DISCARD/
+ *(.comment*)
+ *(.ARM.exidx*)
+ *(.ARM.extab*)
+                0x00000001                        ASSERT (((SIZEOF (.bss) + SIZEOF (.data)) <= 0x1000), Core data exceeds 4K RAM before reserved 2K stack)
+OUTPUT(/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core_resource_probe.elf elf32-littlearm)
+LOAD linker stubs
+
+.ARM.attributes
+                0x00000000       0x2c
+ .ARM.attributes
+                0x00000000       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o
+ .ARM.attributes
+                0x0000002c       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o
+ .ARM.attributes
+                0x00000058       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o
+ .ARM.attributes
+                0x00000084       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o
+ .ARM.attributes
+                0x000000b0       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o
+ .ARM.attributes
+                0x000000dc       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o
+ .ARM.attributes
+                0x00000108       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o
+ .ARM.attributes
+                0x00000134       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o
+ .ARM.attributes
+                0x00000160       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o
+ .ARM.attributes
+                0x0000018c       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o
+ .ARM.attributes
+                0x000001b8       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o
+ .ARM.attributes
+                0x000001e4       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o
+ .ARM.attributes
+                0x00000210       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o
+ .ARM.attributes
+                0x0000023c       0x2c /home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o
+ .ARM.attributes
+                0x00000268       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x00000286       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x000002a4       0x1e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+
+.debug_frame    0x00000000       0x20
+ .debug_frame   0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+
+.debug_line     0x00000000       0xf5
+ .debug_line    0x00000000       0x56 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_line    0x00000056       0x4a /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_line    0x000000a0       0x55 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+
+.debug_line_str
+                0x00000000       0x97
+ .debug_line_str
+                0x00000000       0x97 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_line_str
+                0x00000097       0x97 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_line_str
+                0x00000097       0x97 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+
+.debug_info     0x00000000       0xb6
+ .debug_info    0x00000000       0x3e /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_info    0x0000003e       0x3c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_info    0x0000007a       0x3c /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+
+.debug_abbrev   0x00000000       0x76
+ .debug_abbrev  0x00000000       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_abbrev  0x00000028       0x26 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_abbrev  0x0000004e       0x28 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+
+.debug_aranges  0x00000000       0x60
+ .debug_aranges
+                0x00000000       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+ .debug_aranges
+                0x00000020       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_aranges
+                0x00000040       0x20 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)
+
+.debug_str      0x00000000       0xf1
+ .debug_str     0x00000000       0xf1 /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_udivsi3.o)
+                                 0xbe (size before relaxing)
+ .debug_str     0x000000f1       0xbf /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_dvmd_tls.o)
+ .debug_str     0x000000f1       0xba /usr/lib/gcc/arm-none-eabi/13.2.1/thumb/v6-m/nofp/libgcc.a(_ashldi3.o)

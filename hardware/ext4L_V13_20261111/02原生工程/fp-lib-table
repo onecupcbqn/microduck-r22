@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "ExtensionV13") (type "KiCad") (uri "${KIPRJMOD}/ExtensionV13.pretty") (options "") (descr "V13 project footprints")))

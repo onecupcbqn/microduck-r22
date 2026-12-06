@@ -1,0 +1,2523 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/home/ubuntu/.t3/projects/project/microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_sch</source>
+    <date>2026-11-09T11:34:55</date>
+    <tool>Eeschema 10.0.8-10.0.8~ubuntu24.04.1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Taishan Pi extension V13</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>V13_extension_board.kicad_sch</source>
+        <comment number="1" value="See engineering release conditions; not a functional acceptance record"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/01_host_imu/" tstamps="/8e641c1a-85a0-5f3e-8057-38c203fa3311/">
+      <title_block>
+        <title>01_host_imu</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>01_host_imu.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/02_head_body_power/" tstamps="/19e66ed7-d35e-5867-b359-cd6938c65045/">
+      <title_block>
+        <title>02_head_body_power</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>02_head_body_power.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/">
+      <title_block>
+        <title>03_half_duplex_bus</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>03_half_duplex_bus.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/04_two_wire_fan/" tstamps="/3afd8573-01cc-5227-97d2-1ba21cd4d5af/">
+      <title_block>
+        <title>04_two_wire_fan</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>04_two_wire_fan.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/">
+      <title_block>
+        <title>05_ws2812b</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>05_ws2812b.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/06_interfaces/" tstamps="/a341d9b1-03eb-566b-9857-4590b652a4e2/">
+      <title_block>
+        <title>06_interfaces</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>06_interfaces.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="8" name="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/">
+      <title_block>
+        <title>07_official_tof</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>07_official_tof.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="9" name="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/">
+      <title_block>
+        <title>08_illumination</title>
+        <company/>
+        <rev>V13</rev>
+        <date/>
+        <source>08_illumination.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C1</footprint>
+      <fields>
+        <field name="MPN">100nF</field>
+        <field name="Footprint">ExtensionV13:FP_C1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C1" description=""/>
+      <property name="MPN" value="100nF"/>
+      <property name="Sheetname" value="01_host_imu"/>
+      <property name="Sheetfile" value="01_host_imu.kicad_sch"/>
+      <sheetpath names="/01_host_imu/" tstamps="/8e641c1a-85a0-5f3e-8057-38c203fa3311/"/>
+      <tstamps>571bf2de-942b-5db7-9a07-5d5d87bb96a7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C2</footprint>
+      <fields>
+        <field name="MPN">100nF10V X7R0201</field>
+        <field name="Footprint">ExtensionV13:FP_C2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C2" description=""/>
+      <property name="MPN" value="100nF10V X7R0201"/>
+      <property name="Sheetname" value="01_host_imu"/>
+      <property name="Sheetfile" value="01_host_imu.kicad_sch"/>
+      <sheetpath names="/01_host_imu/" tstamps="/8e641c1a-85a0-5f3e-8057-38c203fa3311/"/>
+      <tstamps>f193ed47-8e91-5cd2-a471-a569f7c9b5b2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>1uF</value>
+      <footprint>ExtensionV13:FP_C3</footprint>
+      <fields>
+        <field name="MPN">1uF</field>
+        <field name="Footprint">ExtensionV13:FP_C3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C3" description=""/>
+      <property name="MPN" value="1uF"/>
+      <property name="Sheetname" value="01_host_imu"/>
+      <property name="Sheetfile" value="01_host_imu.kicad_sch"/>
+      <sheetpath names="/01_host_imu/" tstamps="/8e641c1a-85a0-5f3e-8057-38c203fa3311/"/>
+      <tstamps>6a306d11-4c7a-5e27-9b3a-7da038d8cf23</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>40P_SMD_BOTTOM_ENTRY</value>
+      <footprint>ExtensionV13:FP_J1</footprint>
+      <fields>
+        <field name="MPN">HLE-120-02-L-DV-BE library reference</field>
+        <field name="Footprint">ExtensionV13:FP_J1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="J1" description=""/>
+      <property name="MPN" value="HLE-120-02-L-DV-BE library reference"/>
+      <property name="Sheetname" value="01_host_imu"/>
+      <property name="Sheetfile" value="01_host_imu.kicad_sch"/>
+      <sheetpath names="/01_host_imu/" tstamps="/8e641c1a-85a0-5f3e-8057-38c203fa3311/"/>
+      <tstamps>c9ff041b-6819-5608-bf32-b5c6072ba81e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>BMI088</value>
+      <footprint>ExtensionV13:FP_U1</footprint>
+      <fields>
+        <field name="MPN">BMI088</field>
+        <field name="Footprint">ExtensionV13:FP_U1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="U1" description=""/>
+      <property name="MPN" value="BMI088"/>
+      <property name="Sheetname" value="01_host_imu"/>
+      <property name="Sheetfile" value="01_host_imu.kicad_sch"/>
+      <sheetpath names="/01_host_imu/" tstamps="/8e641c1a-85a0-5f3e-8057-38c203fa3311/"/>
+      <tstamps>5bf2702a-5cf3-5202-82ac-62287e423352</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>BODY_DATA_GND</value>
+      <footprint>ExtensionV13:FP_J2</footprint>
+      <fields>
+        <field name="MPN">BM02B-GHS-TBT</field>
+        <field name="Footprint">ExtensionV13:FP_J2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="J2" description=""/>
+      <property name="MPN" value="BM02B-GHS-TBT"/>
+      <property name="Sheetname" value="02_head_body_power"/>
+      <property name="Sheetfile" value="02_head_body_power.kicad_sch"/>
+      <sheetpath names="/02_head_body_power/" tstamps="/19e66ed7-d35e-5867-b359-cd6938c65045/"/>
+      <tstamps>f8a26de3-2faa-51e4-8af9-a9fb88e941eb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C20</footprint>
+      <fields>
+        <field name="MPN">100nF10V X7R0201</field>
+        <field name="Footprint">ExtensionV13:FP_C20</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C20" description=""/>
+      <property name="MPN" value="100nF10V X7R0201"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>eac37c4d-9b45-551e-961e-75592f6fb2fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C21</footprint>
+      <fields>
+        <field name="MPN">100nF10V X7R0201</field>
+        <field name="Footprint">ExtensionV13:FP_C21</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C21" description=""/>
+      <property name="MPN" value="100nF10V X7R0201"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>998eccee-91be-5405-9744-10cd840d923d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C22</footprint>
+      <fields>
+        <field name="MPN">100nF</field>
+        <field name="Footprint">ExtensionV13:FP_C22</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C22" description=""/>
+      <property name="MPN" value="100nF"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>a4974e1c-76e9-5805-bce3-c775fd2bcfa7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="D20">
+      <value>PESD5V0S1UL</value>
+      <footprint>ExtensionV13:FP_D20</footprint>
+      <fields>
+        <field name="MPN">PESD5V0S1UL</field>
+        <field name="Footprint">ExtensionV13:FP_D20</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="D20" description=""/>
+      <property name="MPN" value="PESD5V0S1UL"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>99da1aad-cd56-5949-b94c-b040db8b91a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R20">
+      <value>100k</value>
+      <footprint>ExtensionV13:FP_R20</footprint>
+      <fields>
+        <field name="MPN">100k</field>
+        <field name="Footprint">ExtensionV13:FP_R20</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R20" description=""/>
+      <property name="MPN" value="100k"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>3881c068-e354-5092-8d29-e0d365a34d4b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R21">
+      <value>47R</value>
+      <footprint>ExtensionV13:FP_R21</footprint>
+      <fields>
+        <field name="MPN">47R</field>
+        <field name="Footprint">ExtensionV13:FP_R21</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R21" description=""/>
+      <property name="MPN" value="47R"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>219ac792-28ef-5585-bc79-57604b26320b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R22">
+      <value>1k</value>
+      <footprint>ExtensionV13:FP_R22</footprint>
+      <fields>
+        <field name="MPN">1k</field>
+        <field name="Footprint">ExtensionV13:FP_R22</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R22" description=""/>
+      <property name="MPN" value="1k"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>163393a0-3601-5a0f-afa4-6e9a432019e0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R23">
+      <value>10k</value>
+      <footprint>ExtensionV13:FP_R23</footprint>
+      <fields>
+        <field name="MPN">10k</field>
+        <field name="Footprint">ExtensionV13:FP_R23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R23" description=""/>
+      <property name="MPN" value="10k"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>b44a17b6-922a-5c91-a93e-8c2adea93a12</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R24">
+      <value>0R FIT3V3</value>
+      <footprint>ExtensionV13:FP_R24</footprint>
+      <fields>
+        <field name="MPN">0R FIT3V3</field>
+        <field name="Footprint">ExtensionV13:FP_R24</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R24" description=""/>
+      <property name="MPN" value="0R FIT3V3"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>773ca099-aa2b-5a99-884e-640fcb0e7d88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R25">
+      <value>0R DNP5V</value>
+      <footprint>ExtensionV13:FP_R25</footprint>
+      <fields>
+        <field name="MPN">0R DNP5V</field>
+        <field name="Footprint">ExtensionV13:FP_R25</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R25" description=""/>
+      <property name="MPN" value="0R DNP5V"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>3ce8b96d-d597-5c4e-be93-2815d80e428c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R73">
+      <value>4.7k</value>
+      <footprint>ExtensionV13:FP_R73</footprint>
+      <fields>
+        <field name="MPN">4.7k 1% 0201</field>
+        <field name="Footprint">ExtensionV13:FP_R73</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R73" description=""/>
+      <property name="MPN" value="4.7k 1% 0201"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>12a24b30-7193-5178-8b16-0760ad516b5f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TXU0101DRYR</value>
+      <footprint>ExtensionV13:FP_U2</footprint>
+      <fields>
+        <field name="MPN">TXU0101DRYR</field>
+        <field name="Footprint">ExtensionV13:FP_U2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="U2" description=""/>
+      <property name="MPN" value="TXU0101DRYR"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>88ae8c82-bb27-52f0-b480-caf0247b07ac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>SN74LVC1G17DRYR</value>
+      <footprint>ExtensionV13:FP_U3</footprint>
+      <fields>
+        <field name="MPN">SN74LVC1G17DRYR</field>
+        <field name="Footprint">ExtensionV13:FP_U3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="U3" description=""/>
+      <property name="MPN" value="SN74LVC1G17DRYR"/>
+      <property name="Sheetname" value="03_half_duplex_bus"/>
+      <property name="Sheetfile" value="03_half_duplex_bus.kicad_sch"/>
+      <sheetpath names="/03_half_duplex_bus/" tstamps="/836e9d91-94aa-59b9-968c-efd3445fc864/"/>
+      <tstamps>796701a0-e10e-59f0-b82a-371493a8acb5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>10uF10V</value>
+      <footprint>ExtensionV13:FP_C30</footprint>
+      <fields>
+        <field name="MPN">10uF10V</field>
+        <field name="Footprint">ExtensionV13:FP_C30</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C30" description=""/>
+      <property name="MPN" value="10uF10V"/>
+      <property name="Sheetname" value="04_two_wire_fan"/>
+      <property name="Sheetfile" value="04_two_wire_fan.kicad_sch"/>
+      <sheetpath names="/04_two_wire_fan/" tstamps="/3afd8573-01cc-5227-97d2-1ba21cd4d5af/"/>
+      <tstamps>26c13cb1-80b8-5988-9ba1-54b587ee38a6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C31</footprint>
+      <fields>
+        <field name="MPN">100nF10V X7R0201</field>
+        <field name="Footprint">ExtensionV13:FP_C31</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C31" description=""/>
+      <property name="MPN" value="100nF10V X7R0201"/>
+      <property name="Sheetname" value="04_two_wire_fan"/>
+      <property name="Sheetfile" value="04_two_wire_fan.kicad_sch"/>
+      <sheetpath names="/04_two_wire_fan/" tstamps="/3afd8573-01cc-5227-97d2-1ba21cd4d5af/"/>
+      <tstamps>7fc5e873-7747-518e-934b-f81af1097e77</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F1">
+      <value>750mA FAST</value>
+      <footprint>ExtensionV13:FP_F1</footprint>
+      <fields>
+        <field name="MPN">0466.750NR</field>
+        <field name="Footprint">ExtensionV13:FP_F1</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="F1" description=""/>
+      <property name="MPN" value="0466.750NR"/>
+      <property name="Sheetname" value="04_two_wire_fan"/>
+      <property name="Sheetfile" value="04_two_wire_fan.kicad_sch"/>
+      <sheetpath names="/04_two_wire_fan/" tstamps="/3afd8573-01cc-5227-97d2-1ba21cd4d5af/"/>
+      <tstamps>ed18d197-c79e-5a63-afe9-d105ec3fb13f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>FAN_5V_2W</value>
+      <footprint>ExtensionV13:FP_J3</footprint>
+      <fields>
+        <field name="MPN">BM02B-GHS-TBT</field>
+        <field name="Footprint">ExtensionV13:FP_J3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="J3" description=""/>
+      <property name="MPN" value="BM02B-GHS-TBT"/>
+      <property name="Sheetname" value="04_two_wire_fan"/>
+      <property name="Sheetfile" value="04_two_wire_fan.kicad_sch"/>
+      <sheetpath names="/04_two_wire_fan/" tstamps="/3afd8573-01cc-5227-97d2-1ba21cd4d5af/"/>
+      <tstamps>edd3a29d-52d1-5c15-ba9a-7feda6302393</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C40</footprint>
+      <fields>
+        <field name="MPN">100nF10V X7R0201</field>
+        <field name="Footprint">ExtensionV13:FP_C40</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C40" description=""/>
+      <property name="MPN" value="100nF10V X7R0201"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>4ef46f06-913d-5779-a7ca-cccf26387bcf</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C41</footprint>
+      <fields>
+        <field name="MPN">100nF10V X7R0201</field>
+        <field name="Footprint">ExtensionV13:FP_C41</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C41" description=""/>
+      <property name="MPN" value="100nF10V X7R0201"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>7eca06c4-a74d-512a-807f-14b5dd7d5c31</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>10uF10V</value>
+      <footprint>ExtensionV13:FP_C42</footprint>
+      <fields>
+        <field name="MPN">10uF10V</field>
+        <field name="Footprint">ExtensionV13:FP_C42</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C42" description=""/>
+      <property name="MPN" value="10uF10V"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>7d25b0b8-fe0b-5620-916e-c735ed53070a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F2">
+      <value>500mA FAST</value>
+      <footprint>ExtensionV13:FP_F2</footprint>
+      <fields>
+        <field name="MPN">0466.500NR</field>
+        <field name="Footprint">ExtensionV13:FP_F2</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="F2" description=""/>
+      <property name="MPN" value="0466.500NR"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>64986d0c-898d-5092-abbe-67c4069fbff2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>WS2812B_4LED</value>
+      <footprint>ExtensionV13:FP_J4</footprint>
+      <fields>
+        <field name="MPN">BM03B-GHS-TBT</field>
+        <field name="Footprint">ExtensionV13:FP_J4</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="J4" description=""/>
+      <property name="MPN" value="BM03B-GHS-TBT"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>7017ffff-7dd9-5a0c-bf6e-a16ffe8a5a21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R40">
+      <value>220R</value>
+      <footprint>ExtensionV13:FP_R40</footprint>
+      <fields>
+        <field name="MPN">220R</field>
+        <field name="Footprint">ExtensionV13:FP_R40</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R40" description=""/>
+      <property name="MPN" value="220R"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>c0671d80-5276-50b6-b186-a2374fbcc7c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R41">
+      <value>100k</value>
+      <footprint>ExtensionV13:FP_R41</footprint>
+      <fields>
+        <field name="MPN">100k</field>
+        <field name="Footprint">ExtensionV13:FP_R41</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R41" description=""/>
+      <property name="MPN" value="100k"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>16c9ec52-f63a-5af5-85d5-7ce7a2536175</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R42">
+      <value>100k</value>
+      <footprint>ExtensionV13:FP_R42</footprint>
+      <fields>
+        <field name="MPN">100k</field>
+        <field name="Footprint">ExtensionV13:FP_R42</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R42" description=""/>
+      <property name="MPN" value="100k"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>8972e4da-e9e5-5a8b-b93f-3ea4a84126c9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TXU0101DRYR</value>
+      <footprint>ExtensionV13:FP_U5</footprint>
+      <fields>
+        <field name="MPN">TXU0101DRYR</field>
+        <field name="Footprint">ExtensionV13:FP_U5</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="U5" description=""/>
+      <property name="MPN" value="TXU0101DRYR"/>
+      <property name="Sheetname" value="05_ws2812b"/>
+      <property name="Sheetfile" value="05_ws2812b.kicad_sch"/>
+      <sheetpath names="/05_ws2812b/" tstamps="/ea8773aa-eb30-519a-bdbf-f6aa309e8a34/"/>
+      <tstamps>e0e79951-9e64-567e-b351-5cd85cfabff8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C60">
+      <value>1uF10V</value>
+      <footprint>ExtensionV13:FP_C60</footprint>
+      <fields>
+        <field name="MPN">1uF10V</field>
+        <field name="Footprint">ExtensionV13:FP_C60</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C60" description=""/>
+      <property name="MPN" value="1uF10V"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>d5ffc0b7-1455-50dd-bd17-0661f2a94002</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C61">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C61</footprint>
+      <fields>
+        <field name="MPN">100nF</field>
+        <field name="Footprint">ExtensionV13:FP_C61</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C61" description=""/>
+      <property name="MPN" value="100nF"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>401a9c67-6122-55c1-8962-9c1449b60531</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>TOF_VL53L8CX</value>
+      <footprint>ExtensionV13:FP_J6</footprint>
+      <fields>
+        <field name="MPN">BM08B-GHS-TBT</field>
+        <field name="Footprint">ExtensionV13:FP_J6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="J6" description=""/>
+      <property name="MPN" value="BM08B-GHS-TBT"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>05853c44-8b1a-5972-bad7-c3a94d6db858</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R60">
+      <value>0R</value>
+      <footprint>ExtensionV13:FP_R60</footprint>
+      <fields>
+        <field name="MPN">0R</field>
+        <field name="Footprint">ExtensionV13:FP_R60</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R60" description=""/>
+      <property name="MPN" value="0R"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>49a600b8-5029-5ef1-ac1a-02ae5ef0166b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R61">
+      <value>0R TUNE</value>
+      <footprint>ExtensionV13:FP_R61</footprint>
+      <fields>
+        <field name="MPN">0R TUNE</field>
+        <field name="Footprint">ExtensionV13:FP_R61</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R61" description=""/>
+      <property name="MPN" value="0R TUNE"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>738afb80-9573-52e1-9b77-2fc8d04628ae</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R62">
+      <value>0R TUNE</value>
+      <footprint>ExtensionV13:FP_R62</footprint>
+      <fields>
+        <field name="MPN">0R TUNE</field>
+        <field name="Footprint">ExtensionV13:FP_R62</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R62" description=""/>
+      <property name="MPN" value="0R TUNE"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>da41ff8e-e1ba-55f0-ab02-15d55de38cd3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R63">
+      <value>0R DNP</value>
+      <footprint>ExtensionV13:FP_R63</footprint>
+      <fields>
+        <field name="MPN">0R 0201</field>
+        <field name="Footprint">ExtensionV13:FP_R63</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R63" description=""/>
+      <property name="MPN" value="0R 0201"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>d077e462-5cf0-50aa-a9aa-de45f6b135be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R64">
+      <value>0R DNP</value>
+      <footprint>ExtensionV13:FP_R64</footprint>
+      <fields>
+        <field name="MPN">0R 0201</field>
+        <field name="Footprint">ExtensionV13:FP_R64</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R64" description=""/>
+      <property name="MPN" value="0R 0201"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>95c35d30-0648-59a6-a132-9edb71ef6d5a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R65">
+      <value>0R DNP</value>
+      <footprint>ExtensionV13:FP_R65</footprint>
+      <fields>
+        <field name="MPN">0R 0201</field>
+        <field name="Footprint">ExtensionV13:FP_R65</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R65" description=""/>
+      <property name="MPN" value="0R 0201"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>7659f10f-1177-5f19-94cb-19d0fd923eee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R66">
+      <value>0R DNP</value>
+      <footprint>ExtensionV13:FP_R66</footprint>
+      <fields>
+        <field name="MPN">0R 0201</field>
+        <field name="Footprint">ExtensionV13:FP_R66</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R66" description=""/>
+      <property name="MPN" value="0R 0201"/>
+      <property name="Sheetname" value="07_official_tof"/>
+      <property name="Sheetfile" value="07_official_tof.kicad_sch"/>
+      <property name="dnp"/>
+      <sheetpath names="/07_official_tof/" tstamps="/b7097bf9-59ec-500e-bd81-3bd529c9b9fb/"/>
+      <tstamps>6fb5bd23-0762-5227-8ae7-511664440e20</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C70">
+      <value>1uF10V</value>
+      <footprint>ExtensionV13:FP_C70</footprint>
+      <fields>
+        <field name="MPN">1uF10V</field>
+        <field name="Footprint">ExtensionV13:FP_C70</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C70" description=""/>
+      <property name="MPN" value="1uF10V"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>4565c1a1-3abe-5815-9171-6469ae8fec27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C71">
+      <value>10nF</value>
+      <footprint>ExtensionV13:FP_C71</footprint>
+      <fields>
+        <field name="MPN">10nF</field>
+        <field name="Footprint">ExtensionV13:FP_C71</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C71" description=""/>
+      <property name="MPN" value="10nF"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>d29a771f-1b32-53bc-be2f-05290e8960a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C72">
+      <value>100nF</value>
+      <footprint>ExtensionV13:FP_C72</footprint>
+      <fields>
+        <field name="MPN">100nF</field>
+        <field name="Footprint">ExtensionV13:FP_C72</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="C72" description=""/>
+      <property name="MPN" value="100nF"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>ab2aa98d-2a94-5487-af12-1201a79576ad</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="F3">
+      <value>250mA FAST</value>
+      <footprint>ExtensionV13:FP_F3</footprint>
+      <fields>
+        <field name="MPN">0466.250NR</field>
+        <field name="Footprint">ExtensionV13:FP_F3</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="F3" description=""/>
+      <property name="MPN" value="0466.250NR"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>546f55ba-735f-5a04-9976-5bc8319fed79</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>ILLUM_LED_0p5W</value>
+      <footprint>ExtensionV13:FP_J7</footprint>
+      <fields>
+        <field name="MPN">BM02B-GHS-TBT</field>
+        <field name="Footprint">ExtensionV13:FP_J7</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="J7" description=""/>
+      <property name="MPN" value="BM02B-GHS-TBT"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>1002b4a5-2807-51ce-a8b4-15f8a6cd935c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R70">
+      <value>0.75R 1%</value>
+      <footprint>ExtensionV13:FP_R70</footprint>
+      <fields>
+        <field name="MPN">RL0805FR-070R75L</field>
+        <field name="Footprint">ExtensionV13:FP_R70</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R70" description=""/>
+      <property name="MPN" value="RL0805FR-070R75L"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>a5302522-7c48-5c37-af44-49eb40e6047a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R71">
+      <value>100R</value>
+      <footprint>ExtensionV13:FP_R71</footprint>
+      <fields>
+        <field name="MPN">100R</field>
+        <field name="Footprint">ExtensionV13:FP_R71</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R71" description=""/>
+      <property name="MPN" value="100R"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>4f06a873-0eec-57bb-85ba-5b7ba5755f1b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R72">
+      <value>100k</value>
+      <footprint>ExtensionV13:FP_R72</footprint>
+      <fields>
+        <field name="MPN">100k</field>
+        <field name="Footprint">ExtensionV13:FP_R72</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="R72" description=""/>
+      <property name="MPN" value="100k"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>a27af485-9392-5c0f-84e0-c723fe724e88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>TPS92612DBVR</value>
+      <footprint>ExtensionV13:FP_U6</footprint>
+      <fields>
+        <field name="MPN">TPS92612DBVR</field>
+        <field name="Footprint">ExtensionV13:FP_U6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="ExtensionV13" part="U6" description=""/>
+      <property name="MPN" value="TPS92612DBVR"/>
+      <property name="Sheetname" value="08_illumination"/>
+      <property name="Sheetfile" value="08_illumination.kicad_sch"/>
+      <sheetpath names="/08_illumination/" tstamps="/d3f577d4-cc4f-5a34-8258-dd8f71cab514/"/>
+      <tstamps>5f61f309-58b7-50ae-bba0-7381a54eab19</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="ExtensionV13" part="C1">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C2">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C20">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C21">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C22">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C3">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C30">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C31">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C40">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C41">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C42">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10uF10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C60">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C61">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C70">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">1uF10V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C71">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">10nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="C72">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">100nF</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="D20">
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">PESD5V0S1UL</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="F1">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">750mA FAST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="F2">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">500mA FAST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="F3">
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">250mA FAST</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="J1">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">40P_SMD_BOTTOM_ENTRY</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="power_out"/>
+        <pin num="2" name="2" type="power_out"/>
+        <pin num="3" name="3" type="bidirectional"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="output"/>
+        <pin num="6" name="6" type="power_out"/>
+        <pin num="7" name="7" type="output"/>
+        <pin num="8" name="8" type="output"/>
+        <pin num="9" name="9" type="passive"/>
+        <pin num="10" name="10" type="input"/>
+        <pin num="11" name="11" type="output"/>
+        <pin num="12" name="12" type="output"/>
+        <pin num="13" name="13" type="input"/>
+        <pin num="14" name="14" type="passive"/>
+        <pin num="15" name="15" type="input"/>
+        <pin num="16" name="16" type="output"/>
+        <pin num="17" name="17" type="passive"/>
+        <pin num="18" name="18" type="input"/>
+        <pin num="19" name="19" type="output"/>
+        <pin num="20" name="20" type="passive"/>
+        <pin num="21" name="21" type="passive"/>
+        <pin num="22" name="22" type="passive"/>
+        <pin num="23" name="23" type="passive"/>
+        <pin num="24" name="24" type="passive"/>
+        <pin num="25" name="25" type="passive"/>
+        <pin num="26" name="26" type="passive"/>
+        <pin num="27" name="27" type="passive"/>
+        <pin num="28" name="28" type="passive"/>
+        <pin num="29" name="29" type="passive"/>
+        <pin num="30" name="30" type="passive"/>
+        <pin num="31" name="31" type="passive"/>
+        <pin num="32" name="32" type="passive"/>
+        <pin num="33" name="33" type="output"/>
+        <pin num="34" name="34" type="passive"/>
+        <pin num="35" name="35" type="passive"/>
+        <pin num="36" name="36" type="passive"/>
+        <pin num="37" name="37" type="passive"/>
+        <pin num="38" name="38" type="passive"/>
+        <pin num="39" name="39" type="passive"/>
+        <pin num="40" name="40" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="J2">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">BODY_DATA_GND</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="J3">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">FAN_5V_2W</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="J4">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">WS2812B_4LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="J6">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">TOF_VL53L8CX</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+        <pin num="5" name="5" type="passive"/>
+        <pin num="6" name="6" type="passive"/>
+        <pin num="7" name="7" type="passive"/>
+        <pin num="8" name="8" type="passive"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="J7">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">ILLUM_LED_0p5W</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="MP" name="MP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R20">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R21">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">47R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R22">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">1k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R23">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">10k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R24">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R FIT3V3</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R25">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R DNP5V</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R40">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">220R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R41">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R42">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R60">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R61">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R TUNE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R62">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R TUNE</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R63">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R DNP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R64">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R DNP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R65">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R DNP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R66">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0R DNP</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R70">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">0.75R 1%</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R71">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R72">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">100k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="R73">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">4.7k</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="U1">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">BMI088</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="INT2" type="output"/>
+        <pin num="2" name="NC_GND" type="power_in"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="DNC" type="no_connect"/>
+        <pin num="6" name="GNDIO" type="power_in"/>
+        <pin num="7" name="PS" type="input"/>
+        <pin num="8" name="SCL" type="input"/>
+        <pin num="9" name="SDA" type="bidirectional"/>
+        <pin num="10" name="SDO2" type="input"/>
+        <pin num="11" name="VDDIO" type="power_in"/>
+        <pin num="12" name="INT3" type="output"/>
+        <pin num="13" name="INT4" type="output"/>
+        <pin num="14" name="CSB1" type="input"/>
+        <pin num="15" name="SDO1" type="input"/>
+        <pin num="16" name="INT1" type="output"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="U2">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TXU0101DRYR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="A" type="input"/>
+        <pin num="4" name="BY" type="output"/>
+        <pin num="5" name="OE" type="input"/>
+        <pin num="6" name="VCCB" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="U3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">SN74LVC1G17DRYR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="A" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="Y" type="output"/>
+        <pin num="5" name="NC" type="no_connect"/>
+        <pin num="6" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="U5">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TXU0101DRYR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VCCA" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="A" type="input"/>
+        <pin num="4" name="BY" type="output"/>
+        <pin num="5" name="OE" type="input"/>
+        <pin num="6" name="VCCB" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="ExtensionV13" part="U6">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS92612DBVR</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="PWM" type="input"/>
+        <pin num="3" name="SUPPLY" type="power_in"/>
+        <pin num="4" name="IN" type="power_in"/>
+        <pin num="5" name="OUT" type="power_out"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="ExtensionV13">
+      <uri>${KIPRJMOD}/ExtensionV13.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="3V3" class="Default">
+      <node ref="C1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C40" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="1_1" pintype="power_out"/>
+      <node ref="J1" pin="17" pinfunction="17_17" pintype="passive"/>
+      <node ref="R24" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R60" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R73" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="VDDIO_11" pintype="power_in"/>
+      <node ref="U1" pin="14" pinfunction="CSB1_14" pintype="input"/>
+      <node ref="U1" pin="15" pinfunction="SDO1_15" pintype="input"/>
+      <node ref="U1" pin="3" pinfunction="VDD_3" pintype="power_in"/>
+      <node ref="U1" pin="7" pinfunction="PS_7" pintype="input"/>
+      <node ref="U2" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U3" pin="6" pinfunction="VCC_6" pintype="power_in"/>
+      <node ref="U5" pin="1" pinfunction="VCCA_1" pintype="power_in"/>
+      <node ref="U5" pin="5" pinfunction="OE_5" pintype="input"/>
+    </net>
+    <net code="2" name="5V_SYS" class="Default">
+      <node ref="F1" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="2_2" pintype="power_out"/>
+      <node ref="J1" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R25" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="3" name="BUS_RX_PROTECTED" class="Default">
+      <node ref="R22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U3" pin="2" pinfunction="A_2" pintype="input"/>
+    </net>
+    <net code="4" name="BUS_TX_EN" class="Default">
+      <node ref="J1" pin="11" pinfunction="11_11" pintype="output"/>
+      <node ref="R20" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="OE_5" pintype="input"/>
+    </net>
+    <net code="5" name="BUS_TX_RAW" class="Default">
+      <node ref="R21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="BY_4" pintype="output"/>
+    </net>
+    <net code="6" name="BUS_VIO" class="Default">
+      <node ref="C21" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R23" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R24" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R25" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="VCCB_6" pintype="power_in"/>
+    </net>
+    <net code="7" name="FAN_5V" class="Default">
+      <node ref="C30" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C31" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="8" name="GND" class="Default">
+      <node ref="C1" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C22" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C30" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C31" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C40" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C41" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C42" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C60" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C61" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C70" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C71" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="C72" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="D20" pin="2" pinfunction="A_2" pintype="passive"/>
+      <node ref="J1" pin="14" pinfunction="14_14" pintype="passive"/>
+      <node ref="J1" pin="20" pinfunction="20_20" pintype="passive"/>
+      <node ref="J1" pin="25" pinfunction="25_25" pintype="passive"/>
+      <node ref="J1" pin="30" pinfunction="30_30" pintype="passive"/>
+      <node ref="J1" pin="34" pinfunction="34_34" pintype="passive"/>
+      <node ref="J1" pin="39" pinfunction="39_39" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="6_6" pintype="power_out"/>
+      <node ref="J1" pin="9" pinfunction="9_9" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J2" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J3" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J4" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J6" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J7" pin="MP" pinfunction="MP_MP" pintype="passive"/>
+      <node ref="R20" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R41" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R42" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R72" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R73" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="SDO2_10" pintype="input"/>
+      <node ref="U1" pin="2" pinfunction="NC_GND_2" pintype="power_in"/>
+      <node ref="U1" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U1" pin="6" pinfunction="GNDIO_6" pintype="power_in"/>
+      <node ref="U2" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="GND_3" pintype="power_in"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="power_in"/>
+      <node ref="U6" pin="1" pinfunction="GND_1" pintype="power_in"/>
+    </net>
+    <net code="9" name="I2C2_SCL" class="Default">
+      <node ref="J1" pin="5" pinfunction="5_5" pintype="output"/>
+      <node ref="R62" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="SCL_8" pintype="input"/>
+    </net>
+    <net code="10" name="I2C2_SDA" class="Default">
+      <node ref="J1" pin="3" pinfunction="3_3" pintype="bidirectional"/>
+      <node ref="R61" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="SDA_9" pintype="bidirectional"/>
+    </net>
+    <net code="11" name="IMU_ACC_INT" class="Default">
+      <node ref="J1" pin="13" pinfunction="13_13" pintype="input"/>
+      <node ref="U1" pin="16" pinfunction="INT1_16" pintype="output"/>
+    </net>
+    <net code="12" name="IMU_GYR_INT" class="Default">
+      <node ref="J1" pin="15" pinfunction="15_15" pintype="input"/>
+      <node ref="U1" pin="12" pinfunction="INT3_12" pintype="output"/>
+    </net>
+    <net code="13" name="LIGHT_5V" class="Default">
+      <node ref="C70" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C72" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F3" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R70" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="SUPPLY_3" pintype="power_in"/>
+    </net>
+    <net code="14" name="LIGHT_EN" class="Default">
+      <node ref="R71" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R72" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="PWM_2" pintype="input"/>
+    </net>
+    <net code="15" name="LIGHT_LED_PLUS" class="Default">
+      <node ref="C71" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="OUT_5" pintype="power_out"/>
+    </net>
+    <net code="16" name="LIGHT_PWM" class="Default">
+      <node ref="J1" pin="33" pinfunction="33_33" pintype="output"/>
+      <node ref="R71" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="17" name="LIGHT_SENSE" class="Default">
+      <node ref="R70" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="U6" pin="4" pinfunction="IN_4" pintype="power_in"/>
+    </net>
+    <net code="18" name="NECK_DATA" class="Default">
+      <node ref="D20" pin="1" pinfunction="K_1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R21" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R22" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R23" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="19" name="RGB_5V" class="Default">
+      <node ref="C41" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C42" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="F2" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="VCCB_6" pintype="power_in"/>
+    </net>
+    <net code="20" name="RGB_DATA" class="Default">
+      <node ref="J4" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R40" pin="2" pinfunction="2_2" pintype="passive"/>
+      <node ref="R42" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="21" name="RGB_DRIVE" class="Default">
+      <node ref="R40" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="4" pinfunction="BY_4" pintype="output"/>
+    </net>
+    <net code="22" name="RGB_SPI_MOSI" class="Default">
+      <node ref="J1" pin="19" pinfunction="19_19" pintype="output"/>
+      <node ref="R41" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="A_3" pintype="input"/>
+    </net>
+    <net code="23" name="TOF_3V3" class="Default">
+      <node ref="C60" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="C61" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="1_1" pintype="passive"/>
+      <node ref="R60" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="24" name="TOF_INT" class="Default">
+      <node ref="J6" pin="6" pinfunction="6_6" pintype="passive"/>
+      <node ref="R64" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="25" name="TOF_INT_HOST" class="Default">
+      <node ref="J1" pin="18" pinfunction="18_18" pintype="input"/>
+      <node ref="R64" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="26" name="TOF_LPN" class="Default">
+      <node ref="J6" pin="5" pinfunction="5_5" pintype="passive"/>
+      <node ref="R63" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="27" name="TOF_LPN_HOST" class="Default">
+      <node ref="J1" pin="16" pinfunction="16_16" pintype="output"/>
+      <node ref="R63" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="28" name="TOF_MODE" class="Default">
+      <node ref="J6" pin="8" pinfunction="8_8" pintype="passive"/>
+      <node ref="R66" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="29" name="TOF_MODE_HOST" class="Default">
+      <node ref="J1" pin="7" pinfunction="7_7" pintype="output"/>
+      <node ref="R66" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="30" name="TOF_NCS" class="Default">
+      <node ref="J6" pin="7" pinfunction="7_7" pintype="passive"/>
+      <node ref="R65" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="31" name="TOF_NCS_HOST" class="Default">
+      <node ref="J1" pin="12" pinfunction="12_12" pintype="output"/>
+      <node ref="R65" pin="1" pinfunction="1_1" pintype="passive"/>
+    </net>
+    <net code="32" name="TOF_SCL" class="Default">
+      <node ref="J6" pin="4" pinfunction="4_4" pintype="passive"/>
+      <node ref="R62" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="33" name="TOF_SDA" class="Default">
+      <node ref="J6" pin="3" pinfunction="3_3" pintype="passive"/>
+      <node ref="R61" pin="2" pinfunction="2_2" pintype="passive"/>
+    </net>
+    <net code="34" name="UART3_RX" class="Default">
+      <node ref="J1" pin="10" pinfunction="10_10" pintype="input"/>
+      <node ref="U3" pin="4" pinfunction="Y_4" pintype="output"/>
+    </net>
+    <net code="35" name="UART3_TX" class="Default">
+      <node ref="J1" pin="8" pinfunction="8_8" pintype="output"/>
+      <node ref="U2" pin="3" pinfunction="A_3" pintype="input"/>
+    </net>
+    <net code="36" name="unconnected-(J1-Pad21)" class="Default">
+      <node ref="J1" pin="21" pinfunction="21_21" pintype="passive+no_connect"/>
+    </net>
+    <net code="37" name="unconnected-(J1-Pad22)" class="Default">
+      <node ref="J1" pin="22" pinfunction="22_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="38" name="unconnected-(J1-Pad23)" class="Default">
+      <node ref="J1" pin="23" pinfunction="23_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="39" name="unconnected-(J1-Pad24)" class="Default">
+      <node ref="J1" pin="24" pinfunction="24_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="40" name="unconnected-(J1-Pad26)" class="Default">
+      <node ref="J1" pin="26" pinfunction="26_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="41" name="unconnected-(J1-Pad27)" class="Default">
+      <node ref="J1" pin="27" pinfunction="27_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="42" name="unconnected-(J1-Pad28)" class="Default">
+      <node ref="J1" pin="28" pinfunction="28_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="43" name="unconnected-(J1-Pad29)" class="Default">
+      <node ref="J1" pin="29" pinfunction="29_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="44" name="unconnected-(J1-Pad31)" class="Default">
+      <node ref="J1" pin="31" pinfunction="31_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="45" name="unconnected-(J1-Pad32)" class="Default">
+      <node ref="J1" pin="32" pinfunction="32_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="46" name="unconnected-(J1-Pad35)" class="Default">
+      <node ref="J1" pin="35" pinfunction="35_35" pintype="passive+no_connect"/>
+    </net>
+    <net code="47" name="unconnected-(J1-Pad36)" class="Default">
+      <node ref="J1" pin="36" pinfunction="36_36" pintype="passive+no_connect"/>
+    </net>
+    <net code="48" name="unconnected-(J1-Pad37)" class="Default">
+      <node ref="J1" pin="37" pinfunction="37_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="49" name="unconnected-(J1-Pad38)" class="Default">
+      <node ref="J1" pin="38" pinfunction="38_38" pintype="passive+no_connect"/>
+    </net>
+    <net code="50" name="unconnected-(J1-Pad40)" class="Default">
+      <node ref="J1" pin="40" pinfunction="40_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="51" name="unconnected-(U1-DNC-Pad5)" class="Default">
+      <node ref="U1" pin="5" pinfunction="DNC_5" pintype="no_connect"/>
+    </net>
+    <net code="52" name="unconnected-(U1-INT2-Pad1)" class="Default">
+      <node ref="U1" pin="1" pinfunction="INT2_1" pintype="output+no_connect"/>
+    </net>
+    <net code="53" name="unconnected-(U1-INT4-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="INT4_13" pintype="output+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(U3-NC-Pad1)" class="Default">
+      <node ref="U3" pin="1" pinfunction="NC_1" pintype="no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(U3-NC-Pad5)" class="Default">
+      <node ref="U3" pin="5" pinfunction="NC_5" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

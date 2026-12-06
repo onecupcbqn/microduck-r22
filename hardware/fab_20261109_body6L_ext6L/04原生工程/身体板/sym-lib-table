@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "Microduck") (type "KiCad") (uri "${KIPRJMOD}/Microduck.kicad_sym") (options "") (descr "R15 application pin map and application-mode symbols"))
+)

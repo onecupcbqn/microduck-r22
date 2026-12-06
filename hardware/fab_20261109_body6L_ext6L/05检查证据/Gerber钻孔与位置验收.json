@@ -1,0 +1,106 @@
+{
+  "body": {
+    "zip": "01身体板打板上传/BODY_身体板_独立裸板_6L_20261109.zip",
+    "zip_sha256": "38666e5172b8e3134c2b22853a0e3d1dec7d820f9f575c0bb1bdb0aa02af6f59",
+    "source_sha256": "c740649911359cf9ae2625bcc996b4c0dc4c7042bbdf226e55039f2f903e4cb9",
+    "six_layers": [
+      {
+        "layer": 1,
+        "name": "F.Cu",
+        "via_flashes_checked": 271,
+        "sha256": "8e4a61672f5052c58ffd93598c607d4f6e4b6c7035581eccabbdb96647dcc333"
+      },
+      {
+        "layer": 2,
+        "name": "In1.Cu",
+        "via_flashes_checked": 271,
+        "sha256": "d88124f612213bd5fccfa40a854b904f79bc7c8df60e0b252112ee2a3ccbe1dd"
+      },
+      {
+        "layer": 3,
+        "name": "In2.Cu",
+        "via_flashes_checked": 271,
+        "sha256": "7327eedc79705edb3372e893d134a7a7bdbc8e83b7a84e6ac8109b230579a1d8"
+      },
+      {
+        "layer": 4,
+        "name": "In3.Cu",
+        "via_flashes_checked": 271,
+        "sha256": "9e62af27d4d3b2949edbe006e78b123b3f8b0d4e00a702c93c5ac20b59458eee"
+      },
+      {
+        "layer": 5,
+        "name": "In4.Cu",
+        "via_flashes_checked": 271,
+        "sha256": "a71ce680857046a41b9faff607957af5b2bf9036485166bc4b2669a1747fbe47"
+      },
+      {
+        "layer": 6,
+        "name": "B.Cu",
+        "via_flashes_checked": 271,
+        "sha256": "0d5baafad51ef537475ec9339f8be8778ce7d5d6ac70cb5f09adcb719b20b377"
+      }
+    ],
+    "drills_exactly_matched": 281,
+    "drill_types": {
+      "PTH": 277,
+      "NPTH": 4
+    },
+    "min_drill_mm": 0.3,
+    "positions_checked": 129,
+    "position_convention": "KiCad absolute origin (0,0), mm; X right/Y up; bottom not mirrored; native rotation, NOT JLC calibrated CPL",
+    "zip_14_files_crc_and_job_checked": true
+  },
+  "extension": {
+    "zip": "02扩展板打板上传/EXT_扩展板_独立裸板_6L_20261109.zip",
+    "zip_sha256": "d8bd628a665e69737d43a59fcd5d3edbfa761bce5bec84746aa501ef44462f28",
+    "source_sha256": "1466071e02c2df8e9506648d78c669092623135ff20cc652ad72fe7e6e30e80e",
+    "six_layers": [
+      {
+        "layer": 1,
+        "name": "F.Cu",
+        "via_flashes_checked": 133,
+        "sha256": "c5e510031a59e8fdc564cec8d21fd1593762a916b6deecc551da6a62d3122173"
+      },
+      {
+        "layer": 2,
+        "name": "In1.Cu",
+        "via_flashes_checked": 133,
+        "sha256": "07ac704d798768f60a1b32cc580914fd1254b76c9acc88f5b8ca11f281447236"
+      },
+      {
+        "layer": 3,
+        "name": "In2.Cu",
+        "via_flashes_checked": 133,
+        "sha256": "c32c9c3fc049065ea724b31a346a437ebef69dc0b128ecb6af6ad20fcbf78b98"
+      },
+      {
+        "layer": 4,
+        "name": "In3.Cu",
+        "via_flashes_checked": 133,
+        "sha256": "902045a27c1e59ee4afc170269af555605a38142ddd7c8ae90636cecf8d83650"
+      },
+      {
+        "layer": 5,
+        "name": "In4.Cu",
+        "via_flashes_checked": 133,
+        "sha256": "fb59003819d4d7d77c7ac3aa80a15cc45d52df4f49dc6d72c56afd3f3b24f08f"
+      },
+      {
+        "layer": 6,
+        "name": "B.Cu",
+        "via_flashes_checked": 133,
+        "sha256": "86303982045847e413d0c28e84717b15224f0e472fbe39ec7db7b303af611aae"
+      }
+    ],
+    "drills_exactly_matched": 173,
+    "drill_types": {
+      "PTH": 133,
+      "NPTH": 40
+    },
+    "min_drill_mm": 0.3,
+    "positions_checked": 51,
+    "position_convention": "KiCad absolute origin (0,0), mm; X right/Y up; bottom not mirrored; native rotation, NOT JLC calibrated CPL",
+    "zip_14_files_crc_and_job_checked": true
+  }
+}

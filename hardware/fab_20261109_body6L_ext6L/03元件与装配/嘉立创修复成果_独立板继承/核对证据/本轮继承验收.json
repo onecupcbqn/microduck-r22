@@ -1,0 +1,69 @@
+{
+  "native_sources": {
+    "body": {
+      "pcb_sha256": "c740649911359cf9ae2625bcc996b4c0dc4c7042bbdf226e55039f2f903e4cb9",
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "export",
+        "pos",
+        "--format",
+        "csv",
+        "--units",
+        "mm",
+        "--side",
+        "both",
+        "-o",
+        "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/嘉立创修复成果_独立板继承/核对证据/body_本次KiCad原生位置.csv",
+        "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb"
+      ],
+      "raw_sha256": "d214253029a7de52902f8147acde86231df9b0a04d52075786ad3a8eb4de5699"
+    },
+    "extension": {
+      "pcb_sha256": "1466071e02c2df8e9506648d78c669092623135ff20cc652ad72fe7e6e30e80e",
+      "command": [
+        "kicad-cli",
+        "pcb",
+        "export",
+        "pos",
+        "--format",
+        "csv",
+        "--units",
+        "mm",
+        "--side",
+        "both",
+        "-o",
+        "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/03元件与装配/嘉立创修复成果_独立板继承/核对证据/extension_本次KiCad原生位置.csv",
+        "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb"
+      ],
+      "raw_sha256": "816b040c2f042e350c6647c2b239cc0a421bf164625939e11198bf5a2caad4ba"
+    }
+  },
+  "source_170_CPL_sha256": "442ac6293e1ef837e7efea6803f61565e29ec28d7e5e9c19c3f90ea5929e0eed",
+  "full_BOM_positions": 171,
+  "CPL_positions": 170,
+  "body_CPL": 125,
+  "extension_CPL": 45,
+  "J7_manual_excluded": true,
+  "DNP9_excluded": true,
+  "original_30_corrections_accounted": 30,
+  "numbered_and_mechanical_pads_checked": 628,
+  "state_counts": {
+    "订货型号变化_原校准仅作参考需复核": 39,
+    "同型号同库几何_可继承原校准_仍需CAM确认": 120,
+    "继承原未决_缺直接库逐脚证据或库号需复核": 8,
+    "继承原未决_焊盘差异需CAM复核": 2,
+    "手焊插件_不进入SMT坐标": 1,
+    "排母型号未锁_坐标仅占位参考": 1
+  },
+  "extension_transform_CPL_mm": {
+    "X": -4.875,
+    "Y": -37,
+    "rotation_change": 0,
+    "mirror": false
+  },
+  "fresh_native_position_verification_errors": 0,
+  "old_library_offset_and_rotation_preservation_errors": 0,
+  "no_new_factory_platform_verification": true,
+  "CAD_Gerber_unchanged": true
+}

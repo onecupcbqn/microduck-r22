@@ -1,0 +1,29 @@
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: current input thresholds with actual rc, not ltc2954 or lm74502 macro
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+bat                                        8.4
+uv_kill                               0.896894
+input_ov                               1.05693
+uv_th                                     0.63
+input_ov_th                              1.333
+vovth#branch                                 0
+vuvth#branch                                 0
+vbat#branch                       -0.000101271
+
+
+No. of Data Rows : 50032
+ngspice-42 done
+
+STDERR:
+Using SPARSE 1.3 as Direct Linear Solver

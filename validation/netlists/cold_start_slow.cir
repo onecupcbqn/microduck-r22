@@ -1,0 +1,34 @@
+Cold-start imposed rail and CLAMP supply sequencing fixture
+* Current schematic protection network, vendor typical U6 + Q7
+.include "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib"
+.include "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib"
+VCLAMP CLAMP_3V3 0 PWL(0 0 1m 0 2m 3.3 8m 3.3)
+R30 SERVO_PWR OV_TOP 68100
+R31 OV_TOP OV_SENSE 1000
+R32 OV_SENSE 0 10000
+C34 OV_SENSE 0 1e-10
+VTHERR OV_SENSE COMP_PLUS 0
+XU6 COMP_PLUS CLAMP_3V3 0 OV_TRIP TLV4041R1
+R34 OV_TRIP DUMP_GATE 10
+R35 DUMP_GATE 0 100k
+* 5nF only legacy gate-load assumption; not a validated AO3400A switching model.
+CGATE DUMP_GATE 0 5n
+VMCU MCU_EN 0 3.3
+R28 MCU_EN EN_HW 10k
+R29 EN_HW 0 100k
+REN EN_HW 0 850k
+CEN EN_HW 0 100p
+XQ7 EN_HW OV_TRIP 0 DMG1012T
+VRAIL SERVO_PWR 0 PWL(0 0 1m 0 4m 9.3 8m 9.3)
+
+.control
+set numdgt=15
+set filetype=binary
+set wr_singlescale
+set wr_vecnames
+tran 200n 8m 0 200n
+
+wrdata waveforms/cold_start_slow.dat v(SERVO_PWR) v(OV_TRIP) v(DUMP_GATE) v(EN_HW) v(OV_SENSE) v(CLAMP_3V3)
+quit
+.endc
+.end

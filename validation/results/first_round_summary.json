@@ -1,0 +1,24 @@
+{
+  "board_pair": [
+    "body6",
+    "extension4"
+  ],
+  "two_layer_deferred": true,
+  "requirement_groups": 33,
+  "native_contracts": 72,
+  "firmware_passed": 10,
+  "spice_complete_local_models": 15,
+  "passive_sensitivity_complete": 24,
+  "sensitivity_measurement_pressure_cases": [
+    "ext_rgb_c1500"
+  ],
+  "source_unchanged": true,
+  "full_function_signoff": false,
+  "critical_gaps": [
+    "BMI088 drivers and end-to-end telemetry",
+    "battery power telemetry sender and mainboard receiver",
+    "actual servo bus protocol/HAL/Linux integration",
+    "4-layer extracted power/ground and dynamic models",
+    "hardware calibration and system validation"
+  ]
+}

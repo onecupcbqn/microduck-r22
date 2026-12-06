@@ -1,0 +1,19 @@
+I2C passive release; unknown host pull-up swept
+VCC VCC 0 3.3
+RPULL VCC SDA 1000
+R61 SDA LINE .001
+CLINE LINE 0 100p
+VREL EN 0 PWL(0 3.3 999n 3.3 1u 0 10u 0)
+SOD LINE 0 EN 0 SWMOD
+.model SWMOD SW(Ron=20 Roff=1e12 Vt=1.65 Vh=0)
+
+.control
+set numdgt=15
+set wr_singlescale
+set wr_vecnames
+tran 1n 1e-05 0 1n
+meas tran tr_30_70 TRIG v(LINE) VAL=.99 RISE=1 TARG v(LINE) VAL=2.31 RISE=1
+wrdata waveforms/ext_i2c_r1000_c100.dat v(LINE)
+quit
+.endc
+.end

@@ -1,0 +1,5 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:8:13:special	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:9:6:link_reset	0	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:10:6:link_init	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:11:6:link_feed	40	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:36:10:link_encode	160	static

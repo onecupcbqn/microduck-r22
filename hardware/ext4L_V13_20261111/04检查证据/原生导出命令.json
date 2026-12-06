@@ -1,0 +1,137 @@
+[
+  {
+    "cmd": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "gerbers",
+      "--layers",
+      "F.Cu,In1.Cu,In2.Cu,B.Cu,F.Mask,B.Mask,F.SilkS,B.SilkS,Edge.Cuts",
+      "--subtract-soldermask",
+      "--precision",
+      "6",
+      "-o",
+      "交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/",
+      "交付_扩展板降层方案_20261111/四层扩展板/02原生工程/V13_extension_board.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Plotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-F_Cu.gtl'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-In1_Cu.g1'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-In2_Cu.g2'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-B_Cu.gbl'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-F_Silkscreen.gto'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-B_Silkscreen.gbo'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-F_Mask.gts'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-B_Mask.gbs'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-Edge_Cuts.gm1'.\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "gerbers",
+      "--layers",
+      "F.Paste,B.Paste",
+      "--precision",
+      "6",
+      "-o",
+      "交付_扩展板降层方案_20261111/四层扩展板/04检查证据/paste_only/",
+      "交付_扩展板降层方案_20261111/四层扩展板/02原生工程/V13_extension_board.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Plotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/paste_only/V13_extension_board-F_Paste.gtp'.\nPlotted to '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/paste_only/V13_extension_board-B_Paste.gbp'.\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "drill",
+      "--format",
+      "excellon",
+      "--drill-origin",
+      "absolute",
+      "--excellon-units",
+      "mm",
+      "--excellon-separate-th",
+      "--generate-map",
+      "--generate-report",
+      "--report-path",
+      "交付_扩展板降层方案_20261111/四层扩展板/04检查证据/钻孔报告.txt",
+      "-o",
+      "交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/",
+      "交付_扩展板降层方案_20261111/四层扩展板/02原生工程/V13_extension_board.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Created file '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-PTH.drl'\nCreated file '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-NPTH.drl'\nCreated file '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-PTH-drl_map.pdf'.\nCreated file '交付_扩展板降层方案_20261111/四层扩展板/04检查证据/gerbers/V13_extension_board-NPTH-drl_map.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pos",
+      "--format",
+      "csv",
+      "--units",
+      "mm",
+      "--side",
+      "both",
+      "-o",
+      "交付_扩展板降层方案_20261111/四层扩展板/03自焊元件与装配/KiCad原生坐标_自焊定位.csv",
+      "交付_扩展板降层方案_20261111/四层扩展板/02原生工程/V13_extension_board.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Wrote position data to '交付_扩展板降层方案_20261111/四层扩展板/03自焊元件与装配/KiCad原生坐标_自焊定位.csv'.\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "ipcd356",
+      "-o",
+      "交付_扩展板降层方案_20261111/四层扩展板/04检查证据/电测网表.d356",
+      "交付_扩展板降层方案_20261111/四层扩展板/02原生工程/V13_extension_board.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Successfully created IPC-D-356 file\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--layers",
+      "F.Fab,F.SilkS,Edge.Cuts",
+      "--mode-single",
+      "--sketch-pads-on-fab-layers",
+      "--crossout-DNP-footprints-on-fab-layers",
+      "-o",
+      "交付_扩展板降层方案_20261111/四层扩展板/03自焊元件与装配/正面装配.pdf",
+      "交付_扩展板降层方案_20261111/四层扩展板/02原生工程/V13_extension_board.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Plotted to '交付_扩展板降层方案_20261111/四层扩展板/03自焊元件与装配/正面装配.pdf'.\nDone.\n",
+    "stderr": ""
+  },
+  {
+    "cmd": [
+      "kicad-cli",
+      "pcb",
+      "export",
+      "pdf",
+      "--layers",
+      "B.Fab,B.SilkS,Edge.Cuts",
+      "--mode-single",
+      "--sketch-pads-on-fab-layers",
+      "--crossout-DNP-footprints-on-fab-layers",
+      "-o",
+      "交付_扩展板降层方案_20261111/四层扩展板/03自焊元件与装配/背面装配_镜像.pdf",
+      "--mirror",
+      "交付_扩展板降层方案_20261111/四层扩展板/02原生工程/V13_extension_board.kicad_pcb"
+    ],
+    "exit": 0,
+    "stdout": "Plotted to '交付_扩展板降层方案_20261111/四层扩展板/03自焊元件与装配/背面装配_镜像.pdf'.\nDone.\n",
+    "stderr": ""
+  }
+]

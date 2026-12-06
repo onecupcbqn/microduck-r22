@@ -1,0 +1,3 @@
+PASS: voltage polarity/range, boot qualification, stale/gap hold, no active rail cut; 32000 randomized steps (31584 active)
+
+STDERR:

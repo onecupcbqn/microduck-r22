@@ -1,0 +1,739 @@
+[
+  {
+    "id": "ext_i2c_r1000_c100",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r1000_c100.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.093,
+    "log": "logs/ext_i2c_r1000_c100.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 1000,
+      "line_cap_pf": 100,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 8.472818e-08
+    },
+    "measurement_errors": [],
+    "sample_count": 10022,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "ef9494c54a0ba543a79fda550ff94113ad478898af224ffabff342f29e2e81e7",
+    "data_sha256": "49f87755c59af2966177bb41e7b10a2ca7283c24aa69fb30bdb84743d14b85b1",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r1000_c500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r1000_c500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.098,
+    "log": "logs/ext_i2c_r1000_c500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 1000,
+      "line_cap_pf": 500,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 4.236493e-07
+    },
+    "measurement_errors": [],
+    "sample_count": 10021,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "6e74f187ccdbf4d9da94c70bef1d021a686154f9c344aa7c1e255137111d0321",
+    "data_sha256": "13e2cbd9291b73ace52e42ce2d8eceacd4a60b5de1f7ee69a60e5fcf8fde2125",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r1000_c1500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r1000_c1500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.09,
+    "log": "logs/ext_i2c_r1000_c1500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 1000,
+      "line_cap_pf": 1500,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 1.270948e-06
+    },
+    "measurement_errors": [],
+    "sample_count": 10021,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "d4993688527beeb6500ce48432102af1cedb4b426dc68e4a0aafc49ea1d01ce7",
+    "data_sha256": "82dfdaec74d171a37dc7b58163cba288c7ea4fe782482198801ee1a1fef53828",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r2200_c100",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r2200_c100.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.089,
+    "log": "logs/ext_i2c_r2200_c100.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 2200,
+      "line_cap_pf": 100,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 1.864057e-07
+    },
+    "measurement_errors": [],
+    "sample_count": 10022,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "81cd35c82fbced46b6d0c4ea074fbe1481cc66a34a73bb8726a059ef4c9582a7",
+    "data_sha256": "4584681efc12333648cfa8466f58f76a09eab3007a89057aba964aef42675736",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r2200_c500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r2200_c500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.088,
+    "log": "logs/ext_i2c_r2200_c500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 2200,
+      "line_cap_pf": 500,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 9.32028e-07
+    },
+    "measurement_errors": [],
+    "sample_count": 10021,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "f81e5a319b2f0f2a3a55f1d807879b929cd91b197bbc874b708ee1c692806499",
+    "data_sha256": "1b5d841fbdbb65606e26d43c7edf54a348eaeb6b502a46173c36dbffc875901b",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r2200_c1500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r2200_c1500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.104,
+    "log": "logs/ext_i2c_r2200_c1500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 2200,
+      "line_cap_pf": 1500,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 2.796084e-06
+    },
+    "measurement_errors": [],
+    "sample_count": 10021,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "c493e2c225c79b2bfe9897f5f057a851e1b7db1cbd828900a28550c39b442e71",
+    "data_sha256": "774dd4d2690c91fce3c9edeec2c2dbb90567f98e44fff9950db021afaf17089c",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r4700_c100",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r4700_c100.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.091,
+    "log": "logs/ext_i2c_r4700_c100.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 4700,
+      "line_cap_pf": 100,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 3.9823e-07
+    },
+    "measurement_errors": [],
+    "sample_count": 10022,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "9db13b9d888ae35981d207fba1b1bf5bb128957dc47e0d5f54ff6e32697d0501",
+    "data_sha256": "a409ed009c73115ef1be261d0d0afc69b1dc9fcc2e29f88d22dd2a3baa3e18af",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r4700_c500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r4700_c500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.055,
+    "log": "logs/ext_i2c_r4700_c500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 4700,
+      "line_cap_pf": 500,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 1.99115e-06
+    },
+    "measurement_errors": [],
+    "sample_count": 10021,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "106c2860915fbb38ac219b88c477094fd5f02079dcf3a8a14d01d1b927822a54",
+    "data_sha256": "7ed3b4ea4f9e4130a41e5c867b41da35e906ea0ebe9d2be29fbcf00881ea5128",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_i2c_r4700_c1500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_i2c_r4700_c1500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.079,
+    "log": "logs/ext_i2c_r4700_c1500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "pullup_ohm": 4700,
+      "line_cap_pf": 1500,
+      "open_drain_ohm": 20,
+      "note": "No on-board I2C pull-up found; host/module effective pull-up is unknown."
+    },
+    "measurements": {
+      "tr_30_70": 5.973451e-06
+    },
+    "measurement_errors": [],
+    "sample_count": 10021,
+    "last_time": 9.999999999999999e-06,
+    "full_window": true,
+    "deck_sha256": "56f67ddafa1b81e61864efb1654f4c15a808ead8472ce66e465ee83e15012181",
+    "data_sha256": "8f313f4b316255f6b5fdc07e73715c4b03581276bdbfa4846f64b9aa39abf7e3",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_rgb_c100",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_rgb_c100.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.109,
+    "log": "logs/ext_rgb_c100.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "line_cap_pf": 100,
+      "series_ohm": 220,
+      "pulldown_ohm": 100000,
+      "note": "Synthetic pulse only; source ideal, LED threshold/timing and TXU0101 not modeled."
+    },
+    "measurements": {
+      "tr_10_90": 4.865461e-08,
+      "high_70_width": 3.322341e-07
+    },
+    "measurement_errors": [],
+    "sample_count": 10130,
+    "last_time": 1e-05,
+    "full_window": true,
+    "deck_sha256": "86eb91d6c1ac7db400c792fb9a18e957a72a89355c2c8628aa02de4f62dbf525",
+    "data_sha256": "b15854bb65b772e1df5c3e8fa53f9f5e7ea973ebc3a1656bc1dcbe7124382761",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_rgb_c500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_rgb_c500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.106,
+    "log": "logs/ext_rgb_c500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "line_cap_pf": 500,
+      "series_ohm": 220,
+      "pulldown_ohm": 100000,
+      "note": "Synthetic pulse only; source ideal, LED threshold/timing and TXU0101 not modeled."
+    },
+    "measurements": {
+      "tr_10_90": 2.4333e-07,
+      "high_70_width": 2.526144e-07
+    },
+    "measurement_errors": [],
+    "sample_count": 10116,
+    "last_time": 1e-05,
+    "full_window": true,
+    "deck_sha256": "340b583efb07fe661b19c2f3d89186cf82862915d8f3213bcd79de5ee5a4563c",
+    "data_sha256": "fb02587a93c9344e0acac4667da6fa723dc722b2f56844e73734dcf07536b259",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "ext_rgb_c1500",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/ext_rgb_c1500.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.106,
+    "log": "logs/ext_rgb_c1500.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "line_cap_pf": 1500,
+      "series_ohm": 220,
+      "pulldown_ohm": 100000,
+      "note": "Synthetic pulse only; source ideal, LED threshold/timing and TXU0101 not modeled."
+    },
+    "measurements": {},
+    "measurement_errors": [
+      " meas tran tr_10_90 trig v(data) val=.5 rise=1 targ v(data) val=4.5 rise=1 failed!",
+      " meas tran high_70_width trig v(data) val=3.5 rise=1 targ v(data) val=3.5 fall=1 failed!",
+      "Error: measure  tr_10_90  trig(TARG) : out of interval",
+      "Error: measure  high_70_width  trig(TRIG) : out of interval"
+    ],
+    "sample_count": 10102,
+    "last_time": 1e-05,
+    "full_window": true,
+    "deck_sha256": "e3d50583bfe03429c9f0b7b0bfd3113179dfe6c765b18caf1845229a3b5a072c",
+    "data_sha256": "0ed4a506503c008e7494e4657f165162e480b39a135d120520243087ee0036bd",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_500000_c100_r15",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_500000_c100_r15.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.266,
+    "log": "logs/pair_bus_500000_c100_r15.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 500000,
+      "line_cap_pf": 100,
+      "driver_ohm": 15,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 3.006623,
+      "head_rx_low": 0.1374319,
+      "body_rx_low": 0.2948846
+    },
+    "measurement_errors": [],
+    "sample_count": 16167,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "e1e66eadbab3f6c23e8458988acbbbe1aab32f42da7d3cd06fe42031fa82001d",
+    "data_sha256": "b81d3b642156288129eb7415b8a97aab1d0d3d25d51e13742811a61900db51b5",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_500000_c100_r80",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_500000_c100_r80.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.27,
+    "log": "logs/pair_bus_500000_c100_r80.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 500000,
+      "line_cap_pf": 100,
+      "driver_ohm": 80,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 3.006236,
+      "head_rx_low": 0.3046094,
+      "body_rx_low": 0.4446608
+    },
+    "measurement_errors": [],
+    "sample_count": 16167,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "a1730d000f2d8594b9b055ba0d213a3148ef9ba78b8d15dba60b3c46e3dcfded",
+    "data_sha256": "26cf87bbf777022c8e16730de53f99b50d3d8a8bda22bb4fdc8be1c0f9bd0968",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_500000_c500_r15",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_500000_c500_r15.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.269,
+    "log": "logs/pair_bus_500000_c500_r15.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 500000,
+      "line_cap_pf": 500,
+      "driver_ohm": 15,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 3.035133,
+      "head_rx_low": 0.1374335,
+      "body_rx_low": 0.2948936
+    },
+    "measurement_errors": [],
+    "sample_count": 16167,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "9a841622955ccab8a3897b3e903986e01b0d58da1cb9c711cfbc45c940388355",
+    "data_sha256": "924bfbe45b8804d73ef44ee03c402de9b7b443089ab733daa08fc324b77135d0",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_500000_c500_r80",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_500000_c500_r80.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.241,
+    "log": "logs/pair_bus_500000_c500_r80.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 500000,
+      "line_cap_pf": 500,
+      "driver_ohm": 80,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 3.033059,
+      "head_rx_low": 0.3060458,
+      "body_rx_low": 0.4465978
+    },
+    "measurement_errors": [],
+    "sample_count": 16167,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "0e132daf7b64f7f7c74078332512afb295b971227011da9e7536064c45b7b7be",
+    "data_sha256": "1d8478faafa968f605e3cb0dca4869903c5f08a79e906094737bd7289c8481c4",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_500000_c1500_r15",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_500000_c1500_r15.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.272,
+    "log": "logs/pair_bus_500000_c1500_r15.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 500000,
+      "line_cap_pf": 1500,
+      "driver_ohm": 15,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 3.105131,
+      "head_rx_low": 0.1409902,
+      "body_rx_low": 0.3027097
+    },
+    "measurement_errors": [],
+    "sample_count": 16167,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "c7d373f3299b30ef41063a4fbe9f54ec74fde43cba5136c6700c666591f42754",
+    "data_sha256": "2de1aecd54e92d8e30a416e61aa9fd54a6974e03e018afe1976e9da701a7e14a",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_500000_c1500_r80",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_500000_c1500_r80.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.262,
+    "log": "logs/pair_bus_500000_c1500_r80.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 500000,
+      "line_cap_pf": 1500,
+      "driver_ohm": 80,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 3.088318,
+      "head_rx_low": 0.3884841,
+      "body_rx_low": 0.5385107
+    },
+    "measurement_errors": [],
+    "sample_count": 16167,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "7466b88183817f6733b7432c4ad14326aae054035bbd07140ace96adde937ab2",
+    "data_sha256": "2b5c8fba435199bd39708afb8d5ae82f0427e27f190e887c5b816f96de526740",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_1000000_c100_r15",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_1000000_c100_r15.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.098,
+    "log": "logs/pair_bus_1000000_c100_r15.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 1000000,
+      "line_cap_pf": 100,
+      "driver_ohm": 15,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 2.933959,
+      "head_rx_low": 0.1374391,
+      "body_rx_low": 0.2949187
+    },
+    "measurement_errors": [],
+    "sample_count": 16230,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "d763e8a61a3159cf244d76b2a91dd12e613121ba5b7d8c9cc65f7a032218876e",
+    "data_sha256": "baf5beed8c59bf1eec6e74eea8c6e79874725f6972794f29beb7a76bbda60382",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_1000000_c100_r80",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_1000000_c100_r80.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.273,
+    "log": "logs/pair_bus_1000000_c100_r80.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 1000000,
+      "line_cap_pf": 100,
+      "driver_ohm": 80,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 2.937731,
+      "head_rx_low": 0.3078055,
+      "body_rx_low": 0.4488163
+    },
+    "measurement_errors": [],
+    "sample_count": 16230,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "a945767c2effbe0c7fa501866cda4e6534970111bf04462a6627d63acc437372",
+    "data_sha256": "f1bbc419af0aca33c1c223c8fa4b23a24df3ae1ff67c47b6f9a4f33d45ab854e",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_1000000_c500_r15",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_1000000_c500_r15.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.271,
+    "log": "logs/pair_bus_1000000_c500_r15.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 1000000,
+      "line_cap_pf": 500,
+      "driver_ohm": 15,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 2.649261,
+      "head_rx_low": 0.1399186,
+      "body_rx_low": 0.3005997
+    },
+    "measurement_errors": [],
+    "sample_count": 16230,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "9fe726e1441cd1af957dfdac9f9e238a07b9b3d549c867a94cbbfdb9d64c0a0a",
+    "data_sha256": "aebba789edb85305260bbcb0a21ba2e6f8ec63f32af98785c36f45b09f3734d1",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_1000000_c500_r80",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_1000000_c500_r80.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.268,
+    "log": "logs/pair_bus_1000000_c500_r80.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 1000000,
+      "line_cap_pf": 500,
+      "driver_ohm": 80,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 2.672294,
+      "head_rx_low": 0.3740669,
+      "body_rx_low": 0.5229545
+    },
+    "measurement_errors": [],
+    "sample_count": 16230,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "05a6cb582097971d111f3e0ee3cc7b67b4cf4b8e4c8bbb5aaf4a5019d4c7a447",
+    "data_sha256": "838056e1e877bf4ebf7067168d3468508c78f37b4ebe3869c1ce080c7e5dc629",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_1000000_c1500_r15",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_1000000_c1500_r15.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.097,
+    "log": "logs/pair_bus_1000000_c1500_r15.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 1000000,
+      "line_cap_pf": 1500,
+      "driver_ohm": 15,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 1.96187,
+      "head_rx_low": 0.2534377,
+      "body_rx_low": 0.459653
+    },
+    "measurement_errors": [],
+    "sample_count": 16230,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "2f799e65607a266b2954402a238e8f00d2f8c68f4143073302fa3cc8ca2b10b4",
+    "data_sha256": "952e715b51c251832fcc263bdffffbcef55ffc9ef65d0ac7c64a81933a6ee905",
+    "hardware_function_pass": false
+  },
+  {
+    "id": "pair_bus_1000000_c1500_r80",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/pair_bus_1000000_c1500_r80.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.28,
+    "log": "logs/pair_bus_1000000_c1500_r80.log",
+    "status": "COMPLETE_SENSITIVITY_ONLY",
+    "assumptions": {
+      "bit_rate": 1000000,
+      "line_cap_pf": 1500,
+      "driver_ohm": 80,
+      "esd_each_pf": 200,
+      "bias_v": 3.0,
+      "turnaround_gap_us": 2,
+      "note": "Ideal push-pull/OE, diode replaced by assumed 3.0V bias; no stubs/servo input/SI extraction."
+    },
+    "measurements": {
+      "idle_body": 2.108589,
+      "head_rx_low": 0.8263652,
+      "body_rx_low": 0.9626639
+    },
+    "measurement_errors": [],
+    "sample_count": 16230,
+    "last_time": 1.6e-05,
+    "full_window": true,
+    "deck_sha256": "7f675372ef8ff9955436a14897d6e9d85daeb405738274deb2b9a1985af63014",
+    "data_sha256": "223e50b5d1cb2f2cf6c5e052ee89abc856f21ec93c3e313ed1519e4d345cd694",
+    "hardware_function_pass": false
+  }
+]

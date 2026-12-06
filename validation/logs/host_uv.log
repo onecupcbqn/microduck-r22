@@ -1,0 +1,3 @@
+PASS: early UV warning/request, sag rejection, invalid ADC, wrap; normal shutdown still waits for final
+
+STDERR:

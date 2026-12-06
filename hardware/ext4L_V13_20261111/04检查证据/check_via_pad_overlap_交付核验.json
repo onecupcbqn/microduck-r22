@@ -1,0 +1,8 @@
+{
+  "via_count": 129,
+  "drill_below_030": 0,
+  "hole_pad_overlaps": [],
+  "via_copper_pad_overlaps": [],
+  "hole_paste_nominal_overlaps": [],
+  "method_note": "PAD effective-shape geometry, verify generated paste Gerber separately; nominal not manufacturing tolerance"
+}

@@ -1,0 +1,3 @@
+PASS: boot-held/glitch/short/long/gap/wrap classification; pause, ACK and overdue shutdown retain shared supply
+
+STDERR:

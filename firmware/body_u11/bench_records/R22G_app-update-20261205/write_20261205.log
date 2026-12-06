@@ -1,0 +1,7 @@
+2026-12-05T16:18:44 DEBUG stlink_fs_win32.c: Looking for chip description files in C:\Users\Administrator\AppData\Local\Microduck\R22G-Pose\releases\fd6c2fa806fe\sttools\share\stlink\config\chips
+PREWRITE OK 720054001950455547383020 1de59c69912e23f8b80621cad527b055e32067e1951376b2ddb8b09e4cce9dd8
+WRITE_RESULT 4294967295 '0x800)\r\n-> Flash page at 0x8002800 erased (size: 0x800)\r\n\r\n  1/6   pages written\r\n  2/6   pages written\r\n  3/6   pages written\r\n  4/6   pages written\r\n  5/6   pages written\r\n  6/6   pages written\r\n\r\nstlink_fwrite_flash() == -1\r\n2026-12-05T16:18:48 DEBUG stlink_fs_win32.c: Looking for chip description files in C:/Users/Administrator/AppData/Local/Temp/r22g_20261125_sttools/stlink-1.9.0-x86_64-w64-mingw32/bin/../share/stlink/config/chips\r\n2026-12-05T16:18:49 INFO common_legacy.c: STM32C011xx: 6 KiB SRAM, 16 KiB flash in at least 2 KiB pages.\r\n2026-12-05T16:18:49 INFO common_flash.c: Attempting to write 12288 (0x3000) bytes to stm32 address: 134217728 (0x8000000)\r\n2026-12-05T16:18:49 INFO flash_loader.c: Starting Flash write for WB/WL/G0/G4/L5/U5/C0/C5\r\n2026-12-05T16:19:02 ERROR common_flash.c: Flash programming error: 0x00000080\r\n2026-12-05T16:19:02 INFO common_legacy.c: Go to Thumb mode\r\n'
+READBACK 1 app-sha b6f3f4ee7e2d0bbb2bc4b64689be1f9c759af42fefa9a93c696b32b3fcfdc7d2 diff 10643 [560, 561, 562, 563, 564, 565, 566, 567] journal-slots 75
+Traceback (most recent call last):
+  File "<stdin>", line 91, in <module>
+RuntimeError: post-write mismatch

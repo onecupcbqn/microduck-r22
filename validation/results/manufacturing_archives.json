@@ -1,0 +1,44 @@
+[
+  {
+    "path": "/home/ubuntu/.t3/projects/project/microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/01身体板打板上传/BODY_身体板_独立裸板_6L_20261109.zip",
+    "sha256": "38666e5172b8e3134c2b22853a0e3d1dec7d820f9f575c0bb1bdb0aa02af6f59",
+    "crc_bad": null,
+    "entries": [
+      "body_R22G-B_Cu.gbl",
+      "body_R22G-B_Mask.gbs",
+      "body_R22G-B_Silkscreen.gbo",
+      "body_R22G-Edge_Cuts.gm1",
+      "body_R22G-F_Cu.gtl",
+      "body_R22G-F_Mask.gts",
+      "body_R22G-F_Silkscreen.gto",
+      "body_R22G-In1_Cu.g1",
+      "body_R22G-In2_Cu.g2",
+      "body_R22G-In3_Cu.g3",
+      "body_R22G-In4_Cu.g4",
+      "body_R22G-NPTH.drl",
+      "body_R22G-PTH.drl",
+      "body_R22G-job.gbrjob"
+    ],
+    "status": "PASS"
+  },
+  {
+    "path": "/home/ubuntu/.t3/projects/project/microduck/extension_layer_options_20261110/交付_扩展板降层方案_20261111/四层扩展板/01裸板打板上传/EXT_扩展板_四层_独立裸板_20261111.zip",
+    "sha256": "93785682249106fd82104412633a111a2b3980182671edac183dcf3332541f5e",
+    "crc_bad": null,
+    "entries": [
+      "V13_extension_board-B_Cu.gbl",
+      "V13_extension_board-B_Mask.gbs",
+      "V13_extension_board-B_Silkscreen.gbo",
+      "V13_extension_board-Edge_Cuts.gm1",
+      "V13_extension_board-F_Cu.gtl",
+      "V13_extension_board-F_Mask.gts",
+      "V13_extension_board-F_Silkscreen.gto",
+      "V13_extension_board-In1_Cu.g1",
+      "V13_extension_board-In2_Cu.g2",
+      "V13_extension_board-NPTH.drl",
+      "V13_extension_board-PTH.drl",
+      "V13_extension_board-job.gbrjob"
+    ],
+    "status": "PASS"
+  }
+]

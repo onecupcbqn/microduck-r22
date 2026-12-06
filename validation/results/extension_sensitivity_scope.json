@@ -1,0 +1,4 @@
+{
+  "cases": 24,
+  "note": "Includes current resistor network only. Neither six-layer nor four-layer distributed copper/ground return extracted. Not evidence of four-layer SI/EMI or real peripherals."
+}

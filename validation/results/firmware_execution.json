@@ -1,0 +1,421 @@
+[
+  {
+    "id": "compile_power",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/test_power_control.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/power"
+    ],
+    "exit_code": 0,
+    "seconds": 0.4,
+    "log": "logs/compile_power.log",
+    "run": {
+      "id": "host_power",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/power"
+      ],
+      "exit_code": 0,
+      "seconds": 0.003,
+      "log": "logs/host_power.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_completion_pattern",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/completion_pattern.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/test_completion_pattern.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/completion_pattern"
+    ],
+    "exit_code": 0,
+    "seconds": 0.105,
+    "log": "logs/compile_completion_pattern.log",
+    "run": {
+      "id": "host_completion_pattern",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/completion_pattern"
+      ],
+      "exit_code": 0,
+      "seconds": 0.002,
+      "log": "logs/host_completion_pattern.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_voltage",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/voltage_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/test_voltage_control.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/voltage"
+    ],
+    "exit_code": 0,
+    "seconds": 0.235,
+    "log": "logs/compile_voltage.log",
+    "run": {
+      "id": "host_voltage",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/voltage"
+      ],
+      "exit_code": 0,
+      "seconds": 0.003,
+      "log": "logs/host_voltage.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_voltage_feedback",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/voltage_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/tests/test_feedback.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/voltage_feedback"
+    ],
+    "exit_code": 0,
+    "seconds": 0.23,
+    "log": "logs/compile_voltage_feedback.log",
+    "run": {
+      "id": "host_voltage_feedback",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/voltage_feedback"
+      ],
+      "exit_code": 0,
+      "seconds": 0.004,
+      "log": "logs/host_voltage_feedback.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_button_power",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/voltage_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control/button_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control/test_button_control.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/button_power"
+    ],
+    "exit_code": 0,
+    "seconds": 0.349,
+    "log": "logs/compile_button_power.log",
+    "run": {
+      "id": "host_button_power",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/button_power"
+      ],
+      "exit_code": 0,
+      "seconds": 0.002,
+      "log": "logs/host_button_power.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_uv",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown/uv_shutdown.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown/test_uv_shutdown.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/uv"
+    ],
+    "exit_code": 0,
+    "seconds": 0.175,
+    "log": "logs/compile_uv.log",
+    "run": {
+      "id": "host_uv",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/uv"
+      ],
+      "exit_code": 0,
+      "seconds": 0.001,
+      "log": "logs/host_uv.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_shutdown_bus",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/shutdown_bus.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/test_shutdown_bus.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/shutdown_bus"
+    ],
+    "exit_code": 0,
+    "seconds": 0.26,
+    "log": "logs/compile_shutdown_bus.log",
+    "run": {
+      "id": "host_shutdown_bus",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/shutdown_bus"
+      ],
+      "exit_code": 0,
+      "seconds": 0.001,
+      "log": "logs/host_shutdown_bus.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_ack_120s",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/shutdown_bus.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/test_timed_shutdown.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/ack_120s"
+    ],
+    "exit_code": 0,
+    "seconds": 0.272,
+    "log": "logs/compile_ack_120s.log",
+    "run": {
+      "id": "host_ack_120s",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/ack_120s"
+      ],
+      "exit_code": 0,
+      "seconds": 0.003,
+      "log": "logs/host_ack_120s.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_final_tx",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/final_tx.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/test_final_tx.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/final_tx"
+    ],
+    "exit_code": 0,
+    "seconds": 0.125,
+    "log": "logs/compile_final_tx.log",
+    "run": {
+      "id": "host_final_tx",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/final_tx"
+      ],
+      "exit_code": 0,
+      "seconds": 0.002,
+      "log": "logs/host_final_tx.log"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "compile_prefab_integration",
+    "command": [
+      "gcc",
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-pedantic",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control/power_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control/voltage_control.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus/shutdown_bus.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown/uv_shutdown.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy/prefab_uv.c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy/test_prefab_uv.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/prefab_integration"
+    ],
+    "exit_code": 0,
+    "seconds": 0.463,
+    "log": "logs/compile_prefab_integration.log",
+    "run": {
+      "id": "host_prefab_integration",
+      "command": [
+        "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/build/prefab_integration"
+      ],
+      "exit_code": 0,
+      "seconds": 0.002,
+      "log": "logs/host_prefab_integration.log"
+    },
+    "status": "PASS"
+  }
+]

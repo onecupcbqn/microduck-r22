@@ -1,0 +1,38 @@
+[
+  {
+    "name": "baseline",
+    "flash_app": 13872,
+    "with_journal": 17968,
+    "fits_f4": false,
+    "flags": []
+  },
+  {
+    "name": "no_inline",
+    "flash_app": 13872,
+    "with_journal": 17968,
+    "fits_f4": false,
+    "flags": [
+      "-fno-inline"
+    ]
+  },
+  {
+    "name": "no_called_once",
+    "flash_app": 13872,
+    "with_journal": 17968,
+    "fits_f4": false,
+    "flags": [
+      "-fno-inline-functions-called-once"
+    ]
+  },
+  {
+    "name": "small_inline",
+    "flash_app": 13872,
+    "with_journal": 17968,
+    "fits_f4": false,
+    "flags": [
+      "-finline-limit=8",
+      "-fno-inline-functions-called-once",
+      "-fno-inline-small-functions"
+    ]
+  }
+]

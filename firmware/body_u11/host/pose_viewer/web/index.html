@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132220"><title>R22G 实时姿态 · MICRODUCK</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23142320'/%3E%3Cpath d='M5 22V10h4l6 7 6-7h6v12h-5v-6l-7 8-6-8v6z' fill='%23b8ef85'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="top-inner">
+    <div class="brand"><span class="brand-icon" aria-hidden="true"></span>MICRODUCK</div><span class="nav-rule"></span><span class="workspace">硬件工作台</span>
+    <span class="connection" id="connection" role="status"><i></i><span id="connection-text">正在连接</span></span>
+  </div></header>
+  <main>
+    <div class="intro"><div><div class="device-line"><span class="device-dot"></span>身体板 R22G <span class="slash">/</span> BMI088</div><h1>实时姿态</h1></div>
+      <div class="actions"><button id="zero" type="button" disabled><span class="aim-icon" aria-hidden="true"></span>航向归零</button><button id="pause" type="button" class="primary"><span class="pause-icon" aria-hidden="true"></span><span id="pause-label">暂停读取</span></button></div>
+    </div>
+    <div class="dashboard">
+      <section class="viewport panel" aria-labelledby="view-title">
+        <div class="stage-head"><h2 id="view-title">三维视图</h2><div class="views" role="group" aria-label="模型视角"><button data-view="iso" aria-pressed="true">轴测</button><button data-view="top" aria-pressed="false">俯视</button><button data-view="front" aria-pressed="false">正视</button></div></div>
+        <div id="stage" role="img" aria-label="身体板实时三维姿态，三色坐标轴固定在板上"><canvas id="fallback" aria-hidden="true"></canvas><span id="stage-note">正在连接实板…</span></div>
+        <div class="stage-foot"><span id="pose-label"><i></i>等待读数</span><div class="axis-legend" aria-label="板面坐标"><b class="ax">X</b><b class="ay">Y</b><b class="az">Z</b></div></div>
+      </section>
+      <section class="readouts panel" aria-labelledby="angles-title"><div class="panel-title"><h2 id="angles-title">姿态角</h2><span>单位 °</span></div>
+        <div class="angle" data-axis="x"><div class="angle-name"><b>横滚</b><small>ROLL · X</small></div><div class="angle-num"><output id="roll">—</output><span>°</span></div><div class="meter"><i id="roll-meter"></i></div></div>
+        <div class="angle" data-axis="y"><div class="angle-name"><b>俯仰</b><small>PITCH · Y</small></div><div class="angle-num"><output id="pitch">—</output><span>°</span></div><div class="meter"><i id="pitch-meter"></i></div></div>
+        <div class="angle" data-axis="z"><div class="angle-name"><b>相对航向</b><small>YAW · Z</small></div><div class="angle-num"><output id="yaw">—</output><span>°</span></div><div class="meter"><i id="yaw-meter"></i></div></div>
+        <div class="angle-foot"><span class="info-icon" aria-hidden="true">i</span>航向可归零，长时间使用会产生漂移。</div>
+      </section>
+    </div>
+    <section class="signals panel" aria-labelledby="signals-title"><div class="signals-head"><h2 id="signals-title">六轴波形</h2><div class="legend"><span class="ax">X</span><span class="ay">Y</span><span class="az">Z</span></div></div>
+      <div class="charts"><div class="chart"><div class="chart-title"><h3>加速度</h3><span>g</span></div><canvas id="acc-chart" aria-label="最近八秒的三轴加速度波形"></canvas><div class="times"><span>−8 s</span><span>−4 s</span><span>现在</span></div></div>
+      <div class="chart"><div class="chart-title"><h3>角速度</h3><span>°/s</span></div><canvas id="gyro-chart" aria-label="最近八秒的三轴角速度波形"></canvas><div class="times"><span>−8 s</span><span>−4 s</span><span>现在</span></div></div></div>
+    </section>
+    <footer><div class="source"><span class="port-icon" aria-hidden="true"></span><span id="firmware">ST-LINK / SWD</span></div><div class="stats"><span title="从板上的数据就绪中断到电脑读回，按板上毫秒时钟估算">采样到电脑 <b id="sample-age">—</b> ms</span><span>采样率 <b id="hz">—</b> Hz</span><span>样本序号 <b id="seq">—</b></span></div></footer>
+    <div id="notice" class="notice" role="status"></div>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body></html>

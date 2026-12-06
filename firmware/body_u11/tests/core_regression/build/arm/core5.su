@@ -1,0 +1,2 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/uv_shutdown.c:3:6:uv_init	16	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/uv_shutdown.c:12:6:uv_tick	32	static

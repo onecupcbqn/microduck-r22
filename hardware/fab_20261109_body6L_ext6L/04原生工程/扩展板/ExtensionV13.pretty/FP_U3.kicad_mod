@@ -1,0 +1,223 @@
+(footprint "FP_U3"
+(version 20241229)
+(generator "pcbnew")
+		(layer "F.Cu")
+		(descr "USON, 6 Pin (https://www.ti.com/lit/ds/symlink/sn74auc1g04.pdf#page=24), Solder Mask Defined")
+		(tags "USON NoLead DRY0006A")
+		(property "Reference" "U3"
+			(at 0 -2 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "38d9890a-903b-411c-abcf-2a92eebcfc87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "SN74LVC1G17DRYR"
+			(at 0 1.68 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0033035b-ea28-4736-84df-062d71377e96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c7e524e-ab8c-42e1-bcbd-275d48d07f14")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42590840-04ac-42eb-bc12-c63ae31e076d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC1G17DRYR"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca69ffab-530f-4eb8-8165-0ae697ee8880")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(solder_mask_margin -0.05)
+		(solder_paste_margin -0.05)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.75 -0.98)
+			(end -0.75 0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "745398a5-2832-4921-9e55-88fe1b43e7c9")
+		)
+		(fp_line
+			(start -0.75 0.98)
+			(end 0.75 0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "58b995a2-dd04-41f8-a3e8-681aa5e49e1b")
+		)
+		(fp_line
+			(start 0.75 -0.98)
+			(end -0.75 -0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "c2909424-d2ba-449e-9c3b-a7c854dba4b3")
+		)
+		(fp_line
+			(start 0.75 0.98)
+			(end 0.75 -0.98)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "bdc56a81-c613-4617-8f6e-336848910136")
+		)
+		(fp_line
+			(start -0.5 -0.475)
+			(end -0.25 -0.725)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8ba2ee8c-a065-4451-bb46-46b5fa54fa35")
+		)
+		(fp_line
+			(start -0.5 0.725)
+			(end -0.5 -0.475)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d00d749a-8646-4c49-985d-d994e53844fc")
+		)
+		(fp_line
+			(start -0.25 -0.725)
+			(end 0.5 -0.725)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d23a8daa-2ab4-4687-a02c-318cf17e6aee")
+		)
+		(fp_line
+			(start 0.5 -0.725)
+			(end 0.5 0.725)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "424bc1e1-e88f-4296-b45b-a612b6721030")
+		)
+		(fp_line
+			(start 0.5 0.725)
+			(end -0.5 0.725)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4a29ec84-3201-4091-b498-8ceceec5165b")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "d3dbe5cb-bb26-486b-946b-036757ee4125")
+			(effects
+				(font
+					(size 0.36 0.36)
+					(thickness 0.05)
+				)
+			)
+		)
+		(pad "1" smd rect
+			(at -0.275 -0.5)
+			(size 0.45 0.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "928b47eb-f45d-45de-bedd-05339404b0fa")
+		)
+		(pad "2" smd rect
+			(at -0.3 0)
+			(size 0.4 0.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "f3b88137-d0a9-4167-88ca-a2b01e60b08a")
+		)
+		(pad "3" smd rect
+			(at -0.3 0.5)
+			(size 0.4 0.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(zone_connect 2)
+			(uuid "bafb4d95-0c9e-48b5-838a-3eee1a3c8511")
+		)
+		(pad "4" smd rect
+			(at 0.3 0.5)
+			(size 0.4 0.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "7c17ac62-8f6c-4ef0-8540-648770dc8061")
+		)
+		(pad "5" smd rect
+			(at 0.3 0)
+			(size 0.4 0.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "7e65b8a9-2938-478c-85bf-1d4c8249cd7b")
+		)
+		(pad "6" smd rect
+			(at 0.3 -0.5)
+			(size 0.4 0.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(uuid "b1a97c9a-1ad8-46dc-bd30-7502deb84b7c")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/kicad/Package_SON.3dshapes/USON-6_1x1.45mm_P0.5mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

@@ -1,0 +1,5 @@
+# Full-resolution outputs stay on disk; avoid checkpointing generated bulk data.
+waveforms/
+build/
+__pycache__/
+scripts/__pycache__/

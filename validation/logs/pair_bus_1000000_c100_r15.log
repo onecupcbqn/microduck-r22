@@ -1,0 +1,40 @@
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: body6 + ext4 bus resistor/capacitor fixture
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+bias                                         3
+body                                         3
+head                                         3
+bdrv                                         0
+bbuf                                   4.5e-11
+bsw                                   1.44e-10
+boe                                          0
+hdrv                                         0
+hbuf                                   4.5e-11
+hsw                                   1.86e-10
+hoe                                          0
+vhoe#branch                                  0
+vhdrv#branch                             3e-12
+vboe#branch                                  0
+vbdrv#branch                             3e-12
+vbias#branch                            -6e-12
+
+
+No. of Data Rows : 16230
+idle_body           =  2.933959e+00
+head_rx_low         =  1.374391e-01
+body_rx_low         =  2.949187e-01
+ngspice-42 done
+
+STDERR:
+Using SPARSE 1.3 as Direct Linear Solver

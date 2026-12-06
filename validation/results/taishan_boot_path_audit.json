@@ -1,0 +1,256 @@
+{
+  "source": "microduck/taishan_40pin_assembly_review_20261108/sources/board_only.json",
+  "source_sha256": "65da49eec42f1369cb5bfdae3486e070a97426c1276b4846ca87240ef040c835",
+  "connections": {
+    "U19": [
+      {
+        "pin": "40",
+        "net": "GPIO3_B4"
+      },
+      {
+        "pin": "39",
+        "net": "GND"
+      },
+      {
+        "pin": "1",
+        "net": "VCC_3V3"
+      },
+      {
+        "pin": "2",
+        "net": "VCC5V0_SYS"
+      },
+      {
+        "pin": "3",
+        "net": "I2C2_SDA_M0"
+      },
+      {
+        "pin": "4",
+        "net": "VCC5V0_SYS"
+      },
+      {
+        "pin": "5",
+        "net": "I2C2_SCL_M0"
+      },
+      {
+        "pin": "6",
+        "net": "GND"
+      },
+      {
+        "pin": "7",
+        "net": "CLK1_M0_GPIO1_A4"
+      },
+      {
+        "pin": "8",
+        "net": "UART3_TX_M1"
+      },
+      {
+        "pin": "9",
+        "net": "GND"
+      },
+      {
+        "pin": "10",
+        "net": "UART3_RX_M1"
+      },
+      {
+        "pin": "11",
+        "net": "GPIO3_A1"
+      },
+      {
+        "pin": "12",
+        "net": "PWM14_M0"
+      },
+      {
+        "pin": "13",
+        "net": "GPIO3_A2"
+      },
+      {
+        "pin": "14",
+        "net": "GND"
+      },
+      {
+        "pin": "15",
+        "net": "GPIO3_A3"
+      },
+      {
+        "pin": "16",
+        "net": "GPIO3_A4"
+      },
+      {
+        "pin": "17",
+        "net": "VCC_3V3"
+      },
+      {
+        "pin": "18",
+        "net": "GPIO3_A5"
+      },
+      {
+        "pin": "19",
+        "net": "SPI3_MOSI_M1"
+      },
+      {
+        "pin": "20",
+        "net": "GND"
+      },
+      {
+        "pin": "21",
+        "net": "SPI3_MISO_M1"
+      },
+      {
+        "pin": "22",
+        "net": "GPIO3_A6"
+      },
+      {
+        "pin": "23",
+        "net": "SPI3_CLK_M1"
+      },
+      {
+        "pin": "24",
+        "net": "SPI3_CS0_M1"
+      },
+      {
+        "pin": "25",
+        "net": "GND"
+      },
+      {
+        "pin": "26",
+        "net": "GPIO3_A7"
+      },
+      {
+        "pin": "27",
+        "net": "I2C3_SDA_M1"
+      },
+      {
+        "pin": "28",
+        "net": "I2C3_SCL_M1"
+      },
+      {
+        "pin": "29",
+        "net": "GPIO3_B0"
+      },
+      {
+        "pin": "30",
+        "net": "GND"
+      },
+      {
+        "pin": "31",
+        "net": "GPIO3_C2"
+      },
+      {
+        "pin": "32",
+        "net": "PWM15_IR_M0"
+      },
+      {
+        "pin": "33",
+        "net": "PWM8_M0"
+      },
+      {
+        "pin": "34",
+        "net": "GND"
+      },
+      {
+        "pin": "35",
+        "net": "PWM9_M0"
+      },
+      {
+        "pin": "36",
+        "net": "GPIO3_C3"
+      },
+      {
+        "pin": "37",
+        "net": "GPIO0_B7"
+      },
+      {
+        "pin": "38",
+        "net": "GPIO3_B3"
+      }
+    ],
+    "U21": [
+      {
+        "pin": "52",
+        "net": "PWRON_KEY"
+      },
+      {
+        "pin": "54",
+        "net": "VCC3V3_SYS"
+      },
+      {
+        "pin": "61",
+        "net": "$26N6492"
+      }
+    ],
+    "SW3": [
+      {
+        "pin": "1",
+        "net": "$14N27791"
+      },
+      {
+        "pin": "2",
+        "net": "$14N27791"
+      },
+      {
+        "pin": "3",
+        "net": "GND"
+      },
+      {
+        "pin": "4",
+        "net": "GND"
+      }
+    ],
+    "R121": [
+      {
+        "pin": "2",
+        "net": "PWRON_KEY"
+      },
+      {
+        "pin": "1",
+        "net": "$14N27791"
+      }
+    ],
+    "C154": [
+      {
+        "pin": "2",
+        "net": "GND"
+      },
+      {
+        "pin": "1",
+        "net": "PWRON_KEY"
+      }
+    ],
+    "R48": [
+      {
+        "pin": "2",
+        "net": "VCC5V0_SYS"
+      },
+      {
+        "pin": "1",
+        "net": "$26N6492"
+      }
+    ],
+    "R51": [
+      {
+        "pin": "2",
+        "net": "$26N6492"
+      },
+      {
+        "pin": "1",
+        "net": "GND"
+      }
+    ],
+    "C151": [
+      {
+        "pin": "2",
+        "net": "$26N6492"
+      },
+      {
+        "pin": "1",
+        "net": "GND"
+      }
+    ]
+  },
+  "pwrkey_on_40pin": false,
+  "uart3_is_pwrkey": false,
+  "vdc_supply_edge_path_present": true,
+  "cold_boot_tested": false,
+  "poweroff_uart_boot_tested": false,
+  "pmic_datasheet": "https://atta.szlcsc.com/upload/public/pdf/source/20240126/F65B38A152E6EF59E85755BE54B41266.pdf"
+}

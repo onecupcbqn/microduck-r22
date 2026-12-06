@@ -1,0 +1,3 @@
+PASS: all32 chars incl final stop bit drain before OE release (2804us mock); room/drain/OE faults bounded
+
+STDERR:

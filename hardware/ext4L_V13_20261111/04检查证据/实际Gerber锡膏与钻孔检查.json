@@ -1,0 +1,391 @@
+{
+  "method": "Gerbonara 1.6.3 parses actual Excellon and paste Gerbers; conservative paste aperture bounding-box distances, negative may be false positive for rounded apertures",
+  "paste_objects": {
+    "F": 87,
+    "B": 99
+  },
+  "via_count": 129,
+  "minimums": [
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        49.712,
+        -27.762
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          48.825,
+          -27.8
+        ],
+        [
+          49.425,
+          -26.099999999999998
+        ]
+      ],
+      "conservative_gap_mm": 0.137
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        48.072,
+        -42.877
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          48.3816,
+          -43.642
+        ],
+        [
+          49.651599999999995,
+          -42.112
+        ]
+      ],
+      "conservative_gap_mm": 0.1596
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        40.492,
+        -18.091
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          40.699999999999996,
+          -18.925
+        ],
+        [
+          42.4,
+          -18.325
+        ]
+      ],
+      "conservative_gap_mm": 0.163081
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        47.427,
+        -42.553
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          45.8416,
+          -43.642
+        ],
+        [
+          47.111599999999996,
+          -42.112
+        ]
+      ],
+      "conservative_gap_mm": 0.1654
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        51.557,
+        -36.175
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          50.921600000000005,
+          -38.052
+        ],
+        [
+          52.1916,
+          -36.522
+        ]
+      ],
+      "conservative_gap_mm": 0.197
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        43.3,
+        -29.05
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          43.15,
+          -28.7
+        ],
+        [
+          43.35,
+          -28.349999999999998
+        ]
+      ],
+      "conservative_gap_mm": 0.2
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        42.95,
+        -37.25
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          43.3016,
+          -38.052
+        ],
+        [
+          44.5716,
+          -36.522
+        ]
+      ],
+      "conservative_gap_mm": 0.2016
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        39.85,
+        -43.1
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          38.2216,
+          -43.642
+        ],
+        [
+          39.4916,
+          -42.112
+        ]
+      ],
+      "conservative_gap_mm": 0.2084
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        51.375,
+        -17.262
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          51.075,
+          -16.900000000000002
+        ],
+        [
+          51.675,
+          -15.200000000000001
+        ]
+      ],
+      "conservative_gap_mm": 0.212
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        35.319,
+        -43.033
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          35.6816,
+          -43.642
+        ],
+        [
+          36.9516,
+          -42.112
+        ]
+      ],
+      "conservative_gap_mm": 0.2126
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        35.319,
+        -37.287
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          35.6816,
+          -38.052
+        ],
+        [
+          36.9516,
+          -36.522
+        ]
+      ],
+      "conservative_gap_mm": 0.2126
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        50.559,
+        -42.827
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          50.921600000000005,
+          -43.642
+        ],
+        [
+          52.1916,
+          -42.112
+        ]
+      ],
+      "conservative_gap_mm": 0.2126
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        55.1,
+        -37.95
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          53.461600000000004,
+          -38.052
+        ],
+        [
+          54.7316,
+          -36.522
+        ]
+      ],
+      "conservative_gap_mm": 0.2184
+    },
+    {
+      "side": "B",
+      "drill_xy_mm": [
+        34.027,
+        -35.978
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          34.32,
+          -35.754
+        ],
+        [
+          34.68,
+          -35.436
+        ]
+      ],
+      "conservative_gap_mm": 0.218816
+    },
+    {
+      "side": "B",
+      "drill_xy_mm": [
+        25.195,
+        -35.605
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          24.38,
+          -35.28
+        ],
+        [
+          25.02,
+          -34.739999999999995
+        ]
+      ],
+      "conservative_gap_mm": 0.219121
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        11.921,
+        -36.981
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          10.281600000000001,
+          -38.052
+        ],
+        [
+          11.5516,
+          -36.522
+        ]
+      ],
+      "conservative_gap_mm": 0.2194
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        29.701,
+        -37.286
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          28.0616,
+          -38.052
+        ],
+        [
+          29.3316,
+          -36.522
+        ]
+      ],
+      "conservative_gap_mm": 0.2194
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        53.09,
+        -42.763
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          53.461600000000004,
+          -43.642
+        ],
+        [
+          54.7316,
+          -42.112
+        ]
+      ],
+      "conservative_gap_mm": 0.2216
+    },
+    {
+      "side": "B",
+      "drill_xy_mm": [
+        18.2,
+        -34.55
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          18.246000000000002,
+          -34.18
+        ],
+        [
+          18.564,
+          -33.82
+        ]
+      ],
+      "conservative_gap_mm": 0.222848
+    },
+    {
+      "side": "F",
+      "drill_xy_mm": [
+        47.4,
+        -19.45
+      ],
+      "drill_dia_mm": 0.3,
+      "paste_bbox_mm": [
+        [
+          47.775,
+          -20.799999999999997
+        ],
+        [
+          48.775,
+          -18.0
+        ]
+      ],
+      "conservative_gap_mm": 0.225
+    }
+  ],
+  "bbox_overlaps_count": 0
+}

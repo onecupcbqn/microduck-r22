@@ -1,0 +1,470 @@
+[
+  {
+    "id": "EXT4_vs_EXT6_pin_nets",
+    "actual": [],
+    "expected": [],
+    "status": "PASS"
+  },
+  {
+    "id": "EXT4_vs_EXT6_values_DNP",
+    "actual": [],
+    "expected": [],
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J4.1",
+    "actual": "GND",
+    "expected": "GND",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J4.2",
+    "actual": "NECK_PWR",
+    "expected": "NECK_PWR",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J4.3",
+    "actual": "NECK_DATA",
+    "expected": "NECK_DATA",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J7.1",
+    "actual": "SWCLK",
+    "expected": "SWCLK",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J7.3",
+    "actual": "SWDIO",
+    "expected": "SWDIO",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J7.4",
+    "actual": "BODY_3V3",
+    "expected": "BODY_3V3",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J7.5",
+    "actual": "GND",
+    "expected": "GND",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:J7.6",
+    "actual": "NRST",
+    "expected": "NRST",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.10",
+    "actual": "VOLTAGE_PWM",
+    "expected": "VOLTAGE_PWM",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.6",
+    "actual": "SERVO_V_ADC",
+    "expected": "SERVO_V_ADC",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.9",
+    "actual": "POWER_KILL",
+    "expected": "POWER_KILL",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U4.6",
+    "actual": "BOOST_EN_HW",
+    "expected": "BOOST_EN_HW",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U6.A1",
+    "actual": "OV_TRIP",
+    "expected": "OV_TRIP",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U6.A2",
+    "actual": "OV_SENSE",
+    "expected": "OV_SENSE",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.5",
+    "actual": "BAT_ADC",
+    "expected": "BAT_ADC",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.7",
+    "actual": "CURRENT_ADC",
+    "expected": "CURRENT_ADC",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.11",
+    "actual": "TEMP_ADC",
+    "expected": "TEMP_ADC",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.18",
+    "actual": "I2C_SCL",
+    "expected": "I2C_SCL",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.19",
+    "actual": "I2C_SDA",
+    "expected": "I2C_SDA",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.20",
+    "actual": "IMU_ACC_INT",
+    "expected": "IMU_ACC_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U11.1",
+    "actual": "IMU_GYR_INT",
+    "expected": "IMU_GYR_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U12.8",
+    "actual": "I2C_SCL",
+    "expected": "I2C_SCL",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U12.9",
+    "actual": "I2C_SDA",
+    "expected": "I2C_SDA",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U12.16",
+    "actual": "IMU_ACC_INT",
+    "expected": "IMU_ACC_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "body6:U12.12",
+    "actual": "IMU_GYR_INT",
+    "expected": "IMU_GYR_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J2.1",
+    "actual": "GND",
+    "expected": "GND",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J2.2",
+    "actual": "NECK_DATA",
+    "expected": "NECK_DATA",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J3.1",
+    "actual": "GND",
+    "expected": "GND",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J3.2",
+    "actual": "FAN_5V",
+    "expected": "FAN_5V",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J4.1",
+    "actual": "GND",
+    "expected": "GND",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J4.2",
+    "actual": "RGB_DATA",
+    "expected": "RGB_DATA",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J4.3",
+    "actual": "RGB_5V",
+    "expected": "RGB_5V",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.1",
+    "actual": "TOF_3V3",
+    "expected": "TOF_3V3",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.2",
+    "actual": "GND",
+    "expected": "GND",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.3",
+    "actual": "TOF_SDA",
+    "expected": "TOF_SDA",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.4",
+    "actual": "TOF_SCL",
+    "expected": "TOF_SCL",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.5",
+    "actual": "TOF_LPN",
+    "expected": "TOF_LPN",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.6",
+    "actual": "TOF_INT",
+    "expected": "TOF_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.7",
+    "actual": "TOF_NCS",
+    "expected": "TOF_NCS",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J6.8",
+    "actual": "TOF_MODE",
+    "expected": "TOF_MODE",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J7.1",
+    "actual": "LIGHT_LED_PLUS",
+    "expected": "LIGHT_LED_PLUS",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J7.2",
+    "actual": "GND",
+    "expected": "GND",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J1.11",
+    "actual": "BUS_TX_EN",
+    "expected": "BUS_TX_EN",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J1.3",
+    "actual": "I2C2_SDA",
+    "expected": "I2C2_SDA",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J1.5",
+    "actual": "I2C2_SCL",
+    "expected": "I2C2_SCL",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:U3.6",
+    "actual": "3V3",
+    "expected": "3V3",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:U1.8",
+    "actual": "I2C2_SCL",
+    "expected": "I2C2_SCL",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:U1.9",
+    "actual": "I2C2_SDA",
+    "expected": "I2C2_SDA",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:U1.16",
+    "actual": "IMU_ACC_INT",
+    "expected": "IMU_ACC_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:U1.12",
+    "actual": "IMU_GYR_INT",
+    "expected": "IMU_GYR_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J1.13",
+    "actual": "IMU_ACC_INT",
+    "expected": "IMU_ACC_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "extension4:J1.15",
+    "actual": "IMU_GYR_INT",
+    "expected": "IMU_GYR_INT",
+    "status": "PASS"
+  },
+  {
+    "id": "body_DNP_F5",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "body_DNP_FB1",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "body_DNP_R37",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ext_DNP_R23",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ext_DNP_R25",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ext_DNP_R63",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ext_DNP_R64",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ext_DNP_R65",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ext_DNP_R66",
+    "actual": true,
+    "expected": true,
+    "status": "PASS"
+  },
+  {
+    "id": "ext_fitted_R24",
+    "actual": false,
+    "expected": false,
+    "status": "PASS"
+  },
+  {
+    "id": "body_sensor_component_R13",
+    "actual": {
+      "value": "100k",
+      "dnp": false
+    },
+    "expected": {
+      "value": "100k",
+      "dnp": false
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "body_sensor_component_R14",
+    "actual": {
+      "value": "22k",
+      "dnp": false
+    },
+    "expected": {
+      "value": "22k",
+      "dnp": false
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "body_sensor_component_R15",
+    "actual": {
+      "value": "1k",
+      "dnp": false
+    },
+    "expected": {
+      "value": "1k",
+      "dnp": false
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "body_sensor_component_C16",
+    "actual": {
+      "value": "100nF",
+      "dnp": false
+    },
+    "expected": {
+      "value": "100nF",
+      "dnp": false
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "body_sensor_component_R10",
+    "actual": {
+      "value": "4.7k",
+      "dnp": false
+    },
+    "expected": {
+      "value": "4.7k",
+      "dnp": false
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "body_sensor_component_R11",
+    "actual": {
+      "value": "4.7k",
+      "dnp": false
+    },
+    "expected": {
+      "value": "4.7k",
+      "dnp": false
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "body_spice_component_alignment",
+    "actual": [],
+    "expected": [],
+    "status": "PASS"
+  },
+  {
+    "id": "body_spice_pin_alignment",
+    "actual": [],
+    "expected": [],
+    "status": "PASS"
+  }
+]

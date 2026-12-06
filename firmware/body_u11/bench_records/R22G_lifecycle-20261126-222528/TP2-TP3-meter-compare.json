@@ -1,0 +1,42 @@
+{
+  "adc_run_finished_utc": "2026-11-26T14:52:21+00:00",
+  "method": "Read-only SWD. Verified target UID and image signature. Counts only fresh samples with increasing sequence.",
+  "ADC_mV_min_median_max": {
+    "samples": 16,
+    "seq_range": [
+      45011,
+      45884
+    ],
+    "sys_mv": [
+      7742,
+      7763.0,
+      7777
+    ],
+    "servo_mv": [
+      7170,
+      7189.5,
+      7205
+    ],
+    "vdda_mv": [
+      3286,
+      3292.0,
+      3297
+    ],
+    "en_states": [
+      0
+    ]
+  },
+  "DMM_prior_V_black_TP1": {
+    "TP2": 7.57,
+    "TP3": 6.98
+  },
+  "time_alignment": "DMM measured before ST-LINK replug. No meter reading captured during SWD acquisition.",
+  "ADC_median_minus_earlier_meter_mV": {
+    "SYS_RAW": 193.0,
+    "SERVO_PWR": 209.5
+  },
+  "difference_between_ADC_medians_mV": 573.5,
+  "boost_EN_PA7_sampled_levels": [
+    0
+  ]
+}

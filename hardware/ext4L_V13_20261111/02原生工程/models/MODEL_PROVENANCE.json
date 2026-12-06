@@ -1,0 +1,52 @@
+{
+  "J1": {
+    "file": "J1_HLE120_BE_nominal.step",
+    "kind": "reconstructed nominal geometry, not vendor CAD",
+    "length_mm": 50.8,
+    "body_width_mm": 5.08,
+    "body_height_mm": 3.05,
+    "source": "https://suddendocs.samtec.com/prints/hle-1xx-02-xxx-dv-xx-xx-x-xx-mkt.pdf",
+    "actual_socket_equivalence": "not established for PM008777 or unbranded parts",
+    "solids": 104
+  },
+  "STEP_topology_fix": "Planar FACE_SURFACE geometry; native GLB has real triangles for connector instances, not just file references.",
+  "legacy_unused_PicoBlade": {
+    "file": "J3_PicoBlade_mated_envelope.step",
+    "kind": "conservative mated envelope, not detailed header CAD",
+    "body_xy_from": "KiCad 10 footprint F.Fab",
+    "mated_height_mm": 5.2,
+    "tail_length_mm": 2.3,
+    "source": "https://www.molex.com/en-us/products/part-detail/530470210",
+    "solids": 3
+  },
+  "J2": {
+    "file": "kicad/Connector_JST.3dshapes/JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical.step",
+    "kind": "KiCad GH vertical header model copied into project",
+    "part": "BM02B-GHS-TBT",
+    "note": "Board header only; mating cable and assembly clearance require separate verification."
+  },
+  "J3": {
+    "file": "kicad/Connector_JST.3dshapes/JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical.step",
+    "kind": "KiCad GH vertical header model copied into project",
+    "part": "BM02B-GHS-TBT",
+    "note": "Board header only; mating cable and assembly clearance require separate verification."
+  },
+  "J7": {
+    "file": "kicad/Connector_JST.3dshapes/JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical.step",
+    "kind": "KiCad GH vertical header model copied into project",
+    "part": "BM02B-GHS-TBT",
+    "note": "Board header only; mating cable and assembly clearance require separate verification."
+  },
+  "J4": {
+    "file": "kicad/Connector_JST.3dshapes/JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical.step",
+    "kind": "KiCad GH vertical header model copied into project",
+    "part": "BM03B-GHS-TBT",
+    "note": "Board header only; mating cable and assembly clearance require separate verification."
+  },
+  "J6": {
+    "file": "kicad/Connector_JST.3dshapes/JST_GH_BM08B-GHS-TBT_1x08-1MP_P1.25mm_Vertical.step",
+    "kind": "KiCad GH vertical header model copied into project",
+    "part": "BM08B-GHS-TBT",
+    "note": "Board header only; mating cable and assembly clearance require separate verification."
+  }
+}

@@ -1,0 +1,10 @@
+﻿板,独立工程位号,历史拼板位号_仅对照,PCB原生标值,PCB原生封装,面,性质
+身体板,H1,H1,D3.5 NPTH,Body_R22C_Actual:FP_H1,Top,安装孔/机械结构不计元件实装
+身体板,H2,H2,D3.5 NPTH,Body_R22C_Actual:FP_H2,Top,安装孔/机械结构不计元件实装
+身体板,H3,H3,D3.5 NPTH,Body_R22C_Actual:FP_H3,Top,安装孔/机械结构不计元件实装
+身体板,H4,H4,D3.5 NPTH,Body_R22C_Actual:FP_H4,Top,安装孔/机械结构不计元件实装
+身体板,TP1,TP1,GND,Body_R22C_Actual:FP_TP1,Top,测试焊盘不采购
+身体板,TP2,TP2,SYS_RAW,Body_R22C_Actual:FP_TP2,Top,测试焊盘不采购
+身体板,TP3,TP3,SERVO_PWR,Body_R22C_Actual:FP_TP3,Bottom,测试焊盘不采购
+身体板,TP4,TP4,BODY_3V3,Body_R22C_Actual:FP_TP4,Bottom,测试焊盘不采购
+身体板,TP5,TP5,V_CMD,Body_R22C_Actual:FP_TP5,Top,测试焊盘不采购

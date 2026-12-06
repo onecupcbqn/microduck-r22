@@ -1,0 +1,34 @@
+[
+  {
+    "violations": 2,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "board": "body",
+    "fill": "stored",
+    "exit_code": 0
+  },
+  {
+    "violations": 2,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "board": "body",
+    "fill": "refilled",
+    "exit_code": 0
+  },
+  {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "board": "extension",
+    "fill": "stored",
+    "exit_code": 0
+  },
+  {
+    "violations": 0,
+    "unconnected_items": 0,
+    "schematic_parity": 0,
+    "board": "extension",
+    "fill": "refilled",
+    "exit_code": 0
+  }
+]

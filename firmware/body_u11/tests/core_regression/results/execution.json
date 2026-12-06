@@ -1,0 +1,54 @@
+{
+  "commands": [
+    {
+      "test": "run_unload",
+      "exit_code": 0,
+      "seconds": 10.903,
+      "log": "logs/run_unload_final.log"
+    },
+    {
+      "test": "run_pause",
+      "exit_code": 0,
+      "seconds": 10.29,
+      "log": "logs/run_pause_final.log"
+    },
+    {
+      "test": "run_codec",
+      "exit_code": 0,
+      "seconds": 0.415,
+      "log": "logs/run_codec_final.log"
+    },
+    {
+      "test": "run_faults",
+      "exit_code": 0,
+      "seconds": 0.916,
+      "log": "logs/run_faults_final.log"
+    },
+    {
+      "test": "run_pinmux",
+      "exit_code": 0,
+      "seconds": 0.215,
+      "log": "logs/run_pinmux_final.log"
+    },
+    {
+      "test": "run_linux_pty",
+      "exit_code": 0,
+      "seconds": 0.214,
+      "log": "logs/run_linux_pty_final.log"
+    },
+    {
+      "test": "measure_arm",
+      "exit_code": 0,
+      "seconds": 1.017,
+      "log": "logs/measure_arm_final.log"
+    },
+    {
+      "test": "run_native_fuzz",
+      "exit_code": 0,
+      "seconds": 81.6,
+      "log": "logs/run_native_fuzz_final.log"
+    }
+  ],
+  "all_commands_exit_zero": true,
+  "full_function_pass": false
+}

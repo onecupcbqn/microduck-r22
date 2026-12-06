@@ -1,0 +1,279 @@
+{
+  "checks": [
+    {
+      "name": "cold-entry register writes respect OE-low/remap/open-drain ordering",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "pads14/15 remap to PA9/PA10 USART1 AF1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PA8 bus OE is driven inactive only after latch reset",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "PB6/PB7 AF6 open-drain with external pull policy",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ADC pins are analog; key/dual-IMU IRQ pins are inputs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "power KILL/PWM/BOOST modes, SWD, HSI divider and unrelated SYSCFG bits are preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unsafe/active peripheral context1 refuses all writes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unsafe/active peripheral context2 refuses all writes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unsafe/active peripheral context3 refuses all writes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unsafe/active peripheral context4 refuses all writes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unsafe/active peripheral context5 refuses all writes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unsafe/active peripheral context6 refuses all writes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unsafe/active peripheral context7 refuses all writes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "missing cold-entry qualification or register bank refuses configuration",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all20 U11 physical nets/pin aliases match independent official UFQFPN20 capability map",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": 15,
+  "total": 15,
+  "pins": [
+    {
+      "pin": 1,
+      "net": "IMU_GYR_INT",
+      "board_pin": "PC15",
+      "selected_function": "GPIO/EXTI15",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 2,
+      "net": "BODY_3V3",
+      "board_pin": "VDD",
+      "selected_function": "supply",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 3,
+      "net": "GND",
+      "board_pin": "VSS",
+      "selected_function": "ground",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 4,
+      "net": "NRST",
+      "board_pin": "PF2",
+      "selected_function": "NRST",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 5,
+      "net": "BAT_ADC",
+      "board_pin": "PA0",
+      "selected_function": "ADC_IN0",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 6,
+      "net": "SERVO_V_ADC",
+      "board_pin": "PA1",
+      "selected_function": "ADC_IN1",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 7,
+      "net": "CURRENT_ADC",
+      "board_pin": "PA2",
+      "selected_function": "ADC_IN2",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 8,
+      "net": "KEY_IRQ_N",
+      "board_pin": "PA3",
+      "selected_function": "GPIO/EXTI3",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 9,
+      "net": "POWER_KILL",
+      "board_pin": "PA4",
+      "selected_function": "GPIO",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 10,
+      "net": "VOLTAGE_PWM",
+      "board_pin": "PA5",
+      "selected_function": "TIM1_CH1",
+      "af": 5,
+      "match": true
+    },
+    {
+      "pin": 11,
+      "net": "TEMP_ADC",
+      "board_pin": "PA6",
+      "selected_function": "ADC_IN6",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 12,
+      "net": "BOOST_EN",
+      "board_pin": "PA7",
+      "selected_function": "GPIO",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 13,
+      "net": "TX_ENABLE",
+      "board_pin": "PA8",
+      "selected_function": "GPIO",
+      "af": null,
+      "match": true
+    },
+    {
+      "pin": 14,
+      "net": "SERVO_TX",
+      "board_pin": "PA9/PA11",
+      "selected_function": "USART1_TX remap PA9",
+      "af": 1,
+      "match": true
+    },
+    {
+      "pin": 15,
+      "net": "SERVO_RX",
+      "board_pin": "PA10/PA12",
+      "selected_function": "USART1_RX remap PA10",
+      "af": 1,
+      "match": true
+    },
+    {
+      "pin": 16,
+      "net": "SWDIO",
+      "board_pin": "PA13",
+      "selected_function": "SWDIO",
+      "af": 0,
+      "match": true
+    },
+    {
+      "pin": 17,
+      "net": "SWCLK",
+      "board_pin": "PA14",
+      "selected_function": "SWCLK",
+      "af": 0,
+      "match": true
+    },
+    {
+      "pin": 18,
+      "net": "I2C_SCL",
+      "board_pin": "PB6",
+      "selected_function": "I2C1_SCL",
+      "af": 6,
+      "match": true
+    },
+    {
+      "pin": 19,
+      "net": "I2C_SDA",
+      "board_pin": "PB7",
+      "selected_function": "I2C1_SDA",
+      "af": 6,
+      "match": true
+    },
+    {
+      "pin": 20,
+      "net": "IMU_ACC_INT",
+      "board_pin": "PC14",
+      "selected_function": "GPIO/EXTI14",
+      "af": null,
+      "match": true
+    }
+  ],
+  "command": [
+    "gcc",
+    "-std=c11",
+    "-O1",
+    "-g",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-Wno-int-to-pointer-cast",
+    "-shared",
+    "-fPIC",
+    "-fsanitize=undefined",
+    "-DC011_HOST_TEST",
+    "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+    "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+    "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/c011_pinmux.c",
+    "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/pinmux_fixture.c",
+    "-o",
+    "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/pinmux.so"
+  ],
+  "vendor_definitions": "ST cmsis-device-c0 commit bcc8d94fecb767d1afb53d8c12a8f87ebeb503a2 plus ARM CMSIS5.9.0; hashes in evidence/vendor_sources.json",
+  "source": {
+    "url": "https://www.st.com/resource/en/datasheet/stm32c011f4.pdf",
+    "revision": "DS13866 Rev5 February2026",
+    "pages": [
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "local_pdf_frozen": false,
+    "method": "official web PDF inspected; curated bare pin/AF facts, actual vendor register definitions downloaded and frozen"
+  },
+  "board_netlist_sha256": "11281256b4463194ec6777c82f7dcbc41f9779c00b6aeee4a3362ad308dd0086",
+  "scope": "actual C pinmux writes against vendor register types in host model and independent net/pin capability audit. UART/I2C/ADC/PWM clocks/timing/IRQs/Flash/physical behavior not qualified; power control pins deliberately untouched."
+}

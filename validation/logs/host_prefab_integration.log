@@ -1,0 +1,6 @@
+PASS: frozen config, exact thresholds, short sag, fast request, rebound latch
+PASS: ADC qualification/age, 50 ms invalid, 10/11 ms scheduling, counter wrap
+PASS: 1 V/s +100 mV/5 ms/10 ms ramp: stop=1310 ms request=1310 ms, 20 ms dispatch bound=6670 mV (>5850); ACK+120000 ms timed CUT, common regulator stays on until CUT
+HOST POLICY TEST ONLY: no MCU binding, flashing, UART or Linux shutdown executed
+
+STDERR:

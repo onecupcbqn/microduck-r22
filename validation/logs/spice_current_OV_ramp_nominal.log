@@ -1,0 +1,178 @@
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: u6 reference and q7 pin order check using vendor macros
+
+Reducing trtol to 1 for xspice 'A' devices
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+clamp_3v3                                  3.3
+servo_pwr                                    9
+ov_top                                 1.25158
+ov_sense                                1.1378
+xu6.x_u4.n03175                              0
+xu6.n856401                                  0
+xu6.n21103                                   0
+xu6.x_u2.n20415                          -0.01
+xu6.v-_buffer                                0
+xu6.x_u2.n31340                           5.51
+xu6.x_u2.x_u1.out2                           0
+xu6.x_u2.x_u1.eout_int1                      0
+xu6.x_u2.n20155                           5.51
+xu6.in+buff                             1.1378
+xu6.v+_buffer                              3.3
+xu6.x_u2.n20826                              0
+xu6.x_u2.n20539                          -0.01
+xu6.x_u2.x_u21.out2                          0
+xu6.x_u2.x_u21.eout_int1                     0
+xu6.in-buff                               1.19
+xu6.x_u2.n20833                              0
+xu6.x_u2.x_u22.out2                          0
+xu6.x_u2.x_u22.eout_int1                     0
+xu6.x_u2.n20840                              0
+xu6.x_u2.x_u23.out2                          0
+xu6.x_u2.x_u23.eout_int1                     0
+xu6.x_u2.n20531                              0
+xu6.x_u2.x_u24.6                             0
+xu6.x_u2.x_u24.e1_int1                       0
+xu6.n21168                                   0
+xu6.x_u5.control_mid                         1
+xu6.x_u5.n778484                   6.06676e-10
+xu6.x_u5.mid                              1.65
+xu6.x_u5.x_u3.3                            2.3
+xu6.x_u5.x_u3.e1_int1                      2.3
+xu6.n856405                                  0
+xu6.x_u5.n774290                           2.3
+xu6.x_u5.n774212                           2.3
+xu6.x_u5.x_u7.vmid                        1.65
+xu6.x_u5.x_u7.evmid_int1                  1.65
+xu6.x_u5.x_u7.eout_int1                   1.65
+xu6.x_u5.1v                                  1
+xu6.x_u5.control_hiz                         0
+xu6.x_u5.n778496                   6.02054e-10
+xu6.x_u5.x_u8.6                              0
+xu6.x_u5.x_u8.e1_int1                        0
+xu6.n786723                                  0
+xu6.n21237                                   0
+xu6.x_u5.n789513                             1
+xu6.x_u5.x_u9.e2_int1                        1
+xu6.x_u5.x_u10.4                             1
+xu6.x_u5.x_u10.e1_int1                       1
+ov_trip                            6.06676e-10
+xu6.x_u5.n850209                   7.92176e-12
+xu6.x_u5.n8555962                  8.49554e-10
+xu6.x_u6.x_u1.evdd_new_int1                3.3
+xu6.x_u6.x_u1.evss_new_int1                  0
+xu6.x_u3.vmid                             1.65
+xu6.x_u3.evmid_int1                       1.65
+xu6.x_u3.vh                               0.01
+xu6.x_u3.evh_int1                         0.01
+xu6.n852568                               0.02
+xu6.x_u3.innnew                            1.2
+xu6.x_u3.einnnew_int1                      1.2
+xu6.x_u3.out                                 0
+xu6.x_u3.eout_int1                           0
+xu6.n843683                                3.3
+xu6.x_u7.x_u5.out2                           0
+xu6.x_u7.x_u5.eout_int1                      0
+xu6.x_u7.n16973                            3.3
+xu6.x_u7.n20377                           5.51
+xu6.x_u7.1v                                  1
+xu6.x_u7.x_u15.out2                          0
+xu6.x_u7.x_u15.eout_int1                     0
+xu6.x_u7.n20310                           1.44
+xu6.x_u7.x_u13.out1                        3.3
+xu6.x_u7.x_u13.eout_int1                   3.3
+xu6.x_u1.x_u1.evdd_new_int1             1.1378
+xu6.x_u1.x_u1.evss_new_int1               1.19
+xu6.in-                                   1.19
+dump_gate                          6.06615e-10
+mcu_en                                     3.3
+en_hw                                  2.96793
+xq7.1                                  2.96793
+xq7.3                              2.88847e-09
+xq7.12                                -2.96793
+xq7.14                                       0
+xq7.13                            -9.99999e-05
+xq7.15                                -2.96783
+b.xu6.x_u1.x_u1.bevss_new#branch               0
+b.xu6.x_u1.x_u1.bevdd_new#branch               0
+b.xu6.x_u7.x_u13.beout#branch                0
+b.xu6.x_u7.x_u15.beout#branch                0
+b.xu6.x_u7.x_u5.beout#branch                 0
+b.xu6.x_u3.beout#branch                      0
+b.xu6.x_u3.beinnnew#branch                   0
+b.xu6.x_u3.bevh#branch                       0
+b.xu6.x_u3.bevmid#branch                     0
+b.xu6.x_u6.x_u1.bevss_new#branch               0
+b.xu6.x_u6.x_u1.bevdd_new#branch               0
+b.xu6.x_u5.x_u10.be1#branch                  0
+b.xu6.x_u5.x_u9.be2#branch                   0
+b.xu6.x_u5.x_u8.be1#branch                   0
+b.xu6.x_u5.x_u7.beout#branch                 0
+b.xu6.x_u5.x_u7.bevmid#branch                0
+b.xu6.x_u5.x_u3.be1#branch                   0
+b.xu6.x_u2.x_u24.be1#branch                  0
+b.xu6.x_u2.x_u23.beout#branch                0
+b.xu6.x_u2.x_u22.beout#branch                0
+b.xu6.x_u2.x_u21.beout#branch                0
+b.xu6.x_u2.x_u1.beout#branch                 0
+v.xq7.vfb#branch                  -2.97783e-12
+l.xu6.x_u5.l_l1#branch            -2.97176e-12
+e.xq7.egd#branch                        0.0002
+e.xu6.e_e1#branch                            0
+e.xu6.x_u1.x_u1.evss_new#branch               0
+e.xu6.x_u1.x_u1.evdd_new#branch               0
+e.xu6.x_u7.x_u13.eout#branch                 0
+e.xu6.x_u7.x_u15.eout#branch                 0
+e.xu6.x_u7.x_u5.eout#branch                  0
+e.xu6.x_u3.eout#branch                       0
+e.xu6.x_u3.einnnew#branch                    0
+e.xu6.x_u3.evh#branch                        0
+e.xu6.x_u3.evmid#branch                      0
+e.xu6.x_u6.x_u1.evss_new#branch               0
+e.xu6.x_u6.x_u1.evdd_new#branch               0
+e.xu6.x_u5.x_u10.e1#branch          -1.001e-09
+e.xu6.x_u5.x_u9.e2#branch                    0
+e.xu6.x_u5.x_u8.e1#branch                    0
+e.xu6.x_u5.x_u7.eout#branch          -1.65e-12
+e.xu6.x_u5.x_u7.evmid#branch                 0
+e.xu6.x_u5.x_u3.e1#branch         -4.44089e-16
+e.xu6.x_u2.x_u24.e1#branch                   0
+e.xu6.x_u2.x_u23.eout#branch                 0
+e.xu6.x_u2.x_u22.eout#branch                 0
+e.xu6.x_u2.x_u21.eout#branch                 0
+e.xu6.x_u2.x_u1.eout#branch                  0
+vmcu#branch                       -3.32071e-05
+v.xu6.v_vref#branch                          0
+v.xu6.v_vhyst#branch                         0
+v.xu6.x_u7.v_vlogic#branch                   0
+v.xu6.x_u7.v_vs_max_set#branch               0
+v.xu6.x_u7.v_vs_min_set#branch               0
+v.xu6.x_u5.v_v1#branch             9.76012e-25
+v.xu6.x_u5.v_vlogic#branch                   0
+v.xu6.x_u2.v_vcmnn#branch                    0
+v.xu6.x_u2.v_vcmpp#branch                    0
+v.xu6.x_u2.v_vcmpn#branch                    0
+v.xu6.x_u2.v_vcmnp#branch                    0
+vrail#branch                       -0.00011378
+vclamp#branch                     -2.00028e-06
+
+ Reference value :  7.17128e-04
+ Reference value :  1.49322e-03
+ Reference value :  2.22995e-03
+ Reference value :  2.98855e-03
+ Reference value :  3.71137e-03
+ Reference value :  4.49145e-03
+No. of Data Rows : 50615
+ngspice-42 done
+
+STDERR:
+Using SPARSE 1.3 as Direct Linear Solver

@@ -1,0 +1,1296 @@
+{
+  "body6": {
+    "components": {
+      "C1": {
+        "value": "220nF",
+        "dnp": false
+      },
+      "C2": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C3": {
+        "value": "22uF",
+        "dnp": false
+      },
+      "C4": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C5": {
+        "value": "10nF",
+        "dnp": false
+      },
+      "C6": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C7": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C8": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C9": {
+        "value": "2.2uF",
+        "dnp": false
+      },
+      "C10": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C11": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C12": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C13": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C14": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C15": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C16": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C17": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C18": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C19": {
+        "value": "10nF",
+        "dnp": false
+      },
+      "C20": {
+        "value": "10nF",
+        "dnp": false
+      },
+      "C21": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C22": {
+        "value": "2.2uF",
+        "dnp": false
+      },
+      "C23": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C24": {
+        "value": "22uF",
+        "dnp": false
+      },
+      "C25": {
+        "value": "22uF",
+        "dnp": false
+      },
+      "C26": {
+        "value": "47uF",
+        "dnp": false
+      },
+      "C27": {
+        "value": "47uF",
+        "dnp": false
+      },
+      "C28": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C29": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C30": {
+        "value": "2.2nF",
+        "dnp": false
+      },
+      "C31": {
+        "value": "15pF",
+        "dnp": false
+      },
+      "C32": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C33": {
+        "value": "2.2uF",
+        "dnp": false
+      },
+      "C34": {
+        "value": "100pF",
+        "dnp": false
+      },
+      "C35": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C36": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C37": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "C38": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C39": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C40": {
+        "value": "10uF",
+        "dnp": false
+      },
+      "C41": {
+        "value": "10uF",
+        "dnp": false
+      },
+      "C42": {
+        "value": "10uF",
+        "dnp": false
+      },
+      "C43": {
+        "value": "22uF",
+        "dnp": false
+      },
+      "C44": {
+        "value": "220uF16V",
+        "dnp": false
+      },
+      "C45": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C46": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C47": {
+        "value": "1uF35V",
+        "dnp": false
+      },
+      "D1": {
+        "value": "SMF9.0A",
+        "dnp": false
+      },
+      "D2": {
+        "value": "PESD5V0S1UL",
+        "dnp": false
+      },
+      "D3": {
+        "value": "POWER_LED",
+        "dnp": false
+      },
+      "D4": {
+        "value": "BAS70L,315",
+        "dnp": false
+      },
+      "F1": {
+        "value": "10A FAST",
+        "dnp": false
+      },
+      "F2": {
+        "value": "3A FAST",
+        "dnp": false
+      },
+      "F3": {
+        "value": "3A FAST",
+        "dnp": false
+      },
+      "F4": {
+        "value": "3A FAST",
+        "dnp": false
+      },
+      "F5": {
+        "value": "2.5A FAST",
+        "dnp": true
+      },
+      "FB1": {
+        "value": "LOW_DCR_2A",
+        "dnp": true
+      },
+      "J1": {
+        "value": "BATTERY_2S_3P_PER_POLE",
+        "dnp": false
+      },
+      "J2": {
+        "value": "LEFT",
+        "dnp": false
+      },
+      "J3": {
+        "value": "RIGHT",
+        "dnp": false
+      },
+      "J4": {
+        "value": "NECK_HEAD",
+        "dnp": false
+      },
+      "J7": {
+        "value": "61300621021",
+        "dnp": false
+      },
+      "L1": {
+        "value": "1.5uH",
+        "dnp": false
+      },
+      "Q1": {
+        "value": "CSD18540Q5B",
+        "dnp": false
+      },
+      "Q2": {
+        "value": "CSD18540Q5B",
+        "dnp": false
+      },
+      "Q3": {
+        "value": "BSS84",
+        "dnp": false
+      },
+      "Q4": {
+        "value": "DMG1012T",
+        "dnp": false
+      },
+      "Q6": {
+        "value": "AO3400A",
+        "dnp": false
+      },
+      "Q7": {
+        "value": "DMG1012T",
+        "dnp": false
+      },
+      "R1": {
+        "value": "681k",
+        "dnp": false
+      },
+      "R2": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R3": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R4": {
+        "value": "82k",
+        "dnp": false
+      },
+      "R5": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R6": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R7": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R8": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R9": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R10": {
+        "value": "4.7k",
+        "dnp": false
+      },
+      "R11": {
+        "value": "4.7k",
+        "dnp": false
+      },
+      "R12": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R13": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R14": {
+        "value": "22k",
+        "dnp": false
+      },
+      "R15": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R16": {
+        "value": "150k",
+        "dnp": false
+      },
+      "R17": {
+        "value": "27k",
+        "dnp": false
+      },
+      "R18": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R19": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R20": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R21": {
+        "value": "221k",
+        "dnp": false
+      },
+      "R22": {
+        "value": "15k",
+        "dnp": false
+      },
+      "R23": {
+        "value": "470k",
+        "dnp": false
+      },
+      "R24": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R25": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R26": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R27": {
+        "value": "68k",
+        "dnp": false
+      },
+      "R28": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R29": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R30": {
+        "value": "68.1k",
+        "dnp": false
+      },
+      "R31": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R32": {
+        "value": "10k",
+        "dnp": false
+      },
+      "R34": {
+        "value": "10",
+        "dnp": false
+      },
+      "R35": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R36": {
+        "value": "0",
+        "dnp": false
+      },
+      "R37": {
+        "value": "0",
+        "dnp": true
+      },
+      "R39": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R40": {
+        "value": "33",
+        "dnp": false
+      },
+      "R41": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R42": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R43": {
+        "value": "47",
+        "dnp": false
+      },
+      "R44": {
+        "value": "47",
+        "dnp": false
+      },
+      "R45": {
+        "value": "47",
+        "dnp": false
+      },
+      "R46": {
+        "value": "2.7ohm1.5W_HP",
+        "dnp": false
+      },
+      "R47": {
+        "value": "4.7k",
+        "dnp": false
+      },
+      "RS1": {
+        "value": "10mOhm 1W",
+        "dnp": false
+      },
+      "RT1": {
+        "value": "NTC10k_B3380",
+        "dnp": false
+      },
+      "SW1": {
+        "value": "POWER_PAUSE",
+        "dnp": false
+      },
+      "TP1": {
+        "value": "GND",
+        "dnp": false
+      },
+      "TP2": {
+        "value": "SYS_RAW",
+        "dnp": false
+      },
+      "TP3": {
+        "value": "SERVO_PWR",
+        "dnp": false
+      },
+      "TP4": {
+        "value": "BODY_3V3",
+        "dnp": false
+      },
+      "TP5": {
+        "value": "V_CMD",
+        "dnp": false
+      },
+      "U1": {
+        "value": "LM74502DDFR",
+        "dnp": false
+      },
+      "U2": {
+        "value": "TPS70933DBVR",
+        "dnp": false
+      },
+      "U3": {
+        "value": "LTC2954ITS8-1#TRPBF",
+        "dnp": false
+      },
+      "U4": {
+        "value": "TPS61288RQQR",
+        "dnp": false
+      },
+      "U5": {
+        "value": "INA180A1IDBVR",
+        "dnp": false
+      },
+      "U6": {
+        "value": "TLV4041R1YKAR",
+        "dnp": false
+      },
+      "U7": {
+        "value": "TPS70933DBVR",
+        "dnp": false
+      },
+      "U8": {
+        "value": "TXU0101DCKR",
+        "dnp": false
+      },
+      "U9": {
+        "value": "SN74LVC1G17DCKR",
+        "dnp": false
+      },
+      "U10": {
+        "value": "MCP1703AT-5002E/CB",
+        "dnp": false
+      },
+      "U11": {
+        "value": "STM32C011F4U6TR",
+        "dnp": false
+      },
+      "U12": {
+        "value": "BMI088",
+        "dnp": false
+      }
+    },
+    "pins": {
+      "C4.1": "AON_VBAT",
+      "Q3.2": "AON_VBAT",
+      "R3.1": "AON_VBAT",
+      "U3.1": "AON_VBAT",
+      "C16.1": "BAT_ADC",
+      "R15.2": "BAT_ADC",
+      "U11.5": "BAT_ADC",
+      "R13.2": "BAT_ADC_DIV",
+      "R14.1": "BAT_ADC_DIV",
+      "R15.1": "BAT_ADC_DIV",
+      "C1.2": "BAT_FUSED",
+      "C2.1": "BAT_FUSED",
+      "F1.2": "BAT_FUSED",
+      "Q1.5": "BAT_FUSED",
+      "Q3.3": "BAT_FUSED",
+      "R1.1": "BAT_FUSED",
+      "U1.5": "BAT_FUSED",
+      "F1.1": "BAT_IN",
+      "J1.4": "BAT_IN",
+      "J1.5": "BAT_IN",
+      "J1.6": "BAT_IN",
+      "C10.1": "BODY_3V3",
+      "C11.1": "BODY_3V3",
+      "C13.1": "BODY_3V3",
+      "C14.1": "BODY_3V3",
+      "C15.1": "BODY_3V3",
+      "C18.1": "BODY_3V3",
+      "C39.1": "BODY_3V3",
+      "C45.1": "BODY_3V3",
+      "C9.1": "BODY_3V3",
+      "J7.4": "BODY_3V3",
+      "R10.1": "BODY_3V3",
+      "R11.1": "BODY_3V3",
+      "R12.1": "BODY_3V3",
+      "R20.1": "BODY_3V3",
+      "R26.1": "BODY_3V3",
+      "R36.1": "BODY_3V3",
+      "R47.1": "BODY_3V3",
+      "R8.1": "BODY_3V3",
+      "R9.1": "BODY_3V3",
+      "TP4.1": "BODY_3V3",
+      "U11.2": "BODY_3V3",
+      "U12.11": "BODY_3V3",
+      "U12.14": "BODY_3V3",
+      "U12.15": "BODY_3V3",
+      "U12.3": "BODY_3V3",
+      "U12.7": "BODY_3V3",
+      "U2.5": "BODY_3V3",
+      "U5.5": "BODY_3V3",
+      "U8.1": "BODY_3V3",
+      "U9.5": "BODY_3V3",
+      "C21.1": "BOOST_BST",
+      "U4.8": "BOOST_BST",
+      "C31.1": "BOOST_COMP",
+      "R27.1": "BOOST_COMP",
+      "U4.2": "BOOST_COMP",
+      "R28.1": "BOOST_EN",
+      "U11.12": "BOOST_EN",
+      "Q7.3": "BOOST_EN_HW",
+      "R28.2": "BOOST_EN_HW",
+      "R29.1": "BOOST_EN_HW",
+      "U4.6": "BOOST_EN_HW",
+      "R21.2": "BOOST_FB",
+      "R22.1": "BOOST_FB",
+      "R23.2": "BOOST_FB",
+      "U4.1": "BOOST_FB",
+      "C21.2": "BOOST_SW",
+      "L1.2": "BOOST_SW",
+      "U4.4": "BOOST_SW",
+      "U4.9": "BOOST_SW",
+      "C22.1": "BOOST_VCC",
+      "U4.11": "BOOST_VCC",
+      "C37.1": "BUS_5V",
+      "R37.1": "BUS_5V",
+      "U10.2": "BUS_5V",
+      "D4.1": "BUS_BIAS_ISOLATED",
+      "R42.1": "BUS_BIAS_ISOLATED",
+      "C38.1": "BUS_VIO",
+      "C46.1": "BUS_VIO",
+      "D4.2": "BUS_VIO",
+      "R36.2": "BUS_VIO",
+      "R37.2": "BUS_VIO",
+      "U8.6": "BUS_VIO",
+      "C33.1": "CLAMP_3V3",
+      "C35.1": "CLAMP_3V3",
+      "U6.B1": "CLAMP_3V3",
+      "U7.5": "CLAMP_3V3",
+      "C30.1": "COMP_ZERO",
+      "R27.2": "COMP_ZERO",
+      "C19.1": "CURRENT_ADC",
+      "R19.2": "CURRENT_ADC",
+      "U11.7": "CURRENT_ADC",
+      "Q6.1": "DUMP_GATE",
+      "R34.2": "DUMP_GATE",
+      "R35.1": "DUMP_GATE",
+      "Q6.3": "DUMP_NODE",
+      "R46.2": "DUMP_NODE",
+      "Q1.1": "FET_SOURCE",
+      "Q1.2": "FET_SOURCE",
+      "Q1.3": "FET_SOURCE",
+      "Q2.1": "FET_SOURCE",
+      "Q2.2": "FET_SOURCE",
+      "Q2.3": "FET_SOURCE",
+      "U1.8": "FET_SOURCE",
+      "C10.2": "GND",
+      "C11.2": "GND",
+      "C12.2": "GND",
+      "C13.2": "GND",
+      "C14.2": "GND",
+      "C15.2": "GND",
+      "C16.2": "GND",
+      "C17.2": "GND",
+      "C18.2": "GND",
+      "C19.2": "GND",
+      "C2.2": "GND",
+      "C20.2": "GND",
+      "C22.2": "GND",
+      "C23.2": "GND",
+      "C24.2": "GND",
+      "C25.2": "GND",
+      "C26.2": "GND",
+      "C27.2": "GND",
+      "C28.2": "GND",
+      "C29.2": "GND",
+      "C3.2": "GND",
+      "C30.2": "GND",
+      "C31.2": "GND",
+      "C32.2": "GND",
+      "C33.2": "GND",
+      "C34.2": "GND",
+      "C35.2": "GND",
+      "C36.2": "GND",
+      "C37.2": "GND",
+      "C38.2": "GND",
+      "C39.2": "GND",
+      "C4.2": "GND",
+      "C40.2": "GND",
+      "C41.2": "GND",
+      "C42.2": "GND",
+      "C43.2": "GND",
+      "C44.2": "GND",
+      "C45.2": "GND",
+      "C46.2": "GND",
+      "C47.2": "GND",
+      "C5.2": "GND",
+      "C6.2": "GND",
+      "C7.2": "GND",
+      "C8.2": "GND",
+      "C9.2": "GND",
+      "D1.2": "GND",
+      "D2.2": "GND",
+      "D3.1": "GND",
+      "J1.1": "GND",
+      "J1.2": "GND",
+      "J1.3": "GND",
+      "J1.MP": "GND",
+      "J2.1": "GND",
+      "J2.MP": "GND",
+      "J3.1": "GND",
+      "J3.MP": "GND",
+      "J4.1": "GND",
+      "J4.MP": "GND",
+      "J7.5": "GND",
+      "Q3.1": "GND",
+      "Q4.2": "GND",
+      "Q6.2": "GND",
+      "Q7.2": "GND",
+      "R14.2": "GND",
+      "R17.2": "GND",
+      "R2.2": "GND",
+      "R22.2": "GND",
+      "R29.2": "GND",
+      "R32.2": "GND",
+      "R35.2": "GND",
+      "R39.2": "GND",
+      "R47.2": "GND",
+      "R5.2": "GND",
+      "R7.2": "GND",
+      "RT1.2": "GND",
+      "SW1.2": "GND",
+      "SW1.MP": "GND",
+      "TP1.1": "GND",
+      "U1.2": "GND",
+      "U10.1": "GND",
+      "U11.3": "GND",
+      "U12.10": "GND",
+      "U12.2": "GND",
+      "U12.4": "GND",
+      "U12.6": "GND",
+      "U2.2": "GND",
+      "U3.4": "GND",
+      "U4.10": "GND",
+      "U4.3": "GND",
+      "U5.2": "GND",
+      "U6.B2": "GND",
+      "U7.2": "GND",
+      "U8.2": "GND",
+      "U9.3": "GND",
+      "F5.2": "HEAD_FUSED",
+      "FB1.1": "HEAD_FUSED",
+      "C43.1": "HEAD_PWR",
+      "FB1.2": "HEAD_PWR",
+      "R10.2": "I2C_SCL",
+      "U11.18": "I2C_SCL",
+      "U12.8": "I2C_SCL",
+      "R11.2": "I2C_SDA",
+      "U11.19": "I2C_SDA",
+      "U12.9": "I2C_SDA",
+      "U11.20": "IMU_ACC_INT",
+      "U12.16": "IMU_ACC_INT",
+      "U11.1": "IMU_GYR_INT",
+      "U12.12": "IMU_GYR_INT",
+      "R1.2": "INPUT_OV",
+      "R2.1": "INPUT_OV",
+      "U1.7": "INPUT_OV",
+      "R19.1": "I_MON",
+      "U5.1": "I_MON",
+      "R8.2": "KEY_IRQ_N",
+      "U11.8": "KEY_IRQ_N",
+      "U3.5": "KEY_IRQ_N",
+      "Q4.1": "KILL_GATE",
+      "R6.2": "KILL_GATE",
+      "R7.1": "KILL_GATE",
+      "D3.2": "LED_A",
+      "R12.2": "LED_A",
+      "J2.3": "LEFT_DATA",
+      "R43.2": "LEFT_DATA",
+      "C40.1": "LEFT_PWR",
+      "F2.2": "LEFT_PWR",
+      "J2.2": "LEFT_PWR",
+      "R3.2": "MAIN_ENABLE",
+      "U1.1": "MAIN_ENABLE",
+      "U3.6": "MAIN_ENABLE",
+      "Q1.4": "MAIN_GATE",
+      "Q2.4": "MAIN_GATE",
+      "U1.6": "MAIN_GATE",
+      "J4.3": "NECK_DATA",
+      "R45.2": "NECK_DATA",
+      "C42.1": "NECK_PWR",
+      "F4.2": "NECK_PWR",
+      "J4.2": "NECK_PWR",
+      "C12.1": "NRST",
+      "J7.6": "NRST",
+      "R9.2": "NRST",
+      "U11.4": "NRST",
+      "C5.1": "ONT",
+      "U3.3": "ONT",
+      "C34.1": "OV_SENSE",
+      "R31.2": "OV_SENSE",
+      "R32.1": "OV_SENSE",
+      "U6.A2": "OV_SENSE",
+      "R30.2": "OV_TOP",
+      "R31.1": "OV_TOP",
+      "Q7.1": "OV_TRIP",
+      "R34.1": "OV_TRIP",
+      "U6.A1": "OV_TRIP",
+      "SW1.1": "PB_N",
+      "U3.2": "PB_N",
+      "C6.1": "PDT",
+      "U3.7": "PDT",
+      "R6.1": "POWER_KILL",
+      "U11.9": "POWER_KILL",
+      "J3.3": "RIGHT_DATA",
+      "R44.2": "RIGHT_DATA",
+      "C41.1": "RIGHT_PWR",
+      "F3.2": "RIGHT_PWR",
+      "J3.2": "RIGHT_PWR",
+      "R41.2": "RX_INPUT",
+      "U9.2": "RX_INPUT",
+      "D2.1": "SERVO_DATA",
+      "R40.2": "SERVO_DATA",
+      "R41.1": "SERVO_DATA",
+      "R42.2": "SERVO_DATA",
+      "R43.1": "SERVO_DATA",
+      "R44.1": "SERVO_DATA",
+      "R45.1": "SERVO_DATA",
+      "C26.1": "SERVO_PWR",
+      "C27.1": "SERVO_PWR",
+      "C32.1": "SERVO_PWR",
+      "C44.1": "SERVO_PWR",
+      "C47.1": "SERVO_PWR",
+      "F2.1": "SERVO_PWR",
+      "F3.1": "SERVO_PWR",
+      "F4.1": "SERVO_PWR",
+      "F5.1": "SERVO_PWR",
+      "R16.1": "SERVO_PWR",
+      "R21.1": "SERVO_PWR",
+      "R30.1": "SERVO_PWR",
+      "R46.1": "SERVO_PWR",
+      "TP3.1": "SERVO_PWR",
+      "U4.5": "SERVO_PWR",
+      "U7.1": "SERVO_PWR",
+      "U11.15": "SERVO_RX",
+      "U9.4": "SERVO_RX",
+      "U11.14": "SERVO_TX",
+      "U8.3": "SERVO_TX",
+      "C17.1": "SERVO_V_ADC",
+      "R18.2": "SERVO_V_ADC",
+      "U11.6": "SERVO_V_ADC",
+      "R16.2": "SERVO_V_ADC_DIV",
+      "R17.1": "SERVO_V_ADC_DIV",
+      "R18.1": "SERVO_V_ADC_DIV",
+      "J7.1": "SWCLK",
+      "U11.17": "SWCLK",
+      "J7.3": "SWDIO",
+      "U11.16": "SWDIO",
+      "C23.1": "SYS_LOAD",
+      "C24.1": "SYS_LOAD",
+      "C25.1": "SYS_LOAD",
+      "C3.1": "SYS_LOAD",
+      "C36.1": "SYS_LOAD",
+      "C8.1": "SYS_LOAD",
+      "D1.1": "SYS_LOAD",
+      "L1.1": "SYS_LOAD",
+      "RS1.2": "SYS_LOAD",
+      "U10.3": "SYS_LOAD",
+      "U2.1": "SYS_LOAD",
+      "U4.7": "SYS_LOAD",
+      "U5.4": "SYS_LOAD",
+      "Q2.5": "SYS_RAW",
+      "R13.1": "SYS_RAW",
+      "R4.1": "SYS_RAW",
+      "RS1.1": "SYS_RAW",
+      "TP2.1": "SYS_RAW",
+      "U5.3": "SYS_RAW",
+      "C20.1": "TEMP_ADC",
+      "R20.2": "TEMP_ADC",
+      "RT1.1": "TEMP_ADC",
+      "U11.11": "TEMP_ADC",
+      "R40.1": "TX_BUF",
+      "U8.4": "TX_BUF",
+      "R39.1": "TX_ENABLE",
+      "U11.13": "TX_ENABLE",
+      "U8.5": "TX_ENABLE",
+      "C7.1": "UV_KILL",
+      "Q4.3": "UV_KILL",
+      "R4.2": "UV_KILL",
+      "R5.1": "UV_KILL",
+      "U3.8": "UV_KILL",
+      "C1.1": "VCAP",
+      "U1.4": "VCAP",
+      "R24.1": "VOLTAGE_PWM",
+      "R26.2": "VOLTAGE_PWM",
+      "U11.10": "VOLTAGE_PWM",
+      "C29.1": "V_CMD",
+      "R23.1": "V_CMD",
+      "R25.2": "V_CMD",
+      "TP5.1": "V_CMD",
+      "C28.1": "V_FILTER1",
+      "R24.2": "V_FILTER1",
+      "R25.1": "V_FILTER1",
+      "J7.2": "unconnected-(J7-NC-Pad2)",
+      "U1.3": "unconnected-(U1-Pad3)",
+      "U2.3": "unconnected-(U2-EN_FLOAT_ON-Pad3)",
+      "U2.4": "unconnected-(U2-NC-Pad4)",
+      "U7.3": "unconnected-(U7-EN_FLOAT_ON-Pad3)",
+      "U7.4": "unconnected-(U7-NC-Pad4)",
+      "U9.1": "unconnected-(U9-NC-Pad1)",
+      "U12.1": "unconnected-(U12-INT2-Pad1)",
+      "U12.13": "unconnected-(U12-INT4-Pad13)",
+      "U12.5": "unconnected-(U12-~{CSB2}-Pad5)"
+    }
+  },
+  "extension4": {
+    "components": {
+      "C1": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C2": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C3": {
+        "value": "1uF",
+        "dnp": false
+      },
+      "J1": {
+        "value": "40P_SMD_BOTTOM_ENTRY",
+        "dnp": false
+      },
+      "U1": {
+        "value": "BMI088",
+        "dnp": false
+      },
+      "J2": {
+        "value": "BODY_DATA_GND",
+        "dnp": false
+      },
+      "C20": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C21": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C22": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "D20": {
+        "value": "PESD5V0S1UL",
+        "dnp": false
+      },
+      "R20": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R21": {
+        "value": "47R",
+        "dnp": false
+      },
+      "R22": {
+        "value": "1k",
+        "dnp": false
+      },
+      "R23": {
+        "value": "10k",
+        "dnp": true
+      },
+      "R24": {
+        "value": "0R FIT3V3",
+        "dnp": false
+      },
+      "R25": {
+        "value": "0R DNP5V",
+        "dnp": true
+      },
+      "R73": {
+        "value": "4.7k",
+        "dnp": false
+      },
+      "U2": {
+        "value": "TXU0101DRYR",
+        "dnp": false
+      },
+      "U3": {
+        "value": "SN74LVC1G17DRYR",
+        "dnp": false
+      },
+      "C30": {
+        "value": "10uF10V",
+        "dnp": false
+      },
+      "C31": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "F1": {
+        "value": "750mA FAST",
+        "dnp": false
+      },
+      "J3": {
+        "value": "FAN_5V_2W",
+        "dnp": false
+      },
+      "C40": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C41": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "C42": {
+        "value": "10uF10V",
+        "dnp": false
+      },
+      "F2": {
+        "value": "500mA FAST",
+        "dnp": false
+      },
+      "J4": {
+        "value": "WS2812B_4LED",
+        "dnp": false
+      },
+      "R40": {
+        "value": "220R",
+        "dnp": false
+      },
+      "R41": {
+        "value": "100k",
+        "dnp": false
+      },
+      "R42": {
+        "value": "100k",
+        "dnp": false
+      },
+      "U5": {
+        "value": "TXU0101DRYR",
+        "dnp": false
+      },
+      "C60": {
+        "value": "1uF10V",
+        "dnp": false
+      },
+      "C61": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "J6": {
+        "value": "TOF_VL53L8CX",
+        "dnp": false
+      },
+      "R60": {
+        "value": "0R",
+        "dnp": false
+      },
+      "R61": {
+        "value": "0R TUNE",
+        "dnp": false
+      },
+      "R62": {
+        "value": "0R TUNE",
+        "dnp": false
+      },
+      "R63": {
+        "value": "0R DNP",
+        "dnp": true
+      },
+      "R64": {
+        "value": "0R DNP",
+        "dnp": true
+      },
+      "R65": {
+        "value": "0R DNP",
+        "dnp": true
+      },
+      "R66": {
+        "value": "0R DNP",
+        "dnp": true
+      },
+      "C70": {
+        "value": "1uF10V",
+        "dnp": false
+      },
+      "C71": {
+        "value": "10nF",
+        "dnp": false
+      },
+      "C72": {
+        "value": "100nF",
+        "dnp": false
+      },
+      "F3": {
+        "value": "250mA FAST",
+        "dnp": false
+      },
+      "J7": {
+        "value": "ILLUM_LED_0p5W",
+        "dnp": false
+      },
+      "R70": {
+        "value": "0.75R 1%",
+        "dnp": false
+      },
+      "R71": {
+        "value": "100R",
+        "dnp": false
+      },
+      "R72": {
+        "value": "100k",
+        "dnp": false
+      },
+      "U6": {
+        "value": "TPS92612DBVR",
+        "dnp": false
+      }
+    },
+    "pins": {
+      "C1.1": "3V3",
+      "C2.1": "3V3",
+      "C20.1": "3V3",
+      "C22.1": "3V3",
+      "C3.1": "3V3",
+      "C40.1": "3V3",
+      "J1.1": "3V3",
+      "J1.17": "3V3",
+      "R24.1": "3V3",
+      "R60.1": "3V3",
+      "R73.1": "3V3",
+      "U1.11": "3V3",
+      "U1.14": "3V3",
+      "U1.15": "3V3",
+      "U1.3": "3V3",
+      "U1.7": "3V3",
+      "U2.1": "3V3",
+      "U3.6": "3V3",
+      "U5.1": "3V3",
+      "U5.5": "3V3",
+      "F1.1": "5V_SYS",
+      "F2.1": "5V_SYS",
+      "F3.1": "5V_SYS",
+      "J1.2": "5V_SYS",
+      "J1.4": "5V_SYS",
+      "R25.1": "5V_SYS",
+      "R22.2": "BUS_RX_PROTECTED",
+      "U3.2": "BUS_RX_PROTECTED",
+      "J1.11": "BUS_TX_EN",
+      "R20.1": "BUS_TX_EN",
+      "U2.5": "BUS_TX_EN",
+      "R21.1": "BUS_TX_RAW",
+      "U2.4": "BUS_TX_RAW",
+      "C21.1": "BUS_VIO",
+      "R23.1": "BUS_VIO",
+      "R24.2": "BUS_VIO",
+      "R25.2": "BUS_VIO",
+      "U2.6": "BUS_VIO",
+      "C30.1": "FAN_5V",
+      "C31.1": "FAN_5V",
+      "F1.2": "FAN_5V",
+      "J3.2": "FAN_5V",
+      "C1.2": "GND",
+      "C2.2": "GND",
+      "C20.2": "GND",
+      "C21.2": "GND",
+      "C22.2": "GND",
+      "C3.2": "GND",
+      "C30.2": "GND",
+      "C31.2": "GND",
+      "C40.2": "GND",
+      "C41.2": "GND",
+      "C42.2": "GND",
+      "C60.2": "GND",
+      "C61.2": "GND",
+      "C70.2": "GND",
+      "C71.2": "GND",
+      "C72.2": "GND",
+      "D20.2": "GND",
+      "J1.14": "GND",
+      "J1.20": "GND",
+      "J1.25": "GND",
+      "J1.30": "GND",
+      "J1.34": "GND",
+      "J1.39": "GND",
+      "J1.6": "GND",
+      "J1.9": "GND",
+      "J2.1": "GND",
+      "J2.MP": "GND",
+      "J3.1": "GND",
+      "J3.MP": "GND",
+      "J4.1": "GND",
+      "J4.MP": "GND",
+      "J6.2": "GND",
+      "J6.MP": "GND",
+      "J7.2": "GND",
+      "J7.MP": "GND",
+      "R20.2": "GND",
+      "R41.2": "GND",
+      "R42.2": "GND",
+      "R72.2": "GND",
+      "R73.2": "GND",
+      "U1.10": "GND",
+      "U1.2": "GND",
+      "U1.4": "GND",
+      "U1.6": "GND",
+      "U2.2": "GND",
+      "U3.3": "GND",
+      "U5.2": "GND",
+      "U6.1": "GND",
+      "J1.5": "I2C2_SCL",
+      "R62.1": "I2C2_SCL",
+      "U1.8": "I2C2_SCL",
+      "J1.3": "I2C2_SDA",
+      "R61.1": "I2C2_SDA",
+      "U1.9": "I2C2_SDA",
+      "J1.13": "IMU_ACC_INT",
+      "U1.16": "IMU_ACC_INT",
+      "J1.15": "IMU_GYR_INT",
+      "U1.12": "IMU_GYR_INT",
+      "C70.1": "LIGHT_5V",
+      "C72.1": "LIGHT_5V",
+      "F3.2": "LIGHT_5V",
+      "R70.1": "LIGHT_5V",
+      "U6.3": "LIGHT_5V",
+      "R71.2": "LIGHT_EN",
+      "R72.1": "LIGHT_EN",
+      "U6.2": "LIGHT_EN",
+      "C71.1": "LIGHT_LED_PLUS",
+      "J7.1": "LIGHT_LED_PLUS",
+      "U6.5": "LIGHT_LED_PLUS",
+      "J1.33": "LIGHT_PWM",
+      "R71.1": "LIGHT_PWM",
+      "R70.2": "LIGHT_SENSE",
+      "U6.4": "LIGHT_SENSE",
+      "D20.1": "NECK_DATA",
+      "J2.2": "NECK_DATA",
+      "R21.2": "NECK_DATA",
+      "R22.1": "NECK_DATA",
+      "R23.2": "NECK_DATA",
+      "C41.1": "RGB_5V",
+      "C42.1": "RGB_5V",
+      "F2.2": "RGB_5V",
+      "J4.3": "RGB_5V",
+      "U5.6": "RGB_5V",
+      "J4.2": "RGB_DATA",
+      "R40.2": "RGB_DATA",
+      "R42.1": "RGB_DATA",
+      "R40.1": "RGB_DRIVE",
+      "U5.4": "RGB_DRIVE",
+      "J1.19": "RGB_SPI_MOSI",
+      "R41.1": "RGB_SPI_MOSI",
+      "U5.3": "RGB_SPI_MOSI",
+      "C60.1": "TOF_3V3",
+      "C61.1": "TOF_3V3",
+      "J6.1": "TOF_3V3",
+      "R60.2": "TOF_3V3",
+      "J6.6": "TOF_INT",
+      "R64.2": "TOF_INT",
+      "J1.18": "TOF_INT_HOST",
+      "R64.1": "TOF_INT_HOST",
+      "J6.5": "TOF_LPN",
+      "R63.2": "TOF_LPN",
+      "J1.16": "TOF_LPN_HOST",
+      "R63.1": "TOF_LPN_HOST",
+      "J6.8": "TOF_MODE",
+      "R66.2": "TOF_MODE",
+      "J1.7": "TOF_MODE_HOST",
+      "R66.1": "TOF_MODE_HOST",
+      "J6.7": "TOF_NCS",
+      "R65.2": "TOF_NCS",
+      "J1.12": "TOF_NCS_HOST",
+      "R65.1": "TOF_NCS_HOST",
+      "J6.4": "TOF_SCL",
+      "R62.2": "TOF_SCL",
+      "J6.3": "TOF_SDA",
+      "R61.2": "TOF_SDA",
+      "J1.10": "UART3_RX",
+      "U3.4": "UART3_RX",
+      "J1.8": "UART3_TX",
+      "U2.3": "UART3_TX",
+      "J1.21": "unconnected-(J1-Pad21)",
+      "J1.22": "unconnected-(J1-Pad22)",
+      "J1.23": "unconnected-(J1-Pad23)",
+      "J1.24": "unconnected-(J1-Pad24)",
+      "J1.26": "unconnected-(J1-Pad26)",
+      "J1.27": "unconnected-(J1-Pad27)",
+      "J1.28": "unconnected-(J1-Pad28)",
+      "J1.29": "unconnected-(J1-Pad29)",
+      "J1.31": "unconnected-(J1-Pad31)",
+      "J1.32": "unconnected-(J1-Pad32)",
+      "J1.35": "unconnected-(J1-Pad35)",
+      "J1.36": "unconnected-(J1-Pad36)",
+      "J1.37": "unconnected-(J1-Pad37)",
+      "J1.38": "unconnected-(J1-Pad38)",
+      "J1.40": "unconnected-(J1-Pad40)",
+      "U1.5": "unconnected-(U1-DNC-Pad5)",
+      "U1.1": "unconnected-(U1-INT2-Pad1)",
+      "U1.13": "unconnected-(U1-INT4-Pad13)",
+      "U3.1": "unconnected-(U3-NC-Pad1)",
+      "U3.5": "unconnected-(U3-NC-Pad5)"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "source_6L": [
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "filled_area_mm2": 376.35632716892,
+      "islands": 10
+    },
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "filled_area_mm2": 444.551432443291,
+      "islands": 15
+    },
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "filled_area_mm2": 346.433844215456,
+      "islands": 12
+    },
+    {
+      "net": "GND",
+      "layer": "In2.Cu",
+      "filled_area_mm2": 651.464139683298,
+      "islands": 1
+    },
+    {
+      "net": "GND",
+      "layer": "In3.Cu",
+      "filled_area_mm2": 652.826081537106,
+      "islands": 1
+    },
+    {
+      "net": "GND",
+      "layer": "In4.Cu",
+      "filled_area_mm2": 387.6982860887475,
+      "islands": 9
+    }
+  ],
+  "4L_process_complete_sol_20261111": [
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "filled_area_mm2": 362.4756959216065,
+      "islands": 11
+    },
+    {
+      "net": "GND",
+      "layer": "B.Cu",
+      "filled_area_mm2": 435.616428413663,
+      "islands": 15
+    },
+    {
+      "net": "GND",
+      "layer": "In1.Cu",
+      "filled_area_mm2": 363.72306882134,
+      "islands": 13
+    },
+    {
+      "net": "GND",
+      "layer": "In2.Cu",
+      "filled_area_mm2": 397.9553018606035,
+      "islands": 9
+    }
+  ]
+}

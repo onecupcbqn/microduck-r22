@@ -1,0 +1,6 @@
+{
+  "divmod_inputs": 3049,
+  "uart_release_cases": 5,
+  "timer_wrap": 1,
+  "scope": "Linked M0+ instructions with injected registers. Does not reproduce electrical timing or IRQ latency."
+}

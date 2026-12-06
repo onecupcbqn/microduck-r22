@@ -1,0 +1,20 @@
+PASS normal BMI/ADC data still reaches host before shutdown 
+PASS MCU emits all15 original UBTECH stop frames under explicit lease 
+PASS all15 native ACKs precede request/READY/ACK and common rail stays on 
+PASS first shutdown report and injected OS job occur after last stop transaction 
+PASS leased MCU stop frames do not collide with host or servo replies 
+PASS same shutdown session does not repeatedly broadcast or resend15 stops 
+PASS nominal end-to-end request includes15 stop transactions within20ms 9300
+PASS default unqualified profile sends no stop; reports blocked and never arms ACK timer 
+PASS one missing native ACK leaves exact failure mask, no timer/confirmed cut 
+PASS partial host writes and native echo handling: False 
+PASS partial host writes and native echo handling: True 
+PASS actual6.5V policy -> MCU stop sequence -> received request within20ms {'pending': 105100, 'received': 117300}
+starting request phase sweep
+phase sweep 100 done
+phase sweep 400 done
+phase sweep 1000 done
+PASS 100/400us model profiles complete all15 stop ACKs and full request budget across phases {'cases': 160, 'max_us': 17400}
+PASS slow profile remains a visible unmet complete-unload requirement [{'delay_us': 1000, 'phase_us': 0, 'latency_us': 9500, 'acked': 127, 'attempted': 127, 'status': 4, 'collisions': 0, 'fault': None}, {'delay_us': 1000, 'phase_us': 500, 'latency_us': 17000, 'acked': 127, 'attempted': 127, 'status': 4, 'collisions': 0, 'fault': None}]
+PASS qualified100/400us fixtures retain all15 motors at50Hz after deadline admission changes [{'delay_us': 100, 'frames': 450, 'required': 450, 'meets': True, 'host_fault': None, 'collisions': 0}, {'delay_us': 400, 'frames': 450, 'required': 450, 'meets': True, 'host_fault': None, 'collisions': 0}]
+RESULT 15 15 [{'delay_us': 100, 'frames': 450, 'required': 450, 'meets': True, 'host_fault': None, 'collisions': 0}, {'delay_us': 400, 'frames': 450, 'required': 450, 'meets': True, 'host_fault': None, 'collisions': 0}, {'delay_us': 1000, 'frames': 300, 'required': 450, 'meets': False, 'host_fault': None, 'collisions': 0}]

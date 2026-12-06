@@ -1,0 +1,36 @@
+{
+  "compiler": "arm-none-eabi-gcc (15:13.2.rel1-2) 13.2.1 20231009",
+  "profile": "full lifecycle / two-servo commissioning",
+  "mcu": "C011F4",
+  "flash_application": 11412,
+  "reserved_boot_journal": 4096,
+  "flash_remaining": 876,
+  "ram_static": 2344,
+  "stack_reserved": 2048,
+  "ram_remaining": 1752,
+  "sections": {
+    ".isr_vector": 192,
+    ".text": 11220,
+    ".data": 0,
+    ".bss": 2344,
+    ".stack": 2048,
+    ".ARM.attributes": 42,
+    ".debug_info": 52863,
+    ".debug_abbrev": 7089,
+    ".debug_loclists": 13735,
+    ".debug_aranges": 112,
+    ".debug_rnglists": 1566,
+    ".debug_line": 21197,
+    ".debug_str": 259812,
+    ".debug_frame": 1232,
+    ".debug_macro": 48822,
+    ".debug_line_str": 1230
+  },
+  "qualification": "UNQUALIFIED: actual target link only; no hardware execution or full functional acceptance",
+  "config_default": "uses build-time target_qualifications; default commissioning reads nominal rails and keys; PWM and FINAL cut unqualified",
+  "outputs": {
+    "body_C011F4_LIFECYCLE.elf": "4234483b7a7ae54b8d4befd86bee418688409d4494582b7c8acf6d9cf4e5a111",
+    "body_C011F4_LIFECYCLE.hex": "fd42d34cc560d6e0a694252c19ec0f2e2ca3ca2f0f1725cb60a1c78c6980e33f",
+    "body_C011F4_LIFECYCLE.bin": "8809495d69e2b01121d8afd1c5f65bcab30b86494c4f3c72d7491ab50011428a"
+  }
+}

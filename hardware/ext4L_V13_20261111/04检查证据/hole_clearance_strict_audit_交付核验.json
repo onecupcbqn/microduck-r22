@@ -1,0 +1,9 @@
+{
+  "via_count": 129,
+  "through_holes": 40,
+  "threshold_mm": {
+    "via_via": 0.3,
+    "via_to_throughhole": 0.5
+  },
+  "below_threshold": []
+}

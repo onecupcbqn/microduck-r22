@@ -1,0 +1,33 @@
+{
+  "via_count": 129,
+  "drill_below_030": 0,
+  "hole_pad_overlaps": [],
+  "via_copper_pad_overlaps": [
+    {
+      "via_uuid": "373ef5d9-7129-4f0b-9ece-56239dce89ab",
+      "via_mm": [
+        54.407,
+        15.6939
+      ],
+      "via_net": "TOF_LPN",
+      "ref": "J6",
+      "pad": "5",
+      "pad_net": "TOF_LPN",
+      "layer": "F.Cu"
+    },
+    {
+      "via_uuid": "e239695a-8613-4238-b428-9bb256eaada9",
+      "via_mm": [
+        38.4624,
+        30.2711
+      ],
+      "via_net": "3V3",
+      "ref": "C3",
+      "pad": "1",
+      "pad_net": "3V3",
+      "layer": "B.Cu"
+    }
+  ],
+  "hole_paste_nominal_overlaps": [],
+  "method_note": "PAD effective-shape geometry, verify generated paste Gerber separately; nominal not manufacturing tolerance"
+}

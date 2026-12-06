@@ -1,0 +1,1979 @@
+[
+  {
+    "kind": "PTH_via",
+    "uuid": "2324e2bf-662d-4e10-9cc4-675c55ea3dfe",
+    "x_mm": 56.6899,
+    "y_mm": 25.9743,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "27cc12ef-d18d-4dd1-9961-b7ac2856a9d6",
+    "x_mm": 60.4586,
+    "y_mm": 32.6392,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "38acc36f-4ad9-4eb4-92ff-cc2f36d56c1f",
+    "x_mm": 28.6,
+    "y_mm": 21.55,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3fb10556-192a-4c27-aefd-273f7d0f56da",
+    "x_mm": 48.9355,
+    "y_mm": 20.9277,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "44f59ac2-2280-4c3c-88ed-e7d0b942f812",
+    "x_mm": 46.2372,
+    "y_mm": 29.1876,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "510b1739-fd16-4c6b-a47f-9df5964fcfe6",
+    "x_mm": 36.115,
+    "y_mm": 27.798,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5485fb93-ed01-4645-8ae7-e33147f96d8c",
+    "x_mm": 25.0,
+    "y_mm": 12.302,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "62dd9151-b148-4297-9be6-e6b1936bfc7d",
+    "x_mm": 27.1,
+    "y_mm": 17.95,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6e0c95fd-8379-49ef-85a5-99f9a6b30623",
+    "x_mm": 24.89,
+    "y_mm": 32.3,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "abbca120-7317-4eb4-a148-32b7726e7696",
+    "x_mm": 56.9037,
+    "y_mm": 34.747,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b88fe97f-4fe4-4bf8-84bc-a2c5f87e3401",
+    "x_mm": 15.99,
+    "y_mm": 36.8991,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b95091a7-e7c2-4c6a-99d8-71f2e9c194ba",
+    "x_mm": 27.2,
+    "y_mm": 17.1,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e0add240-a178-4fe6-af00-4b526dbaaa79",
+    "x_mm": 31.3661,
+    "y_mm": 20.3207,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0049537b-f454-4699-83c9-f50b3fd81435",
+    "x_mm": 67.1961,
+    "y_mm": 23.9319,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "04a4ced4-af13-471d-9b90-3df199631002",
+    "x_mm": 25.780929,
+    "y_mm": 33.032703,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0736902b-e29b-4ad5-a318-90a542961389",
+    "x_mm": 20.3829,
+    "y_mm": 19.1682,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0ffd1095-9499-41ac-946d-8104989c18b8",
+    "x_mm": 17.0,
+    "y_mm": 33.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "11d8d1c0-b0ca-4a2c-a908-8805075a9b57",
+    "x_mm": 33.5,
+    "y_mm": 22.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "1799f673-f6b2-47dd-904e-abda7732a74a",
+    "x_mm": 54.5299,
+    "y_mm": 15.9046,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "1da989d2-8d0c-4e55-b45e-2e522b3552ac",
+    "x_mm": 68.601,
+    "y_mm": 34.0803,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2d1996d1-2256-55f3-a89a-47a463052fd6",
+    "x_mm": 23.35,
+    "y_mm": 17.15,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2df456f5-f87a-4c51-8920-f7e05834e231",
+    "x_mm": 12.9,
+    "y_mm": 32.65,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "31d80d29-0b43-421b-b902-0c7fbb9a7dc5",
+    "x_mm": 38.0,
+    "y_mm": 31.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "33328c68-2423-427b-a9f9-cf11d26377a1",
+    "x_mm": 26.2978,
+    "y_mm": 15.7978,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3365a4e9-cf50-46b9-a54f-c59b48e2dadf",
+    "x_mm": 60.15,
+    "y_mm": 19.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3905b113-c36a-42d0-b66b-9cb9be3f0d88",
+    "x_mm": 29.9569,
+    "y_mm": 19.7656,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3ccc794b-d7ba-434b-b12b-e558e51e4ae8",
+    "x_mm": 60.4522,
+    "y_mm": 42.3995,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3e6de152-30b0-40d2-b530-e57c79c25acd",
+    "x_mm": 31.3,
+    "y_mm": 27.6,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "429d4004-ddb3-4446-b4a7-186d39b75120",
+    "x_mm": 19.6232,
+    "y_mm": 40.5347,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "46604792-5897-4dc3-b25a-36f64bb37f49",
+    "x_mm": 37.95,
+    "y_mm": 26.475,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "48b42c57-b676-4027-b3db-bde1d919c2cc",
+    "x_mm": 19.6212,
+    "y_mm": 41.7541,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "48ca7c58-910d-4b73-aecb-2d99f9d823b9",
+    "x_mm": 49.4358,
+    "y_mm": 30.6765,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "512f0ee2-a94b-4b5a-90a4-342942c8fad3",
+    "x_mm": 21.6498,
+    "y_mm": 34.0545,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5891cd92-eac9-4039-8dfd-c7557e76241c",
+    "x_mm": 15.4237,
+    "y_mm": 35.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "60897f7f-7edb-4524-bb34-8860dd08a560",
+    "x_mm": 65.9272,
+    "y_mm": 40.5347,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "63c8bb39-e19b-582d-b65f-d2b314b3b309",
+    "x_mm": 44.85,
+    "y_mm": 18.1,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "7322e9c0-1c10-4ee7-b0da-55d0f856e594",
+    "x_mm": 50.8823,
+    "y_mm": 32.0897,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "7472bd86-5097-4693-b0d8-9597521fc302",
+    "x_mm": 24.0,
+    "y_mm": 17.0,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "7527fdf3-d23e-41c8-81c8-a9c5610cdfd7",
+    "x_mm": 16.592,
+    "y_mm": 24.2977,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "759b58d7-0d14-40e8-b978-79429a6a2444",
+    "x_mm": 41.325,
+    "y_mm": 30.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "77b802b7-0cd8-4bed-8d0a-3b78728774ad",
+    "x_mm": 20.643,
+    "y_mm": 28.1083,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "834a9829-94c2-4208-866e-ec3c1288c9af",
+    "x_mm": 29.1,
+    "y_mm": 32.4,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8491a7ad-2b81-5d81-b16e-b82d7a9c6e92",
+    "x_mm": 44.7,
+    "y_mm": 14.775,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "85b55564-e6d2-56fa-bc50-487befab7a0a",
+    "x_mm": 24.75,
+    "y_mm": 18.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "87075262-19ca-4a2c-9a71-510cf3ad36c8",
+    "x_mm": 49.2846,
+    "y_mm": 13.7344,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8b03da5d-ea43-407d-ab05-3886d8d1b894",
+    "x_mm": 38.65,
+    "y_mm": 27.7,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8cef9c41-4e44-4457-a91f-d97797627376",
+    "x_mm": 62.9923,
+    "y_mm": 24.4117,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a08066f3-0201-442f-9bb2-02cd69d96c73",
+    "x_mm": 57.5262,
+    "y_mm": 17.1815,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ad376978-2484-4df3-941c-0adb734256da",
+    "x_mm": 21.0474,
+    "y_mm": 39.6521,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ae176005-84c5-4f20-9464-3cc9cd968655",
+    "x_mm": 39.0024,
+    "y_mm": 20.0034,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "bc47c9f3-58cd-4ef9-ab24-4ad1d4459c96",
+    "x_mm": 41.2675,
+    "y_mm": 31.6,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "bd3861f6-a84d-487c-89c1-b4470f439e12",
+    "x_mm": 19.5237,
+    "y_mm": 37.35,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c767fa93-1d64-48a6-bb60-5496045bae56",
+    "x_mm": 59.7222,
+    "y_mm": 34.6776,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ccbb35b3-5a2c-4f87-a017-5a290e405e69",
+    "x_mm": 63.2875,
+    "y_mm": 20.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "cd57a0b6-0bb0-4331-b482-77daffb22574",
+    "x_mm": 57.4375,
+    "y_mm": 40.9797,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d36d4517-ff5e-49d9-8b51-ffb5f8b8f99a",
+    "x_mm": 14.0,
+    "y_mm": 22.1,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d896f7b9-82e8-4567-b534-8d3c249638a3",
+    "x_mm": 65.9987,
+    "y_mm": 27.8666,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "dcc078b7-a923-4a50-be2b-31c41da96c33",
+    "x_mm": 46.5784,
+    "y_mm": 22.7917,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "dea20fa1-41ca-4a8e-a4f5-3829f79452ac",
+    "x_mm": 16.8,
+    "y_mm": 21.0,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e1bb2ce7-2061-4b6f-98fa-5f7148c2b0b9",
+    "x_mm": 50.6634,
+    "y_mm": 27.5913,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e5033829-3a9c-4dbf-8f47-7793845ec806",
+    "x_mm": 14.0,
+    "y_mm": 26.1,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e6ea4f38-ece4-4c2e-8d6c-0c5961061e5c",
+    "x_mm": 17.8,
+    "y_mm": 21.0,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f4e3bc53-ff83-432e-983e-61fa268d438a",
+    "x_mm": 50.5567,
+    "y_mm": 21.9677,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5c9cbfde-1ca9-43c1-94a4-3b3dfdf1151a",
+    "x_mm": 39.275,
+    "y_mm": 30.725,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8ce05453-1de6-4cd3-bf4d-3e4962aae4b7",
+    "x_mm": 59.4,
+    "y_mm": 29.275,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d5a50016-689a-4cb7-8da0-69810657f4d4",
+    "x_mm": 57.75,
+    "y_mm": 24.4625,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6a0b8dce-cc58-4ef0-ac5a-3dccd6d4300a",
+    "x_mm": 58.4077,
+    "y_mm": 40.9719,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ef246b85-9690-42e3-be91-1c9841f32253",
+    "x_mm": 59.85,
+    "y_mm": 33.89,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "09b39f23-69f5-4823-85bf-b626c244fe01",
+    "x_mm": 59.1097,
+    "y_mm": 40.96,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0a7c1d94-738a-5de8-98bb-53ccc1e03906",
+    "x_mm": 30.652,
+    "y_mm": 22.9626,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "1050c70d-89c3-49a7-a90c-fde1e83d4c44",
+    "x_mm": 26.8251,
+    "y_mm": 14.4675,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "193a99d3-adc1-4c50-b823-f4075641bbf8",
+    "x_mm": 66.4169,
+    "y_mm": 25.7,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "312fc837-036c-507a-95ea-1ef6c50a907e",
+    "x_mm": 38.2657,
+    "y_mm": 22.617,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3315e1a0-f52c-4021-b819-1869480a93b2",
+    "x_mm": 11.4,
+    "y_mm": 30.65,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5415fbda-8e4f-4cf7-9c26-125703befa9f",
+    "x_mm": 55.6,
+    "y_mm": 22.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9eb7c041-118a-4873-8b61-261d4a6b0d6f",
+    "x_mm": 12.4,
+    "y_mm": 30.65,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c1c3d21c-485f-43b8-93d4-9ceb8db9fd73",
+    "x_mm": 27.6645,
+    "y_mm": 23.5992,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3abcfe4a-1cac-4cf9-a546-e5cfeccc0d5e",
+    "x_mm": 17.25,
+    "y_mm": 37.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "96fb057f-f625-4e58-86ea-1ebae444e45f",
+    "x_mm": 17.5,
+    "y_mm": 28.45,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9a2e06c8-e052-4bf9-ab5c-00e4600e9457",
+    "x_mm": 17.0,
+    "y_mm": 26.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8862be5f-876f-45bf-a2a8-6313b0e15730",
+    "x_mm": 16.7,
+    "y_mm": 28.425,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "89b31d07-b06b-42c6-987d-4e2d6d1de88c",
+    "x_mm": 26.22,
+    "y_mm": 27.355,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0089fdad-7612-4622-872f-d396842245c7",
+    "x_mm": 47.849,
+    "y_mm": 21.265,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0646e9c0-3d6e-4495-9533-e3901cfa1e23",
+    "x_mm": 32.9375,
+    "y_mm": 27.999999,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "121690a8-bc3c-45ae-a8cc-b7dd8bce4a99",
+    "x_mm": 35.63,
+    "y_mm": 32.45,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "162c8b75-1944-4ff8-869a-a9a3a692156c",
+    "x_mm": 34.05,
+    "y_mm": 25.45,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "178c2064-f7f9-44db-9312-4d6879d54c15",
+    "x_mm": 15.6,
+    "y_mm": 28.49,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "25689064-93ae-4faa-8129-6337e85fcb3b",
+    "x_mm": 28.06,
+    "y_mm": 29.65,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "33b78f23-a654-4e47-9b7d-299c872ebe95",
+    "x_mm": 37.0,
+    "y_mm": 22.15,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "34524a81-857e-4755-913b-a7856f37adee",
+    "x_mm": 60.3512,
+    "y_mm": 31.5613,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3c887946-b994-46c5-807e-a72a142cb222",
+    "x_mm": 39.37,
+    "y_mm": 32.2,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "4b1a630b-b0e5-45d3-9656-a8702b8d013c",
+    "x_mm": 39.4,
+    "y_mm": 17.6,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "7d7a7637-ab41-4918-bf44-773b58e560b3",
+    "x_mm": 28.44,
+    "y_mm": 26.2,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8f877d60-b980-49ef-a9cd-0c8e55c9b47c",
+    "x_mm": 58.9984,
+    "y_mm": 21.3382,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "908d6274-86d7-4243-a9db-376360ac330f",
+    "x_mm": 19.9,
+    "y_mm": 30.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9faaf91e-167c-4ec3-8086-d58fc36bff68",
+    "x_mm": 61.06,
+    "y_mm": 22.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a6bcf082-e3b4-494f-ad19-46058f7bda35",
+    "x_mm": 64.7117,
+    "y_mm": 23.65,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a76b18ce-2237-4e5a-8db6-6abb7d85ab17",
+    "x_mm": 36.82,
+    "y_mm": 33.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "adfb0588-8eca-4091-81a9-58d0dfc43e56",
+    "x_mm": 61.1875,
+    "y_mm": 19.599999,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b3f6c775-aa44-4ec5-b5b8-907245ad37d8",
+    "x_mm": 17.6931,
+    "y_mm": 33.4987,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b6ea0106-7b10-475b-87c3-160dbf209795",
+    "x_mm": 26.2,
+    "y_mm": 30.35,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "bb6f0d85-cd00-4d71-b10a-49adb9e917fc",
+    "x_mm": 65.28,
+    "y_mm": 23.65,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c720df24-e04c-4704-9f90-668442f185b1",
+    "x_mm": 39.6125,
+    "y_mm": 32.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ce881c17-ab05-4d8b-acbc-ee5018a5cfa9",
+    "x_mm": 32.2,
+    "y_mm": 30.3,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e1f1c26a-2362-4915-b337-2636129a01fb",
+    "x_mm": 37.45,
+    "y_mm": 22.6125,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e79199d1-70db-4a6e-b190-f7f13f5bfbaf",
+    "x_mm": 62.995145,
+    "y_mm": 25.784868,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f7328224-e782-4632-a476-dd87448eb65b",
+    "x_mm": 62.8875,
+    "y_mm": 26.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "fc1fbdce-07c6-40f4-b104-93f48d1df421",
+    "x_mm": 20.4,
+    "y_mm": 29.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a111d13f-1205-423a-8bf1-51576600c36e",
+    "x_mm": 22.844,
+    "y_mm": 28.89,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d931a952-319c-4ce0-860f-e48c29128e89",
+    "x_mm": 20.5524,
+    "y_mm": 31.4084,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0ce36caa-31b8-515c-9b28-b8e583ede9ec",
+    "x_mm": 47.55,
+    "y_mm": 13.925,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "adcbb642-6e97-5985-94de-0e97dd91109a",
+    "x_mm": 35.975,
+    "y_mm": 12.3037,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e0ca0852-2b02-4433-8bca-9a28d3f12db8",
+    "x_mm": 37.2413,
+    "y_mm": 18.0962,
+    "drill_mm": 0.6
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ba7b8f54-ef06-504a-9146-e026afc81adb",
+    "x_mm": 47.55,
+    "y_mm": 15.225,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "cacf4a36-0da2-433b-aca9-0a0407cddee7",
+    "x_mm": 35.8415,
+    "y_mm": 16.42,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "caf88bc7-75a6-4c03-bf31-62fbbef058e4",
+    "x_mm": 34.0291,
+    "y_mm": 13.02,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "198fdd72-4182-49a5-b129-46c4c5d2b0b9",
+    "x_mm": 47.662,
+    "y_mm": 24.6883,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6140d221-fc84-4e0c-9cfb-68aa84eaf291",
+    "x_mm": 40.9991,
+    "y_mm": 17.9096,
+    "drill_mm": 0.6
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "7356cd29-50e5-4564-9208-1105858ed81f",
+    "x_mm": 38.9836,
+    "y_mm": 21.8222,
+    "drill_mm": 0.6
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "85942ee0-abc9-4f76-aff0-322b4f4af05f",
+    "x_mm": 34.3908,
+    "y_mm": 22.4691,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "976534d1-9856-413c-bef0-3694c6ae7182",
+    "x_mm": 22.5625,
+    "y_mm": 41.95,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "acb370be-4ea9-4e52-b7c5-4d94d56a9a83",
+    "x_mm": 46.175,
+    "y_mm": 16.4,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b4a59dae-2e93-4317-9130-eb4615688ea0",
+    "x_mm": 43.1714,
+    "y_mm": 18.0236,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e82a1fcb-d115-447f-99a2-4fbb4c5ba6a1",
+    "x_mm": 46.65,
+    "y_mm": 17.45,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3eb7de88-9f45-4af9-9a00-7c6eadfea013",
+    "x_mm": 48.0136,
+    "y_mm": 25.9737,
+    "drill_mm": 0.6
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "606ace21-d296-4b01-abc0-59cddbde12d7",
+    "x_mm": 51.0126,
+    "y_mm": 25.9683,
+    "drill_mm": 0.6
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6ef581de-6afe-492e-a889-91eef585426b",
+    "x_mm": 66.8936,
+    "y_mm": 21.258,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "df8c72ac-8454-4b45-aab2-b4dd62e51d5d",
+    "x_mm": 60.0693,
+    "y_mm": 21.2178,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "eb6c7e14-9db8-4a93-9fe3-6eb9bb068d8d",
+    "x_mm": 67.2283,
+    "y_mm": 20.7281,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "77ac4749-251f-4b94-99c4-bd152f5fd1dc",
+    "x_mm": 63.6803,
+    "y_mm": 23.6698,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ae5a55d0-53ca-4779-ab60-237c87a280f5",
+    "x_mm": 46.9892,
+    "y_mm": 30.5489,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e38fb361-408f-4894-a4d6-6b44a3915950",
+    "x_mm": 63.0432,
+    "y_mm": 30.0719,
+    "drill_mm": 0.4
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "65e1ad7d-8914-4db8-b538-a3c9fc48b82e",
+    "x_mm": 42.75,
+    "y_mm": 19.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8ea41074-2914-4c62-957c-01da6e5c50ff",
+    "x_mm": 16.841,
+    "y_mm": 23.4375,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "98d89124-86a0-4c09-8018-e3387ed329bb",
+    "x_mm": 41.75,
+    "y_mm": 28.425,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b7f3d137-2f1b-4136-8797-fee89d808c7d",
+    "x_mm": 15.02,
+    "y_mm": 25.925,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d4cf6271-8835-482c-90a3-24342777f59e",
+    "x_mm": 15.0,
+    "y_mm": 22.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "61f8f26a-f7dc-412c-ae57-f8da6a15356a",
+    "x_mm": 55.8647,
+    "y_mm": 20.8312,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "cada825b-d1de-4ce3-be60-7c1e9ab1beb6",
+    "x_mm": 61.5712,
+    "y_mm": 36.9268,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ceb108b8-38f7-4cf6-ae1f-ee88396e8e2d",
+    "x_mm": 55.2418,
+    "y_mm": 21.4922,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e939b3b7-9d32-47cd-a671-890280ac5fde",
+    "x_mm": 61.4856,
+    "y_mm": 40.8997,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "89c35a6c-2e70-4dbd-a42d-e728adb58377",
+    "x_mm": 27.8129,
+    "y_mm": 26.7162,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a2e3a275-7c27-4b0e-9e37-7e4b80395e19",
+    "x_mm": 36.5,
+    "y_mm": 25.12,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "cfdce5db-ecfd-4501-82b3-831d90337d69",
+    "x_mm": 33.3257,
+    "y_mm": 26.6863,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f7d9c707-7205-4134-be3e-c76b379d66af",
+    "x_mm": 12.59,
+    "y_mm": 33.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "03a4735a-c639-44ec-a6c0-6cc31963ea00",
+    "x_mm": 32.75,
+    "y_mm": 25.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0ed27935-4358-47ee-84f6-6aba1f6b766f",
+    "x_mm": 40.74,
+    "y_mm": 27.05,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "1d6130f8-3333-496c-a443-0ade1c8a3300",
+    "x_mm": 29.1,
+    "y_mm": 12.302,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2c0a39db-5bc4-4e52-8b87-a5207c0320fe",
+    "x_mm": 22.85,
+    "y_mm": 28.15,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "450c2b19-d90d-4069-9577-a07999be69d3",
+    "x_mm": 25.8,
+    "y_mm": 31.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "47b359fd-dd18-42c2-b0ec-0eb16062de6a",
+    "x_mm": 34.7931,
+    "y_mm": 18.0443,
+    "drill_mm": 0.6
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0128debc-457b-4150-b48c-0a840e875ad0",
+    "x_mm": 19.7,
+    "y_mm": 18.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e09e6017-4136-4e91-bd10-1306ab960363",
+    "x_mm": 20.4276,
+    "y_mm": 21.3976,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5dfbe07e-9125-40a3-b30b-34899aa399f8",
+    "x_mm": 44.75,
+    "y_mm": 12.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9421a842-181b-4eac-bb2b-d7eba6412ab0",
+    "x_mm": 65.3625,
+    "y_mm": 22.3,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9a4a4c1b-4b6b-4a88-987d-f35b11a8beb1",
+    "x_mm": 42.0625,
+    "y_mm": 30.3,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e755f5d6-3299-4c2d-9a60-d141547df4b5",
+    "x_mm": 43.3125,
+    "y_mm": 16.35,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "25011f32-021c-4350-ae2a-747d414115c8",
+    "x_mm": 67.89,
+    "y_mm": 24.15,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5a9cdf31-df7c-45a1-9ee6-7b3943f4f054",
+    "x_mm": 68.76,
+    "y_mm": 21.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "7bece547-5d0c-40dc-bae3-0edc751680a1",
+    "x_mm": 46.95,
+    "y_mm": 14.575,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "db1dcd86-82d0-4a53-9c3f-3c82d44906b3",
+    "x_mm": 40.6407,
+    "y_mm": 30.475,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "fae63c24-788a-4679-a020-33a6d3c27444",
+    "x_mm": 42.0,
+    "y_mm": 27.65,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2fbb7860-987c-4b42-afae-8b360299f008",
+    "x_mm": 56.55,
+    "y_mm": 15.4,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "383d9eeb-4cde-4372-a7de-1f0d4d5b436a",
+    "x_mm": 38.825,
+    "y_mm": 31.525,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "55834f01-a4fd-4995-9fd1-55afdb25f883",
+    "x_mm": 46.0,
+    "y_mm": 21.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a379eb01-7e73-467f-a37a-2b09bf4521b1",
+    "x_mm": 43.575,
+    "y_mm": 25.53,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b77a0512-8c00-462b-a494-94b45357c58c",
+    "x_mm": 62.01,
+    "y_mm": 20.1,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "61c48e5b-3a82-4cb7-8b3e-d79a2fcac1ae",
+    "x_mm": 37.3,
+    "y_mm": 30.85,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "95da555b-15a8-4b5b-8892-3a9bd7a68377",
+    "x_mm": 31.6554,
+    "y_mm": 31.3867,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2497fece-af95-4807-8189-cf2e23a8c512",
+    "x_mm": 52.5,
+    "y_mm": 22.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2c407973-2eb2-4e62-b79c-27109df75fac",
+    "x_mm": 20.7375,
+    "y_mm": 42.83,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "536c4004-bb93-4051-aed0-02d386529ed4",
+    "x_mm": 59.0,
+    "y_mm": 22.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "64665422-deb2-4c12-8c42-268b8ca59ca8",
+    "x_mm": 56.5,
+    "y_mm": 22.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9bf74387-80e1-40b8-af26-27fae3a2ea94",
+    "x_mm": 43.0,
+    "y_mm": 20.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c261f464-a463-4cc7-9f48-777ce1a47b5b",
+    "x_mm": 39.5125,
+    "y_mm": 26.774999,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f64dbbcb-8ab2-460a-a43f-3d8ef31ce8a0",
+    "x_mm": 66.71,
+    "y_mm": 22.05,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "40018a30-ba91-49f0-9adf-31ce420d07b0",
+    "x_mm": 41.75,
+    "y_mm": 29.175,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a73eaf2e-662c-4554-a604-daf56e4a86d2",
+    "x_mm": 47.4,
+    "y_mm": 29.23,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "40206fb6-f840-4884-b4ce-7d55503aaf7e",
+    "x_mm": 18.0,
+    "y_mm": 32.4,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "64595862-1c7d-48aa-9710-55660ca7db06",
+    "x_mm": 17.775,
+    "y_mm": 37.975,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6d17a87e-bd18-4b0b-ad93-5c8f8bb5676b",
+    "x_mm": 32.175,
+    "y_mm": 31.875,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8162934f-b65d-4419-98fe-2b10a886e4d2",
+    "x_mm": 43.3423,
+    "y_mm": 30.2335,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9b94519a-20e6-4897-aa47-95d9c23cdc46",
+    "x_mm": 34.7554,
+    "y_mm": 31.789,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "69ce87a5-8d76-4afe-9faa-4cbd901028a2",
+    "x_mm": 19.25,
+    "y_mm": 38.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b7126ce0-3a38-4ed8-acdb-321514e17846",
+    "x_mm": 47.0,
+    "y_mm": 28.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c8b79e77-5c23-42b1-95e5-3eae061c7665",
+    "x_mm": 50.0,
+    "y_mm": 26.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d15f82b0-9d62-41e5-bcdd-0a83661b7f8d",
+    "x_mm": 49.25,
+    "y_mm": 24.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e3c63a16-7c9b-4edb-8f21-d429d55c4b66",
+    "x_mm": 42.5996,
+    "y_mm": 27.065,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f256798f-c5af-450a-83c9-c450e1f17b5b",
+    "x_mm": 31.45,
+    "y_mm": 33.15,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3cf2f824-9c19-41d6-b09d-0ee49d5083fd",
+    "x_mm": 53.6436,
+    "y_mm": 16.7442,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c583c6c5-96d6-462a-8496-cf52d75db866",
+    "x_mm": 56.6126,
+    "y_mm": 33.7775,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "34e710a4-b4da-49a1-9a1c-f70214574125",
+    "x_mm": 57.95,
+    "y_mm": 33.975,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a4649068-9043-4ce2-bed9-ea3e3ec66a4d",
+    "x_mm": 53.5426,
+    "y_mm": 15.7691,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "32d29b48-15a0-45e6-b504-96514a8ef251",
+    "x_mm": 13.4634,
+    "y_mm": 30.4113,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9aedab90-810e-4dfd-8c23-feecec733494",
+    "x_mm": 13.6131,
+    "y_mm": 29.51,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b2ba72fc-f0b6-45cc-843d-81823ea258e7",
+    "x_mm": 26.6,
+    "y_mm": 22.65,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "ca17f2c3-b935-42ed-b10a-0f632995bba6",
+    "x_mm": 13.8389,
+    "y_mm": 30.8956,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "deb03a2e-2330-41a7-acb3-a88146b7fabf",
+    "x_mm": 32.85,
+    "y_mm": 25.85,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f7b91745-8554-4805-a4d9-b7cc3c085dd6",
+    "x_mm": 39.35,
+    "y_mm": 28.7,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "056db251-c212-417e-bf8c-2c1b42446f93",
+    "x_mm": 23.4,
+    "y_mm": 15.55,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c1140147-643d-43cf-9ecf-e2dbd9e18967",
+    "x_mm": 19.15,
+    "y_mm": 19.98,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "221a28ba-067d-4f3c-8ed6-ff20e6061b84",
+    "x_mm": 24.8527,
+    "y_mm": 33.4849,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6bd79a54-83c9-4023-8be6-efa55e59a95d",
+    "x_mm": 17.85,
+    "y_mm": 41.1,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "264a8be7-f847-4eb6-bcb9-1ffbc53accac",
+    "x_mm": 66.0103,
+    "y_mm": 30.525,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d148ccba-6908-400d-9ebb-c49cdfe5ef02",
+    "x_mm": 59.6267,
+    "y_mm": 38.9115,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e0ba1283-5d30-47d3-ba53-3f955d484faa",
+    "x_mm": 45.0125,
+    "y_mm": 20.3867,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "098eccc6-703a-476e-87c5-085eab275460",
+    "x_mm": 31.2067,
+    "y_mm": 24.1491,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "39af05fd-30c7-46fd-9a5b-b5a2d601f42c",
+    "x_mm": 42.1928,
+    "y_mm": 24.3925,
+    "drill_mm": 0.5
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "91fa6f34-f6f8-4391-a9e5-74736fea9163",
+    "x_mm": 42.95,
+    "y_mm": 20.95,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c93ab040-9a8b-4868-b581-ee50083e8cad",
+    "x_mm": 45.73,
+    "y_mm": 22.35,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "621278a5-2208-4b15-8dba-2459600432c6",
+    "x_mm": 16.3922,
+    "y_mm": 38.4503,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "dc67fc85-f433-479a-b9a4-0176ab2119be",
+    "x_mm": 20.534,
+    "y_mm": 40.5714,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f61829c8-5f27-414d-ad52-97e56f26ea3f",
+    "x_mm": 57.65,
+    "y_mm": 33.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "33c9626e-c007-4857-9951-649a8df5d4d6",
+    "x_mm": 56.0,
+    "y_mm": 25.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "46928336-c502-4fb5-a9c9-b7d704ae7eae",
+    "x_mm": 49.0235,
+    "y_mm": 32.2816,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5b0ad9cc-046f-42fe-9523-2546f3f10625",
+    "x_mm": 54.5,
+    "y_mm": 29.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d9b12c36-5a95-4670-8ea8-017457b48afb",
+    "x_mm": 56.75,
+    "y_mm": 38.29,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f9af2209-2e76-4883-9288-47b59ef3fe5d",
+    "x_mm": 31.16,
+    "y_mm": 29.9816,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "fa761805-af01-41d8-a761-17ca399aa988",
+    "x_mm": 57.5802,
+    "y_mm": 26.5166,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "082531ed-ccb8-46e7-a8c5-756f25ca3863",
+    "x_mm": 16.05,
+    "y_mm": 26.95,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "244fdd87-a36f-4a94-b0ca-cdd41df6b897",
+    "x_mm": 29.0,
+    "y_mm": 19.6,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "25a64c43-9855-4e0e-a333-74ceeb64a29b",
+    "x_mm": 62.8875,
+    "y_mm": 27.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "e29fdbbd-c076-4898-a53f-539399ec6438",
+    "x_mm": 55.4,
+    "y_mm": 26.2,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c38bbb4f-f680-4f1b-93d7-f97af64dac88",
+    "x_mm": 33.625459,
+    "y_mm": 27.765137,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "4cfcd808-730b-46f4-93d9-14093cfdfb21",
+    "x_mm": 36.96,
+    "y_mm": 27.45,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "553053a2-9ec1-4280-a4a4-db05276d1154",
+    "x_mm": 35.3125,
+    "y_mm": 27.8761,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "68bb092b-8e2b-47b8-b947-afcc8e198e65",
+    "x_mm": 32.4,
+    "y_mm": 27.4,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "97346d94-f7e7-4a84-b3a6-b3efc0969e20",
+    "x_mm": 18.5,
+    "y_mm": 29.8,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0da5f728-46fe-4a40-903b-ff524c3171fb",
+    "x_mm": 28.4,
+    "y_mm": 18.6,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "609fe8f4-9972-4a90-aa34-5b92ce75672d",
+    "x_mm": 19.6681,
+    "y_mm": 28.7543,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6834dca9-0668-4193-bfb9-286abe8f94a7",
+    "x_mm": 24.2,
+    "y_mm": 22.6,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9fcaebb5-9eec-46c9-8138-322fa1cae355",
+    "x_mm": 36.0625,
+    "y_mm": 29.799999,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "bb649b09-dcac-4e7d-be34-1cb8eda17112",
+    "x_mm": 26.5,
+    "y_mm": 32.325,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "f06637e3-972c-4576-8409-41d16788316d",
+    "x_mm": 18.6233,
+    "y_mm": 28.4336,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a2b651b8-879c-4eaa-aa0c-58080b9d7af4",
+    "x_mm": 24.2021,
+    "y_mm": 14.4674,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "0d257ddc-9326-4b4e-abe0-f2f0a9f5cae4",
+    "x_mm": 27.8732,
+    "y_mm": 15.6567,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2350382a-a610-4ad0-8bd7-ee1f73a18dc0",
+    "x_mm": 38.1621,
+    "y_mm": 23.3114,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "5e1809d5-eae3-4728-b50f-e8664137150a",
+    "x_mm": 41.9104,
+    "y_mm": 25.2492,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d2317f2a-bcac-466b-ac15-068406e0c53e",
+    "x_mm": 31.972,
+    "y_mm": 17.5321,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "75286a4b-bc47-4e22-b72f-776e00cab49a",
+    "x_mm": 27.9049,
+    "y_mm": 16.3582,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "c1f90aa6-c231-4a10-9a54-151bbb06f667",
+    "x_mm": 24.911,
+    "y_mm": 14.425,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "2b825544-4937-429c-850d-5f5b35c12e3d",
+    "x_mm": 23.5,
+    "y_mm": 23.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "77d720fe-4baf-43bd-bfb9-d9a7d446fa58",
+    "x_mm": 32.0,
+    "y_mm": 23.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "84f12ab9-6f19-4572-bac8-1d05f37fc125",
+    "x_mm": 38.5625,
+    "y_mm": 32.25,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b86c7f94-4515-4521-8aff-9906a74eb3d4",
+    "x_mm": 15.95,
+    "y_mm": 29.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "aeb46c53-6d84-4aa0-a580-118706ab0d3d",
+    "x_mm": 46.9448,
+    "y_mm": 31.7809,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3962f56e-1c88-434e-8fef-0c03765e30ec",
+    "x_mm": 52.65,
+    "y_mm": 30.94,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8b21b1af-644b-4538-a2ff-1c10ab3f7fb1",
+    "x_mm": 42.3375,
+    "y_mm": 33.1,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "a63f9934-1fbc-48df-86b8-31cb3518080f",
+    "x_mm": 16.1,
+    "y_mm": 30.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "b5d1b460-27a5-4d8d-ba38-50af0aa89ab6",
+    "x_mm": 32.4,
+    "y_mm": 33.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "4d4953fe-520a-4630-ba4f-d723d6376130",
+    "x_mm": 48.6,
+    "y_mm": 31.23,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "538066e3-318d-4aef-ad04-bed9fb2d7566",
+    "x_mm": 42.9375,
+    "y_mm": 31.1,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "8effaa0d-7bc4-4c09-956e-50c2d54ede94",
+    "x_mm": 41.02,
+    "y_mm": 33.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "352dd98b-2712-41de-bef4-ac4dd036c181",
+    "x_mm": 20.49,
+    "y_mm": 26.15,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d318d224-9077-4fe8-95a3-ce9cccd6c037",
+    "x_mm": 18.5,
+    "y_mm": 38.29,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "1bb11c9d-800c-4253-b9f5-3ef45dae55ad",
+    "x_mm": 18.3,
+    "y_mm": 30.85,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "800b8b16-00d0-4f6c-a391-b12860ac8b26",
+    "x_mm": 17.71,
+    "y_mm": 26.75,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "d26c7ae8-2c3a-48a5-91a2-6ee769f146d7",
+    "x_mm": 16.3,
+    "y_mm": 33.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "1c461085-a000-4841-bf36-05d576595289",
+    "x_mm": 12.75,
+    "y_mm": 31.5,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "77dfe6fd-08d4-47ba-be97-7c16a08c0307",
+    "x_mm": 17.8622,
+    "y_mm": 23.814,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "3b510b6f-1b01-4768-a25c-e2c9441705d4",
+    "x_mm": 28.2,
+    "y_mm": 13.415,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "87ccaa11-1712-4b47-8428-3e07875962fa",
+    "x_mm": 17.3,
+    "y_mm": 31.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "11a035a3-5461-4f72-9125-c822611d726d",
+    "x_mm": 18.525,
+    "y_mm": 32.9,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "256e6508-6e9b-4e54-bf95-f433a6de91df",
+    "x_mm": 15.25,
+    "y_mm": 36.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "515fdc94-931e-4365-ad7d-c459ee268707",
+    "x_mm": 15.7,
+    "y_mm": 33.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "6641242e-c42c-4f1a-97e2-32eef3765808",
+    "x_mm": 20.1541,
+    "y_mm": 33.8063,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "81ae3dc8-6d05-40f8-83ad-64c0881f5b0a",
+    "x_mm": 22.67,
+    "y_mm": 31.175,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "9b6e4636-a146-4191-9b2d-91c63fc41e07",
+    "x_mm": 20.4,
+    "y_mm": 33.01,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "059359c2-9897-4404-8549-631941cf0330",
+    "x_mm": 59.6,
+    "y_mm": 23.0,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "20bf0efe-a2b6-4590-9bd4-4c7b84eba4a0",
+    "x_mm": 57.44,
+    "y_mm": 23.8,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "PTH_via",
+    "uuid": "66a99ccd-2f9d-4cb9-a459-d1187d6ad403",
+    "x_mm": 62.6125,
+    "y_mm": 20.6,
+    "drill_mm": 0.3
+  },
+  {
+    "kind": "NPTH",
+    "ref": "H3",
+    "pin": "",
+    "x_mm": 15.0,
+    "y_mm": 46.0,
+    "drill_mm": 3.5
+  },
+  {
+    "kind": "PTH_pad",
+    "ref": "J7",
+    "pin": "1",
+    "x_mm": 29.6,
+    "y_mm": 28.2,
+    "drill_mm": 1.02
+  },
+  {
+    "kind": "PTH_pad",
+    "ref": "J7",
+    "pin": "2",
+    "x_mm": 29.6,
+    "y_mm": 30.74,
+    "drill_mm": 1.02
+  },
+  {
+    "kind": "PTH_pad",
+    "ref": "J7",
+    "pin": "3",
+    "x_mm": 27.06,
+    "y_mm": 28.2,
+    "drill_mm": 1.02
+  },
+  {
+    "kind": "PTH_pad",
+    "ref": "J7",
+    "pin": "4",
+    "x_mm": 27.06,
+    "y_mm": 30.74,
+    "drill_mm": 1.02
+  },
+  {
+    "kind": "PTH_pad",
+    "ref": "J7",
+    "pin": "5",
+    "x_mm": 24.52,
+    "y_mm": 28.2,
+    "drill_mm": 1.02
+  },
+  {
+    "kind": "PTH_pad",
+    "ref": "J7",
+    "pin": "6",
+    "x_mm": 24.52,
+    "y_mm": 30.74,
+    "drill_mm": 1.02
+  },
+  {
+    "kind": "NPTH",
+    "ref": "H1",
+    "pin": "",
+    "x_mm": 15.0,
+    "y_mm": 16.0,
+    "drill_mm": 3.5
+  },
+  {
+    "kind": "NPTH",
+    "ref": "H4",
+    "pin": "",
+    "x_mm": 65.0,
+    "y_mm": 46.0,
+    "drill_mm": 3.5
+  },
+  {
+    "kind": "NPTH",
+    "ref": "H2",
+    "pin": "",
+    "x_mm": 65.0,
+    "y_mm": 16.0,
+    "drill_mm": 3.5
+  }
+]

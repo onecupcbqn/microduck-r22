@@ -1,0 +1,17 @@
+RGB passive path; ideal 5V pulses, not WS2812 chip model
+VDRV DRIVE 0 PULSE(0 5 1u 1n 1n 350n 1250n)
+R40 DRIVE DATA 220
+R42 DATA 0 100k
+CLINE DATA 0 500p
+
+.control
+set numdgt=15
+set wr_singlescale
+set wr_vecnames
+tran 1n 1e-05 0 1n
+meas tran tr_10_90 TRIG v(DATA) VAL=.5 RISE=1 TARG v(DATA) VAL=4.5 RISE=1
+meas tran high_70_width TRIG v(DATA) VAL=3.5 RISE=1 TARG v(DATA) VAL=3.5 FALL=1
+wrdata waveforms/ext_rgb_c500.dat v(DRIVE) v(DATA)
+quit
+.endc
+.end

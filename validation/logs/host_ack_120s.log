@@ -1,0 +1,3 @@
+PASS: prototype ACK/countdown integration, strict/final modes, 1024 wrap traces
+
+STDERR:

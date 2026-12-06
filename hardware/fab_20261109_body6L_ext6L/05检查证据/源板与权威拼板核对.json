@@ -1,0 +1,64 @@
+{
+  "panel_sha256": "b7f2cde958b1c52a01b3007280f17e485adca6ab9b823298983b8a9b6db2de36",
+  "boards": {
+    "body": {
+      "source": "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/身体板/body_R22G.kicad_pcb",
+      "sha256": "c740649911359cf9ae2625bcc996b4c0dc4c7042bbdf226e55039f2f903e4cb9",
+      "matched_objects": {
+        "footprint": 138,
+        "segment": 3784,
+        "via": 271,
+        "zone": 29
+      },
+      "comparison_differences": 0,
+      "single_closed_outline": true,
+      "finished_outline_size_mm": [
+        59.498892000000005,
+        38.498816
+      ],
+      "outline_bounds_mm": [
+        10.250166,
+        11.249755,
+        69.749058,
+        49.748571
+      ],
+      "outline_area_mm2": 1639.5422064178695,
+      "drill_count": 281,
+      "minimum_drill_mm": 0.3,
+      "schematic_pad_instances": 361,
+      "schematic_pad_net_errors": []
+    },
+    "extension": {
+      "source": "microduck/independent_fab_20261109/两独立板打样_身体板与扩展板_20261109/04原生工程/扩展板/V13_extension_board.kicad_pcb",
+      "sha256": "1466071e02c2df8e9506648d78c669092623135ff20cc652ad72fe7e6e30e80e",
+      "matched_objects": {
+        "footprint": 51,
+        "segment": 1213,
+        "via": 133,
+        "zone": 6
+      },
+      "comparison_differences": 0,
+      "single_closed_outline": true,
+      "finished_outline_size_mm": [
+        53.25,
+        30.0
+      ],
+      "outline_bounds_mm": [
+        8.5,
+        14.5,
+        61.75,
+        44.5
+      ],
+      "outline_area_mm2": 898.050212494096,
+      "drill_count": 173,
+      "minimum_drill_mm": 0.3,
+      "schematic_pad_instances": 176,
+      "schematic_pad_net_errors": []
+    }
+  },
+  "panel_only_object_counts": {
+    "footprint": 20,
+    "segment": 3,
+    "zone": 3
+  }
+}

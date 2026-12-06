@@ -1,0 +1,972 @@
+{
+  "target": "Cortex-M0+ Thumb, 16KiB Flash/6KiB SRAM envelope",
+  "sections": {
+    ".text": 10280,
+    ".bss": 3264,
+    ".stack": 2048,
+    ".ARM.attributes": 44,
+    ".debug_frame": 32,
+    ".debug_line": 245,
+    ".debug_line_str": 151,
+    ".debug_info": 182,
+    ".debug_abbrev": 118,
+    ".debug_aranges": 96,
+    ".debug_str": 241
+  },
+  "link_exit_code": 0,
+  "flash_core_bytes": 10280,
+  "reserved_nvm_bytes": 4096,
+  "core_data_bytes": 3264,
+  "reserved_stack_bytes": 2048,
+  "stack_usage": [
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:3:17:get32",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:8:13:receive",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:41:6:hub_init",
+      "bytes": 104,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:57:13:hub_start_from_store",
+      "bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:63:6:hub_tick",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:74:6:hub_feed",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:80:10:hub_take_tx",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:85:6:hub_tx_done",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:89:10:hub_shutdown_request",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:90:6:hub_key_sample",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c:96:6:hub_uart_fault",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/uv_shutdown.c:3:6:uv_init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/uv_shutdown.c:12:6:uv_tick",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/boot_store.c:5:17:get32",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/boot_store.c:6:13:put32",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/boot_store.c:10:13:page_blank",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/boot_store.c:15:13:write_header",
+      "bytes": 72,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/boot_store.c:21:13:boot_store_provision",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/boot_store.c:26:13:boot_store_next",
+      "bytes": 96,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/button_control.c:4:6:key_init",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/button_control.c:14:11:key_sample",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:6:6:vc_init",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:29:6:vc_request",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:38:6:vc_enable_feedback",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:52:6:vc_arm",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:64:6:vc_tick_feedback",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:129:6:vc_tick",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c:134:12:vc_get",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:11:6:pm_init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:20:6:pm_host_booted",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:23:6:pm_toggle_pause",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:27:10:pm_request_shutdown",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:39:6:pm_mark_request_sent",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:44:6:pm_shutdown_ack",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:49:6:pm_enable_prototype_timer",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:55:6:pm_shutdown_ack_at",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:65:6:pm_tick",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:74:6:pm_sample_completion_checked",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:109:6:pm_sample_completion",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:112:6:pm_confirm_final_frame",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:118:6:pm_emergency_cut",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c:121:12:pm_get_outputs",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/fixed_math.c:2:10:fixed_muldiv16",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:8:13:put32",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:9:13:waiting.isra",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:26:13:power_payload",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:34:13:response",
+      "bytes": 136,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:55:13:receive",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:73:6:unload_init",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:135:10:unload_take_tx",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:157:6:unload_uart_fault",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:10:13:observe",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:82:6:unload_tick",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:121:6:unload_feed",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:146:6:unload_tx_done",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c:161:6:unload_key_sample",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:11:11:prefab_power_config",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:20:11:prefab_shutdown_bus_config",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:29:6:prefab_uv_init",
+      "bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:54:6:prefab_uv_tick",
+      "bytes": 48,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/c011_pinmux.c:11:6:c011_pinmux_apply",
+      "bytes": 56,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:11:13:fail",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:78:13:put32",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:16:6:body_init",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:20:6:body_drdy",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:25:6:body_tick",
+      "bytes": 64,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:68:6:body_adc",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:79:10:body_crc16",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c:84:9:body_table",
+      "bytes": 104,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:8:13:special",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:9:6:link_reset",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:10:6:link_init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:11:6:link_feed",
+      "bytes": 40,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c:36:10:link_encode",
+      "bytes": 160,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:13:10:sd_crc32c",
+      "bytes": 20,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:21:6:sd_init",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:28:6:sd_arm",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:36:6:sd_disarm",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:37:6:sd_encode",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:44:11:sd_receive",
+      "bytes": 24,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:57:11:sd_receive_for_power",
+      "bytes": 32,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c:67:6:sd_apply_to_power",
+      "bytes": 16,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:17:13:read_store",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:21:13:write_store",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:22:13:erase_store",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:23:12:sensor_read",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:24:12:sensor_write",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:25:7:memcpy",
+      "bytes": 8,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:26:7:memset",
+      "bytes": 0,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:27:5:memcmp",
+      "bytes": 12,
+      "kind": "static"
+    },
+    {
+      "function": "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c:28:6:_start",
+      "bytes": 168,
+      "kind": "static"
+    }
+  ],
+  "commands": [
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/body_sensor.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/hub.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/boot_store.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/power_control.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/shutdown_bus.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/uv_shutdown.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/button_control.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/voltage_control.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/link.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/lease.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/c011_pinmux.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-DBODY_REQUIRE_LEASE=1",
+      "-fshort-enums",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-Os",
+      "-ffreestanding",
+      "-fno-builtin",
+      "-ffunction-sections",
+      "-fdata-sections",
+      "-fno-unwind-tables",
+      "-fno-asynchronous-unwind-tables",
+      "-fstack-usage",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-I/usr/include/newlib",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/assurance_ubtech_e2e_20261111/candidates",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/inputs/vendor",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_power_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_shutdown_bus",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_uv_shutdown",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_prefab_policy",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_button_control",
+      "-I/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/firmware/R22_voltage_control",
+      "-c",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/fixed_math.c",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o"
+    ],
+    [
+      "arm-none-eabi-gcc",
+      "-mcpu=cortex-m0plus",
+      "-mthumb",
+      "-nostdlib",
+      "-Wl,--gc-sections",
+      "-Wl,--noinhibit-exec",
+      "-Wl,-Map=/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core.map",
+      "-T/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/tests/core_resource.ld",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core0.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core1.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core2.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core3.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core4.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core5.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core6.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core7.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core8.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core9.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core10.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core11.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core12.o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core13.o",
+      "-lgcc",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/build/arm/core_resource_probe.elf"
+    ]
+  ],
+  "scope": "Freestanding resource probe with pause-event lease and real vendor-header GPIO/mux candidate retained; 256 timestamped-byte RX slots and full TX included. Pinmux entry is deliberately unqualified, Flash/sensor stubs refuse. No actual clocks/UART/ADC/IRQ/Flash/startup, stack-chain or physical qualification. Link failure is reported, never converted to valid firmware.",
+  "fits_flash": true,
+  "fits_ram": true
+}

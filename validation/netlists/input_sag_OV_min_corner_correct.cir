@@ -1,0 +1,21 @@
+Current input thresholds with actual RC, not LTC2954 or LM74502 macro
+VBAT BAT 0 PWL(0 8.4 10m 8.4 110m 4.8 150m 4.8 250m 8.4 300m 8.4 350m 11.5 400m 11.5 450m 8.4 500m 8.4)
+R4 BAT UV_KILL 81180
+R5 UV_KILL 0 10100
+C7 UV_KILL 0 1u
+R1 BAT INPUT_OV 674190
+R2 INPUT_OV 0 101000
+VUVTH UV_TH 0 0.57
+VOVTH INPUT_OV_TH 0 1.165
+
+.control
+set numdgt=15
+set filetype=binary
+set wr_singlescale
+set wr_vecnames
+tran 10u 500m 0 10u
+
+wrdata waveforms/input_sag_OV_min_corner_correct.dat v(BAT) v(UV_KILL) v(INPUT_OV) v(UV_TH) v(INPUT_OV_TH)
+quit
+.endc
+.end

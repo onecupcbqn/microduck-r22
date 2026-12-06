@@ -1,0 +1,10 @@
+{
+  "scope": "delivered portable firmware C/H only; not external machines or unretrieved applications",
+  "files_scanned": 28,
+  "bmi_or_telemetry_symbols": [],
+  "shutdown_kinds": [
+    "SD_KIND_ACK=1",
+    "SD_KIND_KERNEL_FINAL=2"
+  ],
+  "conclusion": "No complete BMI088 driver/IMU telemetry/power telemetry sender or Linux receiver found in delivered modules."
+}

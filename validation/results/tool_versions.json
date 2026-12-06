@@ -1,0 +1,8 @@
+{
+  "platform": "Linux-6.17.0-1020-oracle-aarch64-with-glibc2.39",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "kicad-cli": "10.0.8",
+  "gcc": "13.3.0",
+  "compiler_target": "aarch64-linux-gnu",
+  "ngspice": "42, existing project-local binary, no reinstallation"
+}

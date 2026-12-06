@@ -1,0 +1,23 @@
+PASS real debounced short press ->15 MCU stops -> paused host, common rail retained 
+PASS no host motion is sent after pause stop set completes 
+PASS paused robot resumes full IMU/battery telemetry after event receipt {'imu_age': 10.000000000000004, 'adc_age': 5.000000000000028}
+PASS second short press resumes after prior stop without a redundant15-stop burst 
+PASS resume does not replay queued or coalesced old targets 
+PASS only newly submitted targets are sent after resume 
+PASS every pause has a new event and its own15-stop set 
+PASS real2s long press during pause -> shutdown stop event -> one injected OS job/ACK 
+PASS pause+resume before next grant still stops and clears old targets even though current state is RUNNING 
+PASS unqualified pause remains blocked after resume; no fictitious physical stop 
+PASS all missing native ACKs report failed masks and zero/invalid elapsed, resume remains inhibited 
+PASS duplicate stop report does not erase fresh post-resume target 
+PASS lost event report is resent until receipt; no repeated stop burst and telemetry recovers 
+PASS missing body response inhibits motion even when transport late-window qualification is true 
+PASS validated body recovery clears loss state and replays no queued targets 
+PASS UV preempts in-progress pause stops without duplicating15 frames; shutdown still meets20ms {'pending': 105500, 'received': 109300}
+PASS previous boot receipt is ignored rather than blocking reboot discovery 
+PASS event counter exhaustion latches fault instead of wrapping to a reused pause identity 
+starting pause phase sweep
+pause sweep 100 done
+pause sweep 400 done
+PASS pause event -> all15 stops -> host inhibition across all160 model phases {'cases': 160, 'max_us': 17400}
+RESULT 19 19

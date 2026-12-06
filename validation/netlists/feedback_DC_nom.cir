@@ -1,0 +1,23 @@
+Static feedback KCL with TPS61288 documented PWM VREF .588 to .612V, no dynamics
+VGPIO GPIO 0 .899
+R24 GPIO V_FILTER1 1k
+C28 V_FILTER1 0 1u
+R25 V_FILTER1 V_CMD 1k
+C29 V_CMD 0 1u
+R23 V_CMD FB 470000
+VFB FB 0 0.6
+R22 FB 0 15000
+R21 SERVO_PWR FB 221000
+BIDEAL SERVO_PWR 0 V=0.6+221000*(0.6/15000+(0.6-V(V_CMD))/470000)
+
+.control
+set numdgt=15
+set filetype=binary
+set wr_singlescale
+set wr_vecnames
+dc VGPIO 0 3.3 .01
+
+wrdata waveforms/feedback_DC_nom.dat v(GPIO) v(V_CMD) v(SERVO_PWR)
+quit
+.endc
+.end

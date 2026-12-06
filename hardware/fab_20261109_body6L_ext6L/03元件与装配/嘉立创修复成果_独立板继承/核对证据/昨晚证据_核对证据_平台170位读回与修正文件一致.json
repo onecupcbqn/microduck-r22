@@ -1,0 +1,10 @@
+{
+  "positions": 170,
+  "errors": [],
+  "precision_mm": 0.00051,
+  "supplier_short_ref_count": 37,
+  "supplier_short_unique_codes": 25,
+  "unmatched": [
+    "J101"
+  ]
+}

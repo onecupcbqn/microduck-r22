@@ -1,0 +1,30 @@
+{
+  "capture_utc": "2026-11-26T15:53:38+00:00",
+  "image_sha256": "965d4721dd81948e9a2d17adb76f952ff9f2d26cf1c966c8df6fc3f24b74dd19",
+  "firmware_flash": "verified known lifecycle application",
+  "physical_phase": "READY only, PA7 read low, no ARM or FIRE sent",
+  "telemetry": {
+    "magic": 1379025492,
+    "version": 1,
+    "state": 1,
+    "fault": 0,
+    "challenge": 3325279973,
+    "command": 0,
+    "token": 0,
+    "samples": 1384,
+    "sys_mv": 7440,
+    "servo_mv": 7026,
+    "vdda_mv": 3290,
+    "baseline_mv": 0,
+    "active_peak_mv": 0,
+    "active_samples": 0,
+    "post_mv": 0,
+    "current_adc": 2,
+    "ntc_adc": 2111,
+    "active_min_mv": 0,
+    "pre_samples": 1152,
+    "elapsed_us": 0,
+    "launch_nonce": 596655172
+  },
+  "end_state": "original Flash application restored, ADC sequence advancing and PA7 low confirmed by SWD"
+}

@@ -1,0 +1,65 @@
+Externally specified finite-energy unload fixture, no simulated TPS controller
+* Current schematic protection network, vendor typical U6 + Q7
+.include "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib"
+.include "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib"
+VCLAMP CLAMP_3V3 0 3.3
+R30 SERVO_PWR OV_TOP 68246.415
+R31 OV_TOP OV_SENSE 1003.5
+R32 OV_SENSE 0 9978.5
+C34 OV_SENSE 0 1.05e-10
+VTHERR OV_SENSE COMP_PLUS 0.012
+EDELAY DLY_SRC 0 COMP_PLUS 0 2
+RDELAY DLY_SRC DLY_IN 1
+TDELAY DLY_IN 0 INPUT_DELAY 0 Z0=1 TD=2e-06
+RTERM INPUT_DELAY 0 1
+XU6 INPUT_DELAY CLAMP_3V3 0 OV_TRIP TLV4041R1
+R34 OV_TRIP DUMP_GATE 10
+R35 DUMP_GATE 0 100k
+* 5nF only legacy gate-load assumption; not a validated AO3400A switching model.
+CGATE DUMP_GATE 0 5n
+VMCU MCU_EN 0 3.3
+R28 MCU_EN EN_HW 10k
+R29 EN_HW 0 100k
+REN EN_HW 0 850k
+CEN EN_HW 0 100p
+XQ7 EN_HW OV_TRIP 0 DMG1012T
+
+* Passive capacitor and dump portion reused from historical heavy_return66, corrected physical chain.
+R_BULK SERVO_PWR CB_A .08
+L_BULK CB_A CB_B 10n
+C_BULK CB_B 0 176u
+R_CER SERVO_PWR CC_A .005
+L_CER CC_A CC_B 1n
+C_CER CC_B 0 10u
+R_NECK SERVO_PWR NECK_PWR 0.03095701958892931
+C_NECK NECK_PWR 0 10u
+* Fixture maintains 9.3V through a one-way .1ohm/2A-limited supply, NOT a converter model.
+BFIX 0 SERVO_PWR I=limit((9.3-V(SERVO_PWR))/.1,0,2)
+* Explicit bounded 1A->.1A source tail simultaneous with 1A->.1A load unload.
+VTAIL TAIL_CMD 0 PWL(0 0 5m 0 5.0001m .9 5.0026m 0 20m 0)
+BTAIL 0 SERVO_PWR I=V(TAIL_CMD)
+VLOAD LOAD_CMD 0 PWL(0 1 5m 1 5.0001m .1)
+BLOAD NECK_PWR 0 I=V(LOAD_CMD)
+IREGEN 0 NECK_PWR PULSE(0 1 5m .1u .1u 5m 100m)
+R_DUMP SERVO_PWR DUMP_NODE 2.727
+L_DUMP DUMP_NODE DUMP_WIRE 20n
+R_TRACE DUMP_WIRE DUMP_FET 0.07276068478933426
+BDRAIN DUMP_FET 0 I=V(DUMP_FET)*(1e-12+5*(1+tanh((V(DUMP_GATE)-2.5)/.15)))
+COSS DUMP_FET 0 75p
+DBODY 0 DUMP_FET D_BODY
+.model D_BODY D(Is=1e-12 Rs=.05 N=1 Tt=8.5n)
+.nodeset V(SERVO_PWR)=9.2 V(NECK_PWR)=9.2 V(OV_TRIP)=0 V(DUMP_GATE)=0
+
+
+
+.control
+set numdgt=15
+set filetype=binary
+set wr_singlescale
+set wr_vecnames
+tran 50n 20m 0 50n
+
+wrdata waveforms/finite_energy_minC_late_hot_fixture2A.dat v(SERVO_PWR) v(NECK_PWR) v(OV_TRIP) v(DUMP_GATE) v(EN_HW) v(OV_SENSE) v(DUMP_NODE) v(DUMP_FET) v(LOAD_CMD)
+quit
+.endc
+.end

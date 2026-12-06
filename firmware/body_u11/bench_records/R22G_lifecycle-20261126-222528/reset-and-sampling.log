@@ -1,0 +1,11 @@
+SAMPLE {"ticks": 834, "boot": 2, "imu_seq": 76, "adc_seq": 403, "sys_raw_mv": 6942, "servo_mv": 6369, "vdda_mv": 3288, "imu_fault": 0, "imu_valid": 1, "adc_valid": 1, "calibrated": 0, "board_fault": 0, "uart_errors": 0, "i2c_errors": 0, "boost_en_pin": 0, "boost_en_mode": 3}
+SAMPLE {"ticks": 1262, "boot": 2, "imu_seq": 119, "adc_seq": 615, "sys_raw_mv": 6933, "servo_mv": 6360, "vdda_mv": 3292, "imu_fault": 0, "imu_valid": 1, "adc_valid": 1, "calibrated": 0, "board_fault": 0, "uart_errors": 0, "i2c_errors": 0, "boost_en_pin": 0, "boost_en_mode": 3}
+SAMPLE {"ticks": 1690, "boot": 2, "imu_seq": 161, "adc_seq": 825, "sys_raw_mv": 6937, "servo_mv": 6369, "vdda_mv": 3288, "imu_fault": 0, "imu_valid": 1, "adc_valid": 1, "calibrated": 0, "board_fault": 0, "uart_errors": 0, "i2c_errors": 0, "boost_en_pin": 0, "boost_en_mode": 3}
+SAMPLE {"ticks": 2118, "boot": 2, "imu_seq": 204, "adc_seq": 1038, "sys_raw_mv": 6942, "servo_mv": 6364, "vdda_mv": 3288, "imu_fault": 0, "imu_valid": 1, "adc_valid": 1, "calibrated": 0, "board_fault": 0, "uart_errors": 0, "i2c_errors": 0, "boost_en_pin": 0, "boost_en_mode": 3}
+SAMPLE {"ticks": 2546, "boot": 2, "imu_seq": 246, "adc_seq": 1249, "sys_raw_mv": 6933, "servo_mv": 6359, "vdda_mv": 3288, "imu_fault": 0, "imu_valid": 1, "adc_valid": 1, "calibrated": 0, "board_fault": 0, "uart_errors": 0, "i2c_errors": 0, "boost_en_pin": 0, "boost_en_mode": 3}
+SAMPLE {"ticks": 2974, "boot": 2, "imu_seq": 289, "adc_seq": 1460, "sys_raw_mv": 6933, "servo_mv": 6364, "vdda_mv": 3292, "imu_fault": 0, "imu_valid": 1, "adc_valid": 1, "calibrated": 0, "board_fault": 0, "uart_errors": 0, "i2c_errors": 0, "boost_en_pin": 0, "boost_en_mode": 3}
+FULL after-reset 1 0b2a65f80e00e7f055438886cc042bcbcb49b749c8b32c9f134d3f403b234698 app-and-pad-differences 0 ranges-first [] header 00000000ffffffffb206b03b4d424f54
+JOURNAL after-reset 1 2
+FULL after-reset 2 0b2a65f80e00e7f055438886cc042bcbcb49b749c8b32c9f134d3f403b234698 app-and-pad-differences 0 ranges-first [] header 00000000ffffffffb206b03b4d424f54
+JOURNAL after-reset 2 2
+VERIFIED_BOOT 2 2

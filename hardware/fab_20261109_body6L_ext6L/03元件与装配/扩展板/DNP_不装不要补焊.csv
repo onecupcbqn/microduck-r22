@@ -1,0 +1,7 @@
+﻿板,独立工程位号,历史拼板位号_仅对照,PCB原生标值,PCB原生封装,面,单板不装数量,两套不装数量,处置
+扩展板,R23,R123,10k,ExtensionV13:FP_R23,Bottom,1,2,DNP，保留焊盘，不购买不补焊
+扩展板,R25,R125,0R DNP5V,ExtensionV13:FP_R25,Bottom,1,2,DNP，保留焊盘，不购买不补焊
+扩展板,R63,R163,0R DNP,ExtensionV13:FP_R63,Bottom,1,2,DNP，保留焊盘，不购买不补焊
+扩展板,R64,R164,0R DNP,ExtensionV13:FP_R64,Bottom,1,2,DNP，保留焊盘，不购买不补焊
+扩展板,R65,R165,0R DNP,ExtensionV13:FP_R65,Bottom,1,2,DNP，保留焊盘，不购买不补焊
+扩展板,R66,R166,0R DNP,ExtensionV13:FP_R66,Bottom,1,2,DNP，保留焊盘，不购买不补焊

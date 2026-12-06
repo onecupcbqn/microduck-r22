@@ -1,0 +1,15 @@
+泰山派 R22G 身体板电压反馈读取
+
+适配物理 UART3 M1 (/dev/ttyS3，1 Mbps，8N1)，方向控制是 /dev/gpiochip3 的 1 号线。该工具与随附的只读电压反馈 BENCH 固件配套；原来的采样配对 BENCH 只在 RAM 中保存结果，在 BUS 上不会回包。
+
+实板使用
+1. 身体板和泰山派开机，跨板 BUS 共地且 DATA 连通，并确认 UART3 M1 已配置。先停掉舵机往返或其他总线主控，在泰山派上运行 fuser /dev/ttyS3，确认无人持有串口。只读查询仍需短时驱动同一根 DATA。
+2. 把 rail-read-aarch64 放至泰山派可执行目录，chmod +x rail-read-aarch64，然后执行 sudo ./rail-read-aarch64 10。数字为输出样本数；首个有效报文只用于建立基线。工具先取得串口与方向脚所有权，退出时恢复串口并释放总线。
+3. 每行 JSON 含原始 ADC、样本序号、采样时刻、回复时的样本龄，以及主电源 sys_raw_mv_nominal、舵机总线电源 servo_pwr_mv_nominal（毫伏）。两路与万用表核对时，黑笔接 TP1，红笔分别测 TP2 和 TP3。TP3 在舵机支路保险丝之前。board_calibrated 为 false 表示标称换算，尚无这一块板的分压采样标定。
+4. VREFINT 出厂校准用于估计 VDDA。两路分别依照 122/22 和 177/27 的电阻比分压换算。ADC 碰到满量程、样本陈旧（超过 30 ms）、CRC 或地址不匹配、序号未推进，工具不输出该样本。收到本地回显不代表 U11 回复。最多重试三次只读查询。
+5. 每个查询给身体板保留独占 11 ms 的回复窗口。Linux 用户态调度可能影响收发时序，实板验证应观察反馈连续性和收发使能。慢速抽样可检查稳态电压，升压启动过冲与纹波需从 TP3 另行测量。
+6. 读程序只实现 kind 9 查询与 kind 10 解码，不使能升压、设置电压或转动舵机。
+
+源码编译
+BODY_SRC 指向同包身体板固件源码的目录（其中含 core/、include/、bench/）。在 Linux 主机以 BODY_SRC=/路径/到/source ./build.sh check 联测实际固件编码器和主机解析器；在泰山派本机以 BODY_SRC=/路径/到/source ./build.sh build 编译。交叉编译示例
+BODY_SRC=/路径/到/source CC=aarch64-linux-gnu-gcc LDFLAGS='-static -s' OUTPUT=rail-read-aarch64 ./build.sh build

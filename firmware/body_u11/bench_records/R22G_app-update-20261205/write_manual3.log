@@ -1,0 +1,12 @@
+2026-12-05T16:22:17 DEBUG stlink_fs_win32.c: Looking for chip description files in C:\Users\Administrator\AppData\Local\Microduck\R22G-Pose\releases\fd6c2fa806fe\sttools\share\stlink\config\chips
+BAD_PAGES_BEFORE [2, 3, 4, 5]
+PAGE 2 attempt 0 ok True err None
+PAGE 3 attempt 0 ok True err None
+PAGE 4 attempt 0 ok True err None
+PAGE 5 attempt 0 ok False err stlink rc -1 at pg 5+664
+PAGE 5 attempt 1 ok False err stlink rc -1 at pg 5+664
+PAGE 5 attempt 2 ok False err stlink rc -1 at pg 5+352
+PAGE 5 attempt 3 ok True err None
+READBACK 1 app-sha 23db1d774e8d312cef3a72de25eac188e1716ddd1c7e444065ea78ca9e9535e7 diff 0 [] journal-same True
+READBACK 2 app-sha 23db1d774e8d312cef3a72de25eac188e1716ddd1c7e444065ea78ca9e9535e7 diff 0 [] journal-same True
+VERIFIED

@@ -1,0 +1,16 @@
+[Unit]
+Description=R22 body button, motion gate and power control
+After=local-fs.target r22-servo-swing.service
+Conflicts=r22-servo-swing.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/r22-body daemon
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=3
+UMask=0077
+User=root
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,77 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-11T07:43:10",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84",
+            "violations": []
+        },
+        {
+            "path": "/01_host_imu/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/8e641c1a-85a0-5f3e-8057-38c203fa3311",
+            "violations": []
+        },
+        {
+            "path": "/02_head_body_power/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/19e66ed7-d35e-5867-b359-cd6938c65045",
+            "violations": []
+        },
+        {
+            "path": "/03_half_duplex_bus/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/836e9d91-94aa-59b9-968c-efd3445fc864",
+            "violations": []
+        },
+        {
+            "path": "/04_two_wire_fan/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/3afd8573-01cc-5227-97d2-1ba21cd4d5af",
+            "violations": []
+        },
+        {
+            "path": "/05_ws2812b/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/ea8773aa-eb30-519a-bdbf-f6aa309e8a34",
+            "violations": []
+        },
+        {
+            "path": "/06_interfaces/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/a341d9b1-03eb-566b-9857-4590b652a4e2",
+            "violations": []
+        },
+        {
+            "path": "/07_official_tof/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/b7097bf9-59ec-500e-bd81-3bd529c9b9fb",
+            "violations": []
+        },
+        {
+            "path": "/08_illumination/",
+            "uuid_path": "/3612fec9-c22c-5368-ac6a-4ee2f135ba84/d3f577d4-cc4f-5a34-8258-dd8f71cab514",
+            "violations": []
+        }
+    ],
+    "source": "V13_extension_board.kicad_sch"
+}

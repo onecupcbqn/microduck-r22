@@ -1,0 +1,876 @@
+[
+  {
+    "id": "spice_current_OV_ramp_nominal",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/current_OV_ramp_nominal.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 1.899,
+    "log": "logs/spice_current_OV_ramp_nominal.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/current_OV_ramp_nominal.cir",
+    "source_sha256": "a9526c1d92c0166cfffab21d1e024c37ab932cfb2f0dca6f12653241ce53256e",
+    "adapted_sha256": "9b2f1e0e0d8f99ab072f79f543d6581717e675ada0668ca4c5fadf1dac823a07",
+    "include_sources": [
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib",
+        "sha256": "6024b59e78ae6707eb776afd04676b66a458e11bcebb05d58fa346794cf38183"
+      },
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib",
+        "sha256": "c3b3bebc91d0e0ef0f0c4227610a25a8c629fd5ca4f341a6075d2b0862e05c4a"
+      }
+    ],
+    "analysis": "tran 100n 5m 0 100n",
+    "expected_end": 0.005,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 50615,
+      "first_axis": 0.0,
+      "last_axis": 0.005,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.005
+        },
+        "v(SERVO_PWR)": {
+          "min": 9.0,
+          "max": 10.0
+        },
+        "v(OV_SENSE)": {
+          "min": 1.137800165486725,
+          "max": 1.264222415802782
+        },
+        "v(OV_TRIP)": {
+          "min": -2.243509795804872e-08,
+          "max": 3.29746118551186
+        },
+        "v(DUMP_GATE)": {
+          "min": 5.793245570106074e-10,
+          "max": 3.297131471886601
+        },
+        "v(EN_HW)": {
+          "min": -0.0006129465341140053,
+          "max": 3.036988079789598
+        }
+      },
+      "sha256": "5469df2280073a3caf9f2f20ef0c56aa8a1f3b1f3d6cad6da10b23278aac7f9d"
+    }
+  },
+  {
+    "id": "spice_current_OV_ramp_early",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/current_OV_ramp_early.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 1.801,
+    "log": "logs/spice_current_OV_ramp_early.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/current_OV_ramp_early.cir",
+    "source_sha256": "f82aa32e40531fee9323cb1a89043628b0b5c1988b31aa3804d0675e4364cf22",
+    "adapted_sha256": "fe43c3d49029130baef6642ce27504caf6141d69e0dbded03849b8d87719a079",
+    "include_sources": [
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib",
+        "sha256": "6024b59e78ae6707eb776afd04676b66a458e11bcebb05d58fa346794cf38183"
+      },
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib",
+        "sha256": "c3b3bebc91d0e0ef0f0c4227610a25a8c629fd5ca4f341a6075d2b0862e05c4a"
+      }
+    ],
+    "analysis": "tran 100n 5m 0 100n",
+    "expected_end": 0.005,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 50615,
+      "first_axis": 0.0,
+      "last_axis": 0.005,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.005
+        },
+        "v(SERVO_PWR)": {
+          "min": 9.0,
+          "max": 10.0
+        },
+        "v(OV_TRIP)": {
+          "min": -2.16747000290261e-08,
+          "max": 3.297461185511872
+        },
+        "v(DUMP_GATE)": {
+          "min": 5.793245574457027e-10,
+          "max": 3.297131471886616
+        },
+        "v(EN_HW)": {
+          "min": -0.0006129465341139876,
+          "max": 3.036988079789714
+        },
+        "v(OV_SENSE)": {
+          "min": 1.142100580736313,
+          "max": 1.26900065498454
+        },
+        "v(CLAMP_3V3)": {
+          "min": 3.3,
+          "max": 3.3
+        }
+      },
+      "sha256": "d30ef04995d999f2c0e817fe98eaa0ab4dec4b7d1685ebb90363f671f4b8d575"
+    }
+  },
+  {
+    "id": "spice_current_OV_ramp_late",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/current_OV_ramp_late.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 1.817,
+    "log": "logs/spice_current_OV_ramp_late.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/current_OV_ramp_late.cir",
+    "source_sha256": "62309169c6f6251cd11f17ffac5db9af5002b2eb1d0b088d5b3fd8488e6271e0",
+    "adapted_sha256": "fa023f56d37bec91444fb550485f1aa1e65e7a211b05e8d30d45fdfe687f4b76",
+    "include_sources": [
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib",
+        "sha256": "6024b59e78ae6707eb776afd04676b66a458e11bcebb05d58fa346794cf38183"
+      },
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib",
+        "sha256": "c3b3bebc91d0e0ef0f0c4227610a25a8c629fd5ca4f341a6075d2b0862e05c4a"
+      }
+    ],
+    "analysis": "tran 100n 5m 0 100n",
+    "expected_end": 0.005,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 50615,
+      "first_axis": 0.0,
+      "last_axis": 0.005,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.005
+        },
+        "v(SERVO_PWR)": {
+          "min": 9.0,
+          "max": 10.0
+        },
+        "v(OV_TRIP)": {
+          "min": -2.243509842290711e-08,
+          "max": 3.297461185511874
+        },
+        "v(DUMP_GATE)": {
+          "min": 5.793245472561932e-10,
+          "max": 3.297131471886611
+        },
+        "v(EN_HW)": {
+          "min": -0.0006129465341140006,
+          "max": 3.036988079790103
+        },
+        "v(OV_SENSE)": {
+          "min": 1.133513690636084,
+          "max": 1.259459665953146
+        },
+        "v(CLAMP_3V3)": {
+          "min": 3.3,
+          "max": 3.3
+        }
+      },
+      "sha256": "279d236e4eee050a52690e0cda30f84a28bf2ec8505b6aea68490c99d241c21f"
+    }
+  },
+  {
+    "id": "spice_cold_start_slow",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/cold_start_slow.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 1.418,
+    "log": "logs/spice_cold_start_slow.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/cold_start_slow.cir",
+    "source_sha256": "f78357b12ebfe95e85ac12d388cd37168ac38dd1e53224879edd087e1118e36b",
+    "adapted_sha256": "a80548128826f3dd59357128780367f7c4a8b07a8a65c5e36422c06a6501a682",
+    "include_sources": [
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib",
+        "sha256": "6024b59e78ae6707eb776afd04676b66a458e11bcebb05d58fa346794cf38183"
+      },
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib",
+        "sha256": "c3b3bebc91d0e0ef0f0c4227610a25a8c629fd5ca4f341a6075d2b0862e05c4a"
+      }
+    ],
+    "analysis": "tran 200n 8m 0 200n",
+    "expected_end": 0.008,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 40045,
+      "first_axis": 0.0,
+      "last_axis": 0.008,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.008
+        },
+        "v(SERVO_PWR)": {
+          "min": 0.0,
+          "max": 9.3
+        },
+        "v(OV_TRIP)": {
+          "min": -1.44216736196403e-08,
+          "max": 0.008753662921630647
+        },
+        "v(DUMP_GATE)": {
+          "min": 1.835654526736681e-10,
+          "max": 0.008752146407723786
+        },
+        "v(EN_HW)": {
+          "min": 2.967589659313199,
+          "max": 2.967931395132165
+        },
+        "v(OV_SENSE)": {
+          "min": -8.735777496839446e-08,
+          "max": 1.175726840581538
+        },
+        "v(CLAMP_3V3)": {
+          "min": 0.0,
+          "max": 3.3
+        }
+      },
+      "sha256": "4b0e8ac8c425256546982ba6f8fcaef32bd53cd647d551c2feaedaf81f06fe09"
+    }
+  },
+  {
+    "id": "spice_cold_start_fast_delayed_clamp",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/cold_start_fast_delayed_clamp.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 1.45,
+    "log": "logs/spice_cold_start_fast_delayed_clamp.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/cold_start_fast_delayed_clamp.cir",
+    "source_sha256": "3c9ec0d092bf708b4268f1f5750ed1820d8930010cf7c4159874afefa03b342f",
+    "adapted_sha256": "27b1650a5d0a76f0f4e851c6036dbd5ae78fe360f9db7216dae78be167f6e7b2",
+    "include_sources": [
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib",
+        "sha256": "6024b59e78ae6707eb776afd04676b66a458e11bcebb05d58fa346794cf38183"
+      },
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib",
+        "sha256": "c3b3bebc91d0e0ef0f0c4227610a25a8c629fd5ca4f341a6075d2b0862e05c4a"
+      }
+    ],
+    "analysis": "tran 200n 8m 0 200n",
+    "expected_end": 0.008,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 40454,
+      "first_axis": 0.0,
+      "last_axis": 0.008,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.008
+        },
+        "v(SERVO_PWR)": {
+          "min": 0.0,
+          "max": 10.2
+        },
+        "v(OV_TRIP)": {
+          "min": -1.382825633031756e-07,
+          "max": 3.297461192607717
+        },
+        "v(DUMP_GATE)": {
+          "min": -1.870289880813841e-09,
+          "max": 3.297131472121773
+        },
+        "v(EN_HW)": {
+          "min": -0.001208715036324465,
+          "max": 3.022832956806559
+        },
+        "v(OV_SENSE)": {
+          "min": -8.735777496839446e-08,
+          "max": 1.289508547017296
+        },
+        "v(CLAMP_3V3)": {
+          "min": 0.0,
+          "max": 3.3
+        }
+      },
+      "sha256": "a51366f2914ffe5e7aa0aa90bf5489f686704165111d58665b178779ac42e9ef"
+    }
+  },
+  {
+    "id": "spice_feedback_reset_high_KCL",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/feedback_reset_high_KCL.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.087,
+    "log": "logs/spice_feedback_reset_high_KCL.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/feedback_reset_high_KCL.cir",
+    "source_sha256": "acb9a72d0c2b625079a0d95a3f3e2852ec17153cc51b13a066cf1b5e69d1614a",
+    "adapted_sha256": "2feb548f58d1955b684602f103697426a79ec558358fa7bfa93819cf49be7619",
+    "include_sources": [],
+    "analysis": "tran 2u 30m 0 2u",
+    "expected_end": 0.03,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 15016,
+      "first_axis": 0.0,
+      "last_axis": 0.03,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.03
+        },
+        "v(SERVO_PWR)": {
+          "min": 8.175805084745765,
+          "max": 9.299911786461404
+        },
+        "v(V_CMD)": {
+          "min": 0.89792516001421,
+          "max": 3.288559322033898
+        },
+        "v(V_FILTER1)": {
+          "min": 0.8984853684699635,
+          "max": 3.294279661016952
+        },
+        "v(GPIO)": {
+          "min": 0.899,
+          "max": 3.3
+        }
+      },
+      "sha256": "4e32529a7b8a3172697b2347a6868e7ff6399736332294db8889c7afdb6c74ec"
+    }
+  },
+  {
+    "id": "spice_feedback_load_command_KCL",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/feedback_load_command_KCL.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.084,
+    "log": "logs/spice_feedback_load_command_KCL.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/feedback_load_command_KCL.cir",
+    "source_sha256": "c9bbb2b1357a50b563b09d655afade09b1afc6b51b470660fdccc869880d6a48",
+    "adapted_sha256": "bf6a4328013da9cba292ba549fd67326aa41f862187ae7747cb5727555b163ff",
+    "include_sources": [],
+    "analysis": "tran 2u 30m 0 2u",
+    "expected_end": 0.03,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 15016,
+      "first_axis": 0.0,
+      "last_axis": 0.03,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.03
+        },
+        "v(SERVO_PWR)": {
+          "min": 8.175895416928027,
+          "max": 9.30000211864407
+        },
+        "v(V_CMD)": {
+          "min": 0.8977330508474554,
+          "max": 3.288367212868003
+        },
+        "v(V_FILTER1)": {
+          "min": 0.8983665254237283,
+          "max": 3.294160817971453
+        },
+        "v(GPIO)": {
+          "min": 0.899,
+          "max": 3.3
+        }
+      },
+      "sha256": "07abc369fba2e384722308095bd134e6694a0bfa7fdc30706c419dde158616cc"
+    }
+  },
+  {
+    "id": "spice_feedback_DC_vref_min",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/feedback_DC_vref_min.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.009,
+    "log": "logs/spice_feedback_DC_vref_min.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/feedback_DC_vref_min.cir",
+    "source_sha256": "bcd6c8fec2b50a3d5c62899d14c9faedba863cd2024c9fb177478ea62faf64ee",
+    "adapted_sha256": "bef9117e83ce6ccb4b4d7b899e2694e86b11059af68fe9080aea0a86cb7f08ff",
+    "include_sources": [],
+    "analysis": "dc VGPIO 0 3.3 .01",
+    "expected_end": 3.3,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 331,
+      "first_axis": 0.0,
+      "last_axis": 3.299999999999974,
+      "ranges": {
+        "v-sweep": {
+          "min": 0.0,
+          "max": 3.299999999999974
+        },
+        "v(GPIO)": {
+          "min": 0.0,
+          "max": 3.299999999999974
+        },
+        "v(V_CMD)": {
+          "min": 0.002491525423728813,
+          "max": 3.288508474576243
+        },
+        "v(SERVO_PWR)": {
+          "min": 7.981386440677979,
+          "max": 9.526513559322034
+        }
+      },
+      "sha256": "42930986349e27aee0eca8c69dedb466cc2cdf541444531444c3239553150d94"
+    }
+  },
+  {
+    "id": "spice_feedback_DC_nom",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/feedback_DC_nom.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.009,
+    "log": "logs/spice_feedback_DC_nom.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/feedback_DC_nom.cir",
+    "source_sha256": "9bca99801e7ab817c0f4df30390b420434b5fc51c514995b08f0710926b4f55f",
+    "adapted_sha256": "e5a7ea55b71055b7ead9a4bc17ab966bfc2385e6eaf7b7b7bf3cf33258aba675",
+    "include_sources": [],
+    "analysis": "dc VGPIO 0 3.3 .01",
+    "expected_end": 3.3,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 331,
+      "first_axis": 0.0,
+      "last_axis": 3.299999999999974,
+      "ranges": {
+        "v-sweep": {
+          "min": 0.0,
+          "max": 3.299999999999974
+        },
+        "v(GPIO)": {
+          "min": 0.0,
+          "max": 3.299999999999974
+        },
+        "v(V_CMD)": {
+          "min": 0.002542372881355932,
+          "max": 3.288559322033871
+        },
+        "v(SERVO_PWR)": {
+          "min": 8.175805084745775,
+          "max": 9.72093220338983
+        }
+      },
+      "sha256": "4ccc983316f91394c0ba097e7a8607670dea471bae44b2f5b4fa808a8d76391d"
+    }
+  },
+  {
+    "id": "spice_feedback_DC_vref_max",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/feedback_DC_vref_max.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.009,
+    "log": "logs/spice_feedback_DC_vref_max.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/feedback_DC_vref_max.cir",
+    "source_sha256": "fa56a420a6c53f1187814111ed418dbd64d55811907edf8b6d6a314f3034e685",
+    "adapted_sha256": "b86d7e896d58cd925a10c0c0ea916e8e3da2d49b4665eee6905cba090351bb07",
+    "include_sources": [],
+    "analysis": "dc VGPIO 0 3.3 .01",
+    "expected_end": 3.3,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 331,
+      "first_axis": 0.0,
+      "last_axis": 3.299999999999974,
+      "ranges": {
+        "v-sweep": {
+          "min": 0.0,
+          "max": 3.299999999999974
+        },
+        "v(GPIO)": {
+          "min": 0.0,
+          "max": 3.299999999999974
+        },
+        "v(V_CMD)": {
+          "min": 0.00259322033898305,
+          "max": 3.288610169491498
+        },
+        "v(SERVO_PWR)": {
+          "min": 8.370223728813574,
+          "max": 9.91535084745763
+        }
+      },
+      "sha256": "4bed3b650a3910de871c5a3087fa1da7c1d1e07dd743e97bac1f26ad0a57af5e"
+    }
+  },
+  {
+    "id": "spice_input_sag_OV_min_corner_correct",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/input_sag_OV_min_corner_correct.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.254,
+    "log": "logs/spice_input_sag_OV_min_corner_correct.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/input_sag_OV_min_corner_correct.cir",
+    "source_sha256": "08bf655c42fc6a4f605fba80a2b462859923d407573ffc77fc9567193c08c5ea",
+    "adapted_sha256": "74fc84c1da061c2fe4488ac6f02bc12b9fcc10b0218b3bf002ce31b7cd849460",
+    "include_sources": [],
+    "analysis": "tran 10u 500m 0 10u",
+    "expected_end": 0.5,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 50032,
+      "first_axis": 0.0,
+      "last_axis": 0.5,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.5
+        },
+        "v(BAT)": {
+          "min": 4.800000000000001,
+          "max": 11.5
+        },
+        "v(UV_KILL)": {
+          "min": 0.5315272033833426,
+          "max": 1.272224062646663
+        },
+        "v(INPUT_OV)": {
+          "min": 0.6253950644358158,
+          "max": 1.498342341877475
+        },
+        "v(UV_TH)": {
+          "min": 0.5700000000000001,
+          "max": 0.5700000000000001
+        },
+        "v(INPUT_OV_TH)": {
+          "min": 1.165,
+          "max": 1.165
+        }
+      },
+      "sha256": "5a73678b4661eb1c9b5ed4f1da12a11377df1d4603288c8c89ddc37b6c28107c"
+    }
+  },
+  {
+    "id": "spice_input_sag_OV_nom_corner_correct",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/input_sag_OV_nom_corner_correct.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.254,
+    "log": "logs/spice_input_sag_OV_nom_corner_correct.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/input_sag_OV_nom_corner_correct.cir",
+    "source_sha256": "9cb281bda0ae5d62144bb580bfda51a0db8a5907a1524fed56e99c80c1839d09",
+    "adapted_sha256": "cd8baa2b3b94b701f28aecc0ed487c18bc5bf56aa71ee377aeb6735eb7f3d670",
+    "include_sources": [],
+    "analysis": "tran 10u 500m 0 10u",
+    "expected_end": 0.5,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 50032,
+      "first_axis": 0.0,
+      "last_axis": 0.5,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.5
+        },
+        "v(BAT)": {
+          "min": 4.800000000000001,
+          "max": 11.5
+        },
+        "v(UV_KILL)": {
+          "min": 0.522129144999781,
+          "max": 1.249781239907736
+        },
+        "v(INPUT_OV)": {
+          "min": 0.6145966709346992,
+          "max": 1.47247119078105
+        },
+        "v(UV_TH)": {
+          "min": 0.6000000000000001,
+          "max": 0.6000000000000001
+        },
+        "v(INPUT_OV_TH)": {
+          "min": 1.25,
+          "max": 1.25
+        }
+      },
+      "sha256": "12ce2e7f802c53a273566dc3e82cda34bcf1eb0bb74d3fcfc85a491ef92473c6"
+    }
+  },
+  {
+    "id": "spice_input_sag_OV_max_corner_correct",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/input_sag_OV_max_corner_correct.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 0.381,
+    "log": "logs/spice_input_sag_OV_max_corner_correct.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/input_sag_OV_max_corner_correct.cir",
+    "source_sha256": "23e70b491e8dfebe2d22467c0261759ef073d93d4f6767d7c123e5545e7238dd",
+    "adapted_sha256": "eeb76224b561bb207917fef017ca3408d6e50bfce3276a1ec5e8866978f18e52",
+    "include_sources": [],
+    "analysis": "tran 10u 500m 0 10u",
+    "expected_end": 0.5,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 50032,
+      "first_axis": 0.0,
+      "last_axis": 0.5,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.5
+        },
+        "v(BAT)": {
+          "min": 4.800000000000001,
+          "max": 11.5
+        },
+        "v(UV_KILL)": {
+          "min": 0.5128776714324187,
+          "max": 1.227686442084844
+        },
+        "v(INPUT_OV)": {
+          "min": 0.6039577534601748,
+          "max": 1.446982117665002
+        },
+        "v(UV_TH)": {
+          "min": 0.63,
+          "max": 0.63
+        },
+        "v(INPUT_OV_TH)": {
+          "min": 1.333,
+          "max": 1.333
+        }
+      },
+      "sha256": "f9868637eadb73c693af9d98c9bbd1592a6266c75b996c225fffb4f464a3bdbb"
+    }
+  },
+  {
+    "id": "spice_finite_energy_nom_fixture2A",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/finite_energy_nom_fixture2A.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 23.481,
+    "log": "logs/spice_finite_energy_nom_fixture2A.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/finite_energy_nom_fixture2A.cir",
+    "source_sha256": "617cc07a6454b699fc667588f1f7525082344a51b5c03ee4b32ab64dc4f49280",
+    "adapted_sha256": "9e9ac198b2193f4cdec7927235f00fe2be45cb3e81433f26b45e51b4be338cbc",
+    "include_sources": [
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib",
+        "sha256": "6024b59e78ae6707eb776afd04676b66a458e11bcebb05d58fa346794cf38183"
+      },
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib",
+        "sha256": "c3b3bebc91d0e0ef0f0c4227610a25a8c629fd5ca4f341a6075d2b0862e05c4a"
+      }
+    ],
+    "analysis": "tran 50n 20m 0 50n",
+    "expected_end": 0.02,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 514531,
+      "first_axis": 0.0,
+      "last_axis": 0.02,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.02
+        },
+        "v(SERVO_PWR)": {
+          "min": 9.199988369165286,
+          "max": 9.49750223345868
+        },
+        "v(NECK_PWR)": {
+          "min": 9.177689869654241,
+          "max": 9.51699614822781
+        },
+        "v(OV_TRIP)": {
+          "min": -6.795745147750811e-08,
+          "max": 3.297461083619468
+        },
+        "v(DUMP_GATE)": {
+          "min": 6.01535671794983e-10,
+          "max": 3.297131357815618
+        },
+        "v(EN_HW)": {
+          "min": -0.002324395874980252,
+          "max": 3.038589401154616
+        },
+        "v(OV_SENSE)": {
+          "min": 1.16308314515364,
+          "max": 1.200345730500586
+        },
+        "v(DUMP_NODE)": {
+          "min": 0.4955716599042423,
+          "max": 9.497158887384337
+        },
+        "v(DUMP_FET)": {
+          "min": 0.3260433610583917,
+          "max": 9.497139271129083
+        },
+        "v(LOAD_CMD)": {
+          "min": 0.09999999999999998,
+          "max": 1.0
+        }
+      },
+      "sha256": "d3e5fa514d34a5df6df4ba4fd9aefb9d855751424a24149a73600cbeee2b7c63"
+    }
+  },
+  {
+    "id": "spice_finite_energy_minC_late_hot_fixture2A",
+    "command": [
+      "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/tools/ngspice-root/usr/bin/ngspice",
+      "-b",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/netlists/finite_energy_minC_late_hot_fixture2A.cir"
+    ],
+    "exit_code": 0,
+    "seconds": 27.296,
+    "log": "logs/spice_finite_energy_minC_late_hot_fixture2A.log",
+    "status": "COMPLETE_MODEL_ONLY",
+    "model_scope": "Historical local circuit/fixture, not complete TPS61288 or EXT4 extracted model",
+    "source_deck": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/netlists/finite_energy_minC_late_hot_fixture2A.cir",
+    "source_sha256": "0b1e7bc9b3e058c1b75a2a4002270cc13105f05e88466db4bf718afc4434a633",
+    "adapted_sha256": "f70655de07221c9bcc8a70d03b1446b104b6b36144e7503e87b8ac2437bd8c7c",
+    "include_sources": [
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/tlv4041r1.lib",
+        "sha256": "6024b59e78ae6707eb776afd04676b66a458e11bcebb05d58fa346794cf38183"
+      },
+      {
+        "path": "/home/ubuntu/.t3/projects/project/microduck/free_spec_simulation_20261108/inputs/history/models/DMG1012T_positional.lib",
+        "sha256": "c3b3bebc91d0e0ef0f0c4227610a25a8c629fd5ca4f341a6075d2b0862e05c4a"
+      }
+    ],
+    "analysis": "tran 50n 20m 0 50n",
+    "expected_end": 0.02,
+    "full_window": true,
+    "errors": [],
+    "waveform": {
+      "rows": 571641,
+      "first_axis": 0.0,
+      "last_axis": 0.02,
+      "ranges": {
+        "time": {
+          "min": 0.0,
+          "max": 0.02
+        },
+        "v(SERVO_PWR)": {
+          "min": 9.199988388017154,
+          "max": 9.639955899561354
+        },
+        "v(NECK_PWR)": {
+          "min": 9.169031368428234,
+          "max": 9.666682112271301
+        },
+        "v(OV_TRIP)": {
+          "min": 6.063439921234216e-10,
+          "max": 3.297451881185788
+        },
+        "v(DUMP_GATE)": {
+          "min": 6.066032702853095e-10,
+          "max": 3.297121008613693
+        },
+        "v(EN_HW)": {
+          "min": -0.002324395135635063,
+          "max": 3.038580827565322
+        },
+        "v(OV_SENSE)": {
+          "min": 1.158701510434472,
+          "max": 1.213633439745446
+        },
+        "v(DUMP_NODE)": {
+          "min": 0.5583992528118842,
+          "max": 9.639508625669547
+        },
+        "v(DUMP_FET)": {
+          "min": 0.323287990522693,
+          "max": 9.639479011864418
+        },
+        "v(LOAD_CMD)": {
+          "min": 0.09999999999999998,
+          "max": 1.0
+        }
+      },
+      "sha256": "a3713db8d7396e29ec2bd3805049ae2d663ecab135d52d470a5caaeeca5f5335"
+    }
+  }
+]

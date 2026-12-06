@@ -1,0 +1,44 @@
+{
+  "source_sha256": "e257eb8197dc5a9c722c8e604e7c97cab4a016365894f40501d21ca86bc36a07",
+  "gerber_zip_sha256": "93785682249106fd82104412633a111a2b3980182671edac183dcf3332541f5e",
+  "gerber_zip_files": 12,
+  "four_copper_layers": [
+    {
+      "layer": 1,
+      "name": "F.Cu",
+      "via_flashes_checked": 129,
+      "sha256": "6205c35436a65053ec0f52319c63abe9883a821ad6c396bf2074596f7d0b0d29"
+    },
+    {
+      "layer": 2,
+      "name": "In1.Cu",
+      "via_flashes_checked": 129,
+      "sha256": "9a7435d524de1315fe1340d63bc40f71490ba64106853ae10a55b361e216ed7f"
+    },
+    {
+      "layer": 3,
+      "name": "In2.Cu",
+      "via_flashes_checked": 129,
+      "sha256": "9194ff3f51eb3697308b3c7321787199174c9eee8e0550705fddac3a379923fa"
+    },
+    {
+      "layer": 4,
+      "name": "B.Cu",
+      "via_flashes_checked": 129,
+      "sha256": "22e573b89a1319e81a16d06292ee1a4914f492666b8bfe7376af0bf484359ae8"
+    }
+  ],
+  "drills_exactly_matched": 169,
+  "min_drill_mm": 0.3,
+  "PTH_NPTH": {
+    "PTH": 129,
+    "NPTH": 40
+  },
+  "native_positions_checked": 51,
+  "component_net_size_and_DNP_unchanged_from_6L": true,
+  "population": {
+    "populated": 45,
+    "DNP": 6
+  },
+  "position_convention": "native absolute origin, X right/Y up, no bottom mirroring, native rotation; manual assembly reference only"
+}

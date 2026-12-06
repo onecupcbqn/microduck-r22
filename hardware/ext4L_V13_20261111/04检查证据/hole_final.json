@@ -1,0 +1,20 @@
+{
+  "via_count": 129,
+  "through_holes": 40,
+  "threshold_mm": {
+    "via_via": 0.3,
+    "via_to_throughhole": 0.5
+  },
+  "below_threshold": [
+    {
+      "type": "via_throughhole",
+      "via": "0f17de30-33ad-43f2-ab8a-3d741856d321",
+      "pad": "J1."
+    },
+    {
+      "type": "via_throughhole",
+      "via": "a4c5d34d-85db-4a38-8de7-6cb03aaad14f",
+      "pad": "J1."
+    }
+  ]
+}

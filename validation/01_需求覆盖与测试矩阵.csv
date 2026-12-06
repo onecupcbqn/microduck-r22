@@ -1,0 +1,36 @@
+﻿用例ID,对象,原需求或验收功能,方法,通过判据,当前状态,证据或安排,优先级
+CFG-01,双板,当前主测为六层身体板+四层扩展板；两层延期,制造ZIP CRC/SHA、冻结输入及原生检查,两包SHA匹配，数据可追溯；不推定已下单,已完成,results/manufacturing_archives.json,P0
+CAD-01,双板,原理图、电气连接及重新填铜一致,ERC/DRC/parity/逐脚契约,扩展DRC0；身体仅既有SW1两项例外；未连/parity0,已完成，制造例外保留,results/native_execution.json,P0
+PWR-01,身体,2S输入保护、启动与掉电,被动分压/RC角落仿真+输入MOS/LTC台架,阈值及实际断开/重启符合锁定物料；不误判BMS,局部RC已跑，开关/锁存待验证,results/spice_execution.json,P0
+PWR-02,身体,连续PWM调压、复位安全、9.3V合法请求上限,控制代码+调压RC/KCL+芯片闭环,PWM极性正确；故障保持共用供电；实测峰值<10V,控制代码及局部RC通过；R2温漂角落约25.06mV超过20mV预算；闭环待验,assurance_r2/results/adc_frontend.json；06_当前硬件风险与判定.md,P0
+PWR-03,身体,10V运行硬上限与独立过压保护,OV早/典型/迟角+启动+卸载/回灌,所有合法工况母线及负载端峰值<10V；无模型替身认证,15套局部电源场景完整运行，整链未放行,results/spice_execution.json,P0
+PWR-04,双板,头部/15舵机共用稳压、负载阶跃与供电保持,真实舵机/主机波形、恒功率负载、线束等效,主板不复位、端子及线束额定不越界,UBTECH具体型号/额定电压/电流待锁定；9.3V请求上限不能当舵机允许额定,07_舵机基线更正_优必选.md,P0
+PWR-05,身体,Q6/R46回灌泄放与重复脉冲热,有限能量场景、MOS SOA及脉冲/温升测量,峰值/能量/重复频率符合已锁物料额定,两套局部回灌夹具已跑；正式Q6/热待验证,results/spice_execution.json,P0
+MCU-01,身体,短按暂停/恢复、约2s正常关机、硬长按兜底,按键控制回归+实物LTC波形,短长按不重复；正常关机不提前断共同电源；现C6=1uF硬长按另测,暂停/恢复/2s长按C→15stop→回执通过，含160暂停相位及旧目标/失联门控；实际卸力/LTC硬长按/HAL未验,assurance_pause_c011_20261111/results/pause.json；assurance_pause_c011_20261111/00_暂停闭环与C011接口核对.md,P0
+MCU-02,身体,欠压7.2/7.0/6.5V策略、ADC失效/年龄/回绕,UV和集成C测试+ADC台架,预警/请求阈值与持续时间正确；不把软件阈值当硬切电压,原UV C→授权内15个stop→请求在快档案通过；实际ADC/stop资格与HAL仍未完成,assurance_ubtech_unload_20261111/results/unload.json；assurance_ubtech_unload_20261111/00_授权停机与完整链路结果.md,P0
+MCU-03,双板,执行ACK后120s、无ACK不定时切、重复ACK不续时,关机总线及倒计时回归+Linux链路,PM_TIMED_CUT与确认关机分开；CRC/会话/来源/年龄有效,原120s核心保留；最新先stop后请求/READY/ACK与提前ACK门控通过；真实OS执行/卸力/Flash仍未闭环,assurance_ubtech_unload_20261111/results/unload.json；assurance_ubtech_unload_20261111/results/faults.json；assurance_ubtech_unload_20261111/00_授权停机与完整链路结果.md,P0
+MCU-04,双板,内核FINAL、UART排空、OE释放后安全切电,final_tx/总线回归+实机kernel回调,不得把用户态ACK/静默当FINAL；失效保持供电,R6有界FINAL/独占/排空策略保留；R7新增stop门控；真实内核末级/UART/OE资格未完成,assurance_ubtech_unload_20261111/00_授权停机与完整链路结果.md；assurance_ubtech_e2e_20261111/results/e2e.json,P0
+MCU-05,身体,SWD下载、启动、复位与外设引脚映射,J7六针契约+最终MCU镜像/map/HAL测试,CK/NC/IO/REF/G/RST正确；flash/RAM足够；复位不使能危险PWM,20针能力与GPIO/重映射候选通过；ARM核心11516B+日志4096B，RAM3268B+栈2048B，仅余772B/828B给后续；最终启动/HAL/镜像未完成,assurance_pause_c011_20261111/results/pinmux.json；assurance_pause_c011_20261111/results/arm_resource.json；assurance_pause_c011_20261111/00_暂停闭环与C011接口核对.md,P0
+BAT-01,身体,电池电压采集,R13/R14/R15/C16到U11.5契约+ADC校准与阶跃,测量SYS_RAW；单位mV；总误差/年龄满足UV契约,分压/换算与主板闭环候选通过；真实参考/ADC校准及5ms保护年龄未实测,assurance_ubtech_e2e_20261111/results/e2e.json；assurance_r2/results/adc_frontend.json,P0
+BAT-02,身体,电流与温度采集,RS1/INA180/U11.7及RT1/U11.11+校准,单位/量程/无效标志明确；不越输入范围,入口存在；完整驱动与校准未发现,results/components_pins.json,P1
+BAT-03,双板,电源状态发送主板,MCU打包→总线调度→UART3→Linux接收闭环,序号/时间戳/有效性/CRC/超时正确；不能误触发舵机或关机,v2独立电池/输出电压与电源状态经C→主板候选/实际Linux PTY通过；真实UART/运行时待接,assurance_ubtech_unload_20261111/results/unload.json；assurance_ubtech_unload_20261111/results/linux_pty.json；assurance_ubtech_unload_20261111/00_授权停机与完整链路结果.md,P0
+BAT-04,主板,百分比剩余电量,锁定电池SOC算法/电压曲线/容量/温度/负载补偿,未校准或数据过期显示未知；不得用线性电压伪造准确SOC,候选SOC保持未知；旧主程序按舵机电压估算不适合当前稳压架构,assurance_r3/00_真实软件与端到端仿真结果.md,P1
+IMU-B01,身体,身体BMI088加速度与陀螺仪通讯,U12↔U11 I2C与两个中断逐脚核查,SCL/SDA/ACC_INT/GYR_INT准确；0x19/0x68按现硬件模式验证,BMI双ID/配置/IRQ采集C→新外层→主板候选通过；真实I2C/IRQ与C011 HAL未完成,assurance_ubtech_e2e_20261111/results/e2e.json；assurance_ubtech_e2e_20261111/00_端到端仿真结果.md,P0
+IMU-B02,身体,身体IMU采样、中断、数据与自检,真实驱动+寄存器模型+逻辑分析仪,ID正确；读写回校验；ODR/量程、符号/轴向/时间戳/新鲜度符合配置,原始采样/符号/单位/新鲜度与故障候选通过；硬件自检/安装坐标/姿态仍未验,assurance_ubtech_e2e_20261111/results/e2e.json；assurance_ubtech_e2e_20261111/00_端到端仿真结果.md,P0
+IMU-B03,双板,身体姿态/原始IMU发送主板,传感器→MCU→总线→Linux数据闭环,序号、单位、坐标系、丢包、时间戳、重启恢复可核,C采集→独立消息→主板/实际PTY通过；暂停报告回执后继续有效IMU与电压，源年龄保留；真实HAL/ROS/姿态待接,assurance_pause_c011_20261111/results/pause.json；assurance_pause_c011_20261111/results/linux_pty.json；assurance_pause_c011_20261111/00_暂停闭环与C011接口核对.md,P0
+IMU-H01,扩展4L,头部BMI088到主板I2C通讯,U1↔J1.3/5及J1.13/15中断核查+驱动,ACC ID=0x1E/GYR ID=0x0F；不只做地址扫描,已测参考Linux依赖3类失败/候选9组通过；当前主板实际使用该版本未确认,07_舵机基线更正_优必选.md,P0
+IMU-H02,扩展4L,BMI088与ToF共享I2C,双器件寄存器事务并发+线容/上拉扫描,不超BMI088 400kHz；无地址冲突/采样饥饿；失败可恢复,R2上拉/线容包络保留；真实ToF初始化轨迹确认2048B@400kHz单次写占线至少46.1475ms；128B候选仅初始化回归，BMI并发/内核仲裁/恢复未测,assurance_tof8_20261111/00_八线接口与打样前核对.md；assurance_r2/results/i2c_envelopes.json；assurance_tof_runtime_20261111/00_激光八线本轮结论.md,P0
+IMU-F01,双板,IMU通讯故障、掉电与复位恢复,注入NACK/超时/卡SDA/无中断/ID错/软复位,错误显式上报；不把旧样本当新值；有界重试；不阻塞关机,BMI原采集候选及共线过期/采样饿死/回绕、UART故障已测；实际卡SDA/控制器恢复与HAL有界性待验,assurance_ubtech_e2e_20261111/results/e2e.json；assurance_ubtech_e2e_20261111/results/service_stress.json；assurance_r3/results/body_e2e.json,P0
+BUS-01,双板,主板↔身体↔15舵机半双工通信,R/C、500k/1M、驱动阻抗角落+真实协议,两向采样电平/转向/无争用；协议合法且地址隔离,真实UBTECH构帧器+授权MCU原生stop+v2身体隔离候选已测；实际电平/额定/stop与迟到窗口未合格,assurance_ubtech_unload_20261111/00_授权停机与完整链路结果.md；assurance_ubtech_unload_20261111/results/codec.json,P0
+BUS-02,双板,单板掉电、灰区、反灌、ESD电容影响,实际收发器电源序列+断电/Ioff测试,失电节点不拉死/反灌；重新上线不误发,历史结果仅条件参考；四层全链待验证,02_首轮结果.md,P0
+BUS-03,双板,IMU/电量/关机/舵机共享带宽与优先级,真实帧长/周期/最坏重发调度仿真,关机请求发送预算20ms；遥测不阻塞紧急路径；数据年龄达标,条件通过：100/400us关机160相位+暂停160相位最长17.4ms、各450/450；1000us仅7/15stop及300/450；身体失联停发已测，实物资格未完成,assurance_pause_c011_20261111/results/unload.json；assurance_pause_c011_20261111/results/pause.json；assurance_pause_c011_20261111/00_暂停闭环与C011接口核对.md,P0
+TOF-01,扩展4L,VL53L8CX四线I2C深度采集：初始化/连续测距/有效性/故障恢复，其他控制脚按需求评估,按用户纠正沿用四线基线；核载板电平/默认模式，执行真实L8驱动和共享I2C测试；核当前输出与场景建模需求,四线电气与默认使能符合实际载板；连续深度与数据有效性、恢复及BMI共用总线满足需求；不以连通或合成帧代替实机建模验收,原四线为当前基线，八线候选未采用；真实L8初始化/合成64区数据与局部故障已执行。找到的参考程序只传距离/状态、每区1目标，其他质量/多目标输出及建模位姿/标定/融合尚未完整验收；载板电气和共享并发待核。,assurance_tof8_20261111/00_八线接口与打样前核对.md；assurance_tof8_20261111/results/wire_audit.json；assurance_tof8_20261111/results/driver_id.json；assurance_tof_runtime_20261111/00_激光八线本轮结论.md；../extension_tof8_complete_20261111/00先读_八线候选状态.txt,P0
+FAN-01,扩展4L,两线5V风扇常通,启动/堵转负载与F1/5V/回流压降,能启动、不使5V崩溃；保险/端子/温升合格,线路保留；无实际风扇电流与电机模型,01_需求覆盖与测试矩阵.csv,P1
+RGB-01,扩展4L,4颗WS2812B灯带驱动,220R/100k实际无源段+实际TXU/LED驱动,首灯DIN脉宽与电平合格；颜色/全亮/复位正常,3套RC已跑；1500pF压力未跨夹具高阈值；协议未验证,results/extension_sensitivity.json,P1
+LIGHT-01,扩展4L,恒流照明与PWM调光,TPS92612/R70/LED Vf与热/5V联动,5V端有余量；电流/调光/关断/开路等符合锁定物料,R2条件DC预算有8组低于4.5V；LED Vf/动态调光/热及实际负载待验,assurance_r2/results/dc_load_budgets.json,P1
+PWR-H01,扩展4L,5V/3V3全外设并发供电,四层供电与地回流提取+负载阶跃/端点测压,风扇启动+RGB全亮+照明+IMU/ToF下各端电源合格,R2四层供电/地DC已提取；48条件预算中8组照明供电不足；动态/热待补,assurance_r2/results/dc_load_budgets.json,P0
+SI-01,扩展4L,四层回流与高频信号完整性,四层叠层/阻抗/回流+示波器/EMI,不能用六层铜损结果替代四层返回路径,四层DC回流已提取及网格收敛对比；高频RLC/阻抗/EMI未验证,assurance_r2/results/mesh_refinement.json,P0
+MECH-01,双板,40针背插、主板器件、J7、线束极性和装配,当前针网+三维/实物机械量测,无干涉，线端观察面正确；精细封装焊后检测,静态历史证据继承；实物机械/焊接待验,00_工程定位与打样状态.md,P0
+SYS-01,双板,整机上电/运动/异常/低电量到关机闭环,以上模块通过后分阶段HIL/真实两板联调,正常/故障均符合原需求；记录电压/温升/通信/掉电,暂停/关机/遥测及ToF初始化/合成测距局部执行；八线电气/IRQ、实际硬件资格/C011 HAL/OS/ROS/内核/全外设未闭环，不放行整机,assurance_pause_c011_20261111/00_暂停闭环与C011接口核对.md；assurance_tof8_20261111/00_八线接口与打样前核对.md；04_后续执行顺序.md；assurance_tof_runtime_20261111/00_激光八线本轮结论.md,P0
+BOOT-01,身体6L＋泰山派,整机安全关机彻底断电后，再按身体按键能重新启动主板,电源轨放电/反灌核对＋主板VDC上电路径＋真实镜像冷启动循环,关机完成后断电，主板电源有效下降；再次送电自动启动并重建会话，无需另按泰山派键,新补漏测项；原图VDC接主电源分压可触发上电，实际整机放电/反灌/再次启动未测,results/taishan_boot_path_audit.json；08_泰山派开关机路径核对.txt,P0
+BOOT-02,泰山派＋总线,保持输入电源时，系统软关机后的再次开机能力,区分OFF/睡眠/运行状态，核对常供电接收器与PMIC触发通路,若要求此功能，需有独立于已关闭Linux的可验证唤醒路径；不能把UART收发或睡眠唤醒等同OFF启动,UART3与PWRON无连接，现设计不能宣称总线单独实现OFF开机；需求若包含此状态，需补PWRON控制或受控重上电路径,results/taishan_boot_path_audit.json；08_泰山派开关机路径核对.txt,P0

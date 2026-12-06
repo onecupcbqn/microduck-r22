@@ -1,0 +1,25 @@
+Current feedback passive RC response; ideal FB servo only, no TPS dynamics
+VGPIO GPIO 0 PWL(0 .899 5m .899 5.001m 3.3)
+R24 GPIO V_FILTER1 1k
+C28 V_FILTER1 0 1u
+R25 V_FILTER1 V_CMD 1k
+C29 V_CMD 0 1u
+R23 V_CMD BOOST_FB 470k
+VFB BOOST_FB 0 .6
+R22 BOOST_FB 0 15k
+R21 SERVO_PWR BOOST_FB 221k
+
+* Ideal regulation constraint from FB KCL, no frequency/response model
+BIDEAL SERVO_PWR 0 V=.6+221000*(.6/15000+(.6-V(V_CMD))/470000)
+
+.control
+set numdgt=15
+set filetype=binary
+set wr_singlescale
+set wr_vecnames
+tran 2u 30m 0 2u
+
+wrdata waveforms/feedback_load_command_KCL.dat v(SERVO_PWR) v(V_CMD) v(V_FILTER1) v(GPIO)
+quit
+.endc
+.end

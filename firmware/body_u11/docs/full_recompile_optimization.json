@@ -1,0 +1,42 @@
+[
+  {
+    "name": "no_once",
+    "flags": [
+      "-fno-inline-functions-called-once"
+    ],
+    "application": 14100,
+    "with_journal": 18196,
+    "fits_f4": false
+  },
+  {
+    "name": "no_inline",
+    "flags": [
+      "-fno-inline"
+    ],
+    "application": 15648,
+    "with_journal": 19744,
+    "fits_f4": false
+  },
+  {
+    "name": "limited",
+    "flags": [
+      "-finline-limit=8",
+      "-fno-inline-functions-called-once",
+      "-fno-inline-small-functions"
+    ],
+    "application": 15612,
+    "with_journal": 19708,
+    "fits_f4": false
+  },
+  {
+    "name": "size_no_clone",
+    "flags": [
+      "-Oz",
+      "-fno-ipa-cp-clone",
+      "-fno-tree-slp-vectorize"
+    ],
+    "application": 13872,
+    "with_journal": 17968,
+    "fits_f4": false
+  }
+]

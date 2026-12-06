@@ -1,0 +1,27 @@
+{
+  "time_utc": "2026-11-09T11:56:28.645596+00:00",
+  "NAS_path": "/share/CACHEDEV5_DATA/个人空间/zhujc/MICRODUCK/ALL IN ONE PCB/BODY PCB/两独立板打样_身体板与扩展板_20261109/03元件与装配/嘉立创修复成果_独立板继承",
+  "method": "fresh SSH tar upload into new directory; separate SSH download into previously absent local directory; SHA256 of every received file compared",
+  "all_payload_sha256_match": true,
+  "files_checked_including_manifest": 14,
+  "zip_sha256": {},
+  "old_panel_delivery_overwritten": false,
+  "factory_upload_order_payment_contact": false,
+  "full_function_or_full_load_validation_claimed": false,
+  "files": {
+    "00先读_哪些可以继承.txt": "643f8ce34168f9dd51b82d41b2f0db8da335e25ac0821c88c474dee8ca061bc6",
+    "扩展板/嘉立创校准CPL_独立板坐标_待CAM复核.csv": "392320ed8ca83c1082e38cd0dc654258e842836125ef51ddec20aeff70151ab3",
+    "扩展板/完整BOM_保留正确型号字段_含手焊与未决.csv": "3f1e6cca367313c9984902badb0ed75bfbbba01f23081a8672bc07673b3bd82f",
+    "核对证据/body_本次KiCad原生位置.csv": "d214253029a7de52902f8147acde86231df9b0a04d52075786ad3a8eb4de5699",
+    "核对证据/extension_本次KiCad原生位置.csv": "816b040c2f042e350c6647c2b239cc0a421bf164625939e11198bf5a2caad4ba",
+    "核对证据/原裸板与工程保持不变.json": "605ff4c400d1eccd58faeff6d3502fdb3b04da6c98450bdb6f14182790a1856d",
+    "核对证据/昨晚证据_09_SMT修复与剩余项.txt": "7f60106e7e95ff34ae07390570b1207f6263aa9a9dbfb08f6fddb757b5129f40",
+    "核对证据/昨晚证据_10_平台封装原点与角度修正_逐位号.csv": "cbbd36a8b58924778362132555b92bbbc498e565887e9279e975a84813dacca8",
+    "核对证据/昨晚证据_核对证据_平台170位读回与修正文件一致.json": "747881adbc573253fb7ba43f69377dd517b12f3ef47caf477006dfc96dadcc37",
+    "核对证据/本轮继承验收.json": "507ae694d96583a806021f4824920a2d32852df0d103775b572448f0b16e66bf",
+    "身体板/嘉立创校准CPL_独立板坐标_待CAM复核.csv": "2192e82eb1fd1ebea8493468f5b9556f82f970ced76753cd5deb9505693fa7bf",
+    "身体板/完整BOM_保留正确型号字段_含手焊与未决.csv": "627ded6ddaa7ce30a2e81fd146dfe634098647ae139652c5f928754c3bfb6241",
+    "逐位继承与换料复核清单.csv": "0a3114313aece629da3001a3735fe4bc43c453422796b4b8f00616de35895584",
+    "SHA256SUMS.txt": "d8ebbbefb2672cf13c8e4c0f1866e9feafc78fb1e331d6e17390dfdc5c9fc58d"
+  }
+}

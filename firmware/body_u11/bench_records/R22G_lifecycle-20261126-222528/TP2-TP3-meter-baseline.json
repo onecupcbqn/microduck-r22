@@ -1,0 +1,8 @@
+{
+  "measurement": "user DMM DC voltage, black at TP1, measurement order TP2 then TP3",
+  "TP2_V": 7.57,
+  "TP3_V": 6.98,
+  "TP2_minus_TP3_V": 0.59,
+  "contemporaneous_MCU_ADC": null,
+  "reason": "Windows enumerated 0 ST-LINK interfaces during this baseline; older ADC observations were recorded under a distinct time/condition."
+}

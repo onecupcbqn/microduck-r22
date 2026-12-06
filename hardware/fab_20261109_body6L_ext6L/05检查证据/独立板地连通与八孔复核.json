@@ -1,0 +1,22 @@
+{
+  "body": {
+    "GND_six_layer_graph": {
+      "graph_components": 1,
+      "pads": 100,
+      "functional_pad_disconnections": [],
+      "padless_component_areas": []
+    },
+    "all_via_hole_paste_intersections": [],
+    "newest_parts_and_silks_checked": true
+  },
+  "extension": {
+    "GND_six_layer_graph": {
+      "graph_components": 1,
+      "pads": 53,
+      "functional_pad_disconnections": [],
+      "padless_component_areas": []
+    },
+    "all_via_hole_paste_intersections": [],
+    "newest_parts_and_silks_checked": "extension objects match authority with reference/translation mapping"
+  }
+}

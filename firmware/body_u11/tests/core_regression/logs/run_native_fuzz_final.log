@@ -1,0 +1,2 @@
+PASS: 2000 reset/wrap runs, 154828 mixed RX bytes, 30000 bounded native stops; no unauthorized ACK/CUT
+

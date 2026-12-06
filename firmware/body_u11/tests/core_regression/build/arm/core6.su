@@ -1,0 +1,4 @@
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:11:11:prefab_power_config	12	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:20:11:prefab_shutdown_bus_config	12	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:29:6:prefab_uv_init	64	static
+/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/body_firmware/tests/core_regression/candidates/prefab_uv.c:54:6:prefab_uv_tick	48	static

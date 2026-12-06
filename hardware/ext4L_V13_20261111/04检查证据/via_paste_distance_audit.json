@@ -1,0 +1,286 @@
+{
+  "count": 425,
+  "minimums": [
+    {
+      "drill_paste_gap_mm": 0.1503,
+      "drill_to_pad_mm": 0.1503,
+      "via": "2a07234d-4d3d-4b54-b397-c6ac6e702ef9",
+      "via_net": "3V3",
+      "pad_ref": "U2",
+      "pad_no": "1",
+      "pad_net": "3V3",
+      "layer": "F.Paste",
+      "xy_mm": [
+        43.3,
+        29.05
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.1514,
+      "drill_to_pad_mm": 0.1514,
+      "via": "5d8d2908-e418-4498-8fb6-78ef9a247184",
+      "via_net": "NECK_DATA",
+      "pad_ref": "J2",
+      "pad_no": "2",
+      "pad_net": "NECK_DATA",
+      "layer": "F.Paste",
+      "xy_mm": [
+        49.7122,
+        27.7622
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.1598,
+      "drill_to_pad_mm": 0.1598,
+      "via": "c8eb315b-a9ae-4473-b491-28fdb917a8b3",
+      "via_net": "UART3_RX",
+      "pad_ref": "J1",
+      "pad_no": "10",
+      "pad_net": "UART3_RX",
+      "layer": "F.Paste",
+      "xy_mm": [
+        48.0721,
+        42.877
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.1653,
+      "drill_to_pad_mm": 0.1653,
+      "via": "0c40a115-0fbb-4b3e-a662-f6f642e8b53f",
+      "via_net": "TOF_NCS_HOST",
+      "pad_ref": "J1",
+      "pad_no": "12",
+      "pad_net": "TOF_NCS_HOST",
+      "layer": "F.Paste",
+      "xy_mm": [
+        47.4267,
+        42.553
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.1968,
+      "drill_to_pad_mm": 0.1968,
+      "via": "ca25f53d-ac5c-4901-a433-e3d6192d69e8",
+      "via_net": "TOF_MODE_HOST",
+      "pad_ref": "J1",
+      "pad_no": "7",
+      "pad_net": "TOF_MODE_HOST",
+      "layer": "F.Paste",
+      "xy_mm": [
+        51.5566,
+        36.1755
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2019,
+      "drill_to_pad_mm": 0.2019,
+      "via": "5c092b87-3d47-42a6-9943-bd918f2b8350",
+      "via_net": "IMU_ACC_INT",
+      "pad_ref": "J1",
+      "pad_no": "13",
+      "pad_net": "IMU_ACC_INT",
+      "layer": "F.Paste",
+      "xy_mm": [
+        42.95,
+        37.25
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2082,
+      "drill_to_pad_mm": 0.2082,
+      "via": "dec3b2da-81e1-48f8-9749-ba78acc0691d",
+      "via_net": "TOF_INT_HOST",
+      "pad_ref": "J1",
+      "pad_no": "18",
+      "pad_net": "TOF_INT_HOST",
+      "layer": "F.Paste",
+      "xy_mm": [
+        39.8497,
+        43.1003
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2118,
+      "drill_to_pad_mm": 0.2118,
+      "via": "583b2efc-ee56-40c0-b657-2fdaa8059df5",
+      "via_net": "TOF_NCS",
+      "pad_ref": "J6",
+      "pad_no": "7",
+      "pad_net": "TOF_NCS",
+      "layer": "F.Paste",
+      "xy_mm": [
+        51.375,
+        17.2618
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2125,
+      "drill_to_pad_mm": 0.2125,
+      "via": "7694de40-5c57-4816-8309-2ee01a5741c6",
+      "via_net": "UART3_TX",
+      "pad_ref": "J1",
+      "pad_no": "8",
+      "pad_net": "UART3_TX",
+      "layer": "F.Paste",
+      "xy_mm": [
+        50.5592,
+        42.827
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2125,
+      "drill_to_pad_mm": 0.2125,
+      "via": "80009c2b-6cc7-4dea-882c-e8533543f659",
+      "via_net": "RGB_SPI_MOSI",
+      "pad_ref": "J1",
+      "pad_no": "19",
+      "pad_net": "RGB_SPI_MOSI",
+      "layer": "F.Paste",
+      "xy_mm": [
+        35.3191,
+        37.287
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2133,
+      "drill_to_pad_mm": 0.2133,
+      "via": "e11a8830-d855-405a-a989-92924ebc06ba",
+      "via_net": "GND",
+      "pad_ref": "J1",
+      "pad_no": "20",
+      "pad_net": "GND",
+      "layer": "F.Paste",
+      "xy_mm": [
+        35.3185,
+        43.033
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2184,
+      "drill_to_pad_mm": 0.2184,
+      "via": "27998253-f5a0-49b3-83e3-df848148d44e",
+      "via_net": "I2C2_SCL",
+      "pad_ref": "J1",
+      "pad_no": "5",
+      "pad_net": "I2C2_SCL",
+      "layer": "F.Paste",
+      "xy_mm": [
+        55.1,
+        37.95
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2188,
+      "drill_to_pad_mm": 0.2188,
+      "via": "80d68270-698d-4fc9-8cd4-b50edd0908dc",
+      "via_net": "NECK_DATA",
+      "pad_ref": "R22",
+      "pad_no": "",
+      "pad_net": "",
+      "layer": "B.Paste",
+      "xy_mm": [
+        34.0274,
+        35.9782
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2191,
+      "drill_to_pad_mm": 0.2191,
+      "via": "b149077a-261c-4132-bba7-f6bc0261e106",
+      "via_net": "RGB_DATA",
+      "pad_ref": "R42",
+      "pad_no": "1",
+      "pad_net": "RGB_DATA",
+      "layer": "B.Paste",
+      "xy_mm": [
+        25.195,
+        35.605
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2199,
+      "drill_to_pad_mm": 0.2199,
+      "via": "34256cbf-d394-4a60-b13f-57805b488ebd",
+      "via_net": "GND",
+      "pad_ref": "J1",
+      "pad_no": "39",
+      "pad_net": "GND",
+      "layer": "F.Paste",
+      "xy_mm": [
+        11.9214,
+        36.9813
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2202,
+      "drill_to_pad_mm": 0.2202,
+      "via": "daf170d1-8182-4b62-a170-c7334f6f8f04",
+      "via_net": "GND",
+      "pad_ref": "J1",
+      "pad_no": "25",
+      "pad_net": "GND",
+      "layer": "F.Paste",
+      "xy_mm": [
+        29.7015,
+        37.2862
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2213,
+      "drill_to_pad_mm": 0.2213,
+      "via": "2fdbb75f-f96c-404e-9713-91ae61007c1d",
+      "via_net": "GND",
+      "pad_ref": "J1",
+      "pad_no": "6",
+      "pad_net": "GND",
+      "layer": "F.Paste",
+      "xy_mm": [
+        53.0905,
+        42.7626
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2232,
+      "drill_to_pad_mm": 0.2232,
+      "via": "4e86d4a0-fcd6-4a6c-8c99-9ad09f8b4585",
+      "via_net": "RGB_DATA",
+      "pad_ref": "R40",
+      "pad_no": "",
+      "pad_net": "",
+      "layer": "B.Paste",
+      "xy_mm": [
+        18.2,
+        34.55
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.225,
+      "drill_to_pad_mm": 0.225,
+      "via": "37d1c5c3-04bc-484b-8520-064ea40ddb2b",
+      "via_net": "GND",
+      "pad_ref": "J7",
+      "pad_no": "2",
+      "pad_net": "GND",
+      "layer": "F.Paste",
+      "xy_mm": [
+        40.4924,
+        18.0908
+      ]
+    },
+    {
+      "drill_paste_gap_mm": 0.2254,
+      "drill_to_pad_mm": 0.2254,
+      "via": "a3109912-7c8f-4585-80e7-039af27b152c",
+      "via_net": "GND",
+      "pad_ref": "J6",
+      "pad_no": "MP",
+      "pad_net": "GND",
+      "layer": "F.Paste",
+      "xy_mm": [
+        47.4,
+        19.45
+      ]
+    }
+  ],
+  "method": "nominal native pad copper shape; binary distance ~0.0005 mm; excludes manufacturing tolerances and paste expansion"
+}

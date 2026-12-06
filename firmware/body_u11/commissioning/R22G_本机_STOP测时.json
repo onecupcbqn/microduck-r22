@@ -1,0 +1,1 @@
+{"servo_ids": [14, 15], "battery_adc": {"gain_ppm": 997661, "offset_counts": 0}, "servo_adc": {"gain_ppm": 1000726, "offset_counts": 0}, "boost": null, "verified_stop_reply_us": 4000, "verified_final_poweroff": false}

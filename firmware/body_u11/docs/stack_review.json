@@ -1,0 +1,16 @@
+{
+  "C011F4": {
+    "all_compiler_frame_sizes_summed": 984,
+    "largest_single": 264,
+    "records": 39,
+    "reservation": 2048,
+    "scope": "Per-function compiler records; interrupt stacking, callback composition and real high-water mark must still be verified."
+  },
+  "C011F4_BENCH": {
+    "all_compiler_frame_sizes_summed": 260,
+    "largest_single": 72,
+    "records": 17,
+    "reservation": 2048,
+    "scope": "Per-function compiler records; interrupt stacking, callback composition and real high-water mark must still be verified."
+  }
+}

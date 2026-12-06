@@ -1,0 +1,8 @@
+2026-12-05T16:20:18 DEBUG stlink_fs_win32.c: Looking for chip description files in C:\Users\Administrator\AppData\Local\Microduck\R22G-Pose\releases\fd6c2fa806fe\sttools\share\stlink\config\chips
+BAD_PAGES_BEFORE [2, 3, 4, 5]
+PAGE 2 try 0 rc 4294967295 ok False ['2026-12-05T16:20:25 ERROR common_flash.c: Invalid flash address', '2026-12-05T16:20:25 ERROR common_flash.c: Flash programming error: 0x00000080']
+PAGE 2 try 1 rc 4294967295 ok False ['2026-12-05T16:20:32 ERROR common_flash.c: Invalid flash address', '2026-12-05T16:20:32 ERROR common_flash.c: Flash programming error: 0x00000080']
+PAGE 2 try 2 rc 4294967295 ok False ['2026-12-05T16:20:39 ERROR common_flash.c: Invalid flash address', '2026-12-05T16:20:39 ERROR common_flash.c: Flash programming error: 0x00000080']
+Traceback (most recent call last):
+  File "<stdin>", line 78, in <module>
+RuntimeError: page 2 failed 3 times

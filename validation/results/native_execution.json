@@ -1,0 +1,166 @@
+[
+  {
+    "id": "body6_stored",
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "drc",
+      "--format",
+      "json",
+      "--schematic-parity",
+      "--severity-all",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/body6_stored.json",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/body6/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "seconds": 4.733,
+    "log": "logs/body6_stored.log",
+    "violations": 2,
+    "unconnected": 0,
+    "parity": 0,
+    "status": "MATCHES_EXISTING_SW1_EXCEPTIONS"
+  },
+  {
+    "id": "body6_refilled",
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "drc",
+      "--format",
+      "json",
+      "--schematic-parity",
+      "--severity-all",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/body6_refilled.json",
+      "--refill-zones",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/body6/body_R22G.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "seconds": 7.17,
+    "log": "logs/body6_refilled.log",
+    "violations": 2,
+    "unconnected": 0,
+    "parity": 0,
+    "status": "MATCHES_EXISTING_SW1_EXCEPTIONS"
+  },
+  {
+    "id": "body6_erc",
+    "command": [
+      "kicad-cli",
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "--severity-all",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/body6_erc.json",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/body6/body_R22G.kicad_sch"
+    ],
+    "exit_code": 0,
+    "seconds": 0.51,
+    "log": "logs/body6_erc.log",
+    "violations": 0,
+    "types": [],
+    "status": "PASS"
+  },
+  {
+    "id": "body6_netlist",
+    "command": [
+      "kicad-cli",
+      "sch",
+      "export",
+      "netlist",
+      "--format",
+      "kicadxml",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/body6.xml",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/body6/body_R22G.kicad_sch"
+    ],
+    "exit_code": 0,
+    "seconds": 0.447,
+    "log": "logs/body6_netlist.log"
+  },
+  {
+    "id": "extension4_stored",
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "drc",
+      "--format",
+      "json",
+      "--schematic-parity",
+      "--severity-all",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/extension4_stored.json",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/extension4/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "seconds": 1.592,
+    "log": "logs/extension4_stored.log",
+    "violations": 0,
+    "unconnected": 0,
+    "parity": 0,
+    "status": "PASS"
+  },
+  {
+    "id": "extension4_refilled",
+    "command": [
+      "kicad-cli",
+      "pcb",
+      "drc",
+      "--format",
+      "json",
+      "--schematic-parity",
+      "--severity-all",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/extension4_refilled.json",
+      "--refill-zones",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/extension4/V13_extension_board.kicad_pcb"
+    ],
+    "exit_code": 0,
+    "seconds": 1.925,
+    "log": "logs/extension4_refilled.log",
+    "violations": 0,
+    "unconnected": 0,
+    "parity": 0,
+    "status": "PASS"
+  },
+  {
+    "id": "extension4_erc",
+    "command": [
+      "kicad-cli",
+      "sch",
+      "erc",
+      "--format",
+      "json",
+      "--severity-all",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/extension4_erc.json",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/extension4/V13_extension_board.kicad_sch"
+    ],
+    "exit_code": 0,
+    "seconds": 0.429,
+    "log": "logs/extension4_erc.log",
+    "violations": 0,
+    "types": [],
+    "status": "PASS"
+  },
+  {
+    "id": "extension4_netlist",
+    "command": [
+      "kicad-cli",
+      "sch",
+      "export",
+      "netlist",
+      "--format",
+      "kicadxml",
+      "-o",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/results/extension4.xml",
+      "/home/ubuntu/.t3/projects/project/microduck/dual_board_validation_20261111/inputs/extension4/V13_extension_board.kicad_sch"
+    ],
+    "exit_code": 0,
+    "seconds": 0.395,
+    "log": "logs/extension4_netlist.log"
+  }
+]

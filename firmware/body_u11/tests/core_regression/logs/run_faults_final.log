@@ -1,0 +1,24 @@
+PASS wrong source cannot acquire lease or bypass MCU stop gate 
+PASS wrong destination cannot acquire lease or bypass MCU stop gate 
+PASS short grant cannot acquire lease or bypass MCU stop gate 
+PASS small duration cannot acquire lease or bypass MCU stop gate 
+PASS large duration cannot acquire lease or bypass MCU stop gate 
+PASS wrong version cannot acquire lease or bypass MCU stop gate 
+PASS old v1 grant payload cannot acquire lease or bypass MCU stop gate 
+PASS future receipt cannot acquire lease or bypass MCU stop gate 
+PASS legacy POLL cannot acquire lease or bypass MCU stop gate 
+PASS stale granted frame uses captured timestamps and is rejected 
+PASS READY/ACK cannot authorize countdown before all15 MCU stop transactions 
+PASS request_sent is marked only after actual report drain/OE release, without waiting for READY 5340
+PASS host movement defaults off without reply-window qualification 
+PASS UART error latches inhibit; new grant cannot silently clear error 
+PASS native RX buffer overflow remains bounded and cannot authorize cut 
+PASS failed TX drain inhibits subsequent native/status TX instead of assuming OE released 
+PASS expired grant after main-service stall produces no late body TX 
+PASS MCU native stop and granted-window deadlines survive32bit microsecond wrap 
+PASS first stop at exact microsecond zero is a valid timestamp, not an uninitialized sentinel 
+PASS false reply-time qualification is exposed by overlapping late native ACKs {'collisions': 1, 'status': 3}
+PASS lost lease response without qualification faults visibly and preserves common rail unqualified late-reply window
+PASS all single-bit grant corruptions reject bus ownership 224
+PASS failed/unqualified startup leaves wrapper callbacks inert instead of dereferencing an absent hub 
+RESULT 23 23

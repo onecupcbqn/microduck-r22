@@ -1,0 +1,205 @@
+{
+  "checked_utc": "2026-11-26T15:36:09+00:00",
+  "target": "R22G U11 STM32C011F4U6, UID and lifecycle flash signature matched",
+  "core_before": "debug halted, 20 repeated samples at seq=229501 ticks=463356",
+  "recovery": "stlink_run; reset of tick and sample counters was observed; cause not determined; no flash write",
+  "samples": 16,
+  "seq_range": [
+    87,
+    896
+  ],
+  "sys_mV": [
+    7488,
+    7503.0,
+    7517
+  ],
+  "servo_mV": [
+    7066,
+    7080.0,
+    7090
+  ],
+  "enable_levels": [
+    0
+  ],
+  "core_halted": [
+    false
+  ],
+  "raw": [
+    {
+      "t0": 183,
+      "seq": 87,
+      "stamp": 187,
+      "t1": 197,
+      "bat": 7508,
+      "servo": 7090,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 292,
+      "seq": 141,
+      "stamp": 296,
+      "t1": 305,
+      "bat": 7507,
+      "servo": 7080,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 401,
+      "seq": 194,
+      "stamp": 406,
+      "t1": 415,
+      "bat": 7498,
+      "servo": 7071,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 510,
+      "seq": 249,
+      "stamp": 514,
+      "t1": 524,
+      "bat": 7503,
+      "servo": 7075,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 618,
+      "seq": 303,
+      "stamp": 621,
+      "t1": 632,
+      "bat": 7517,
+      "servo": 7089,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 727,
+      "seq": 357,
+      "stamp": 731,
+      "t1": 741,
+      "bat": 7494,
+      "servo": 7080,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 836,
+      "seq": 411,
+      "stamp": 840,
+      "t1": 850,
+      "bat": 7507,
+      "servo": 7080,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 945,
+      "seq": 465,
+      "stamp": 948,
+      "t1": 958,
+      "bat": 7512,
+      "servo": 7090,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1054,
+      "seq": 519,
+      "stamp": 1057,
+      "t1": 1067,
+      "bat": 7503,
+      "servo": 7085,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1162,
+      "seq": 573,
+      "stamp": 1165,
+      "t1": 1176,
+      "bat": 7498,
+      "servo": 7075,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1271,
+      "seq": 628,
+      "stamp": 1276,
+      "t1": 1285,
+      "bat": 7488,
+      "servo": 7066,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1380,
+      "seq": 682,
+      "stamp": 1384,
+      "t1": 1394,
+      "bat": 7512,
+      "servo": 7085,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1490,
+      "seq": 735,
+      "stamp": 1493,
+      "t1": 1503,
+      "bat": 7498,
+      "servo": 7080,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1599,
+      "seq": 789,
+      "stamp": 1602,
+      "t1": 1612,
+      "bat": 7503,
+      "servo": 7080,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1707,
+      "seq": 842,
+      "stamp": 1712,
+      "t1": 1721,
+      "bat": 7494,
+      "servo": 7075,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    },
+    {
+      "t0": 1816,
+      "seq": 896,
+      "stamp": 1820,
+      "t1": 1829,
+      "bat": 7493,
+      "servo": 7071,
+      "flags": 65792,
+      "en": 0,
+      "halted": false
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+
+Note: Compatibility modes selected: ps
+
+
+Circuit: rgb passive path; ideal 5v pulses, not ws2812 chip model
+
+Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+drive                                        0
+data                                         0
+vdrv#branch                                  0
+
+
+No. of Data Rows : 10102
+ meas tran tr_10_90 trig v(data) val=.5 rise=1 targ v(data) val=4.5 rise=1 failed!
+
+ meas tran high_70_width trig v(data) val=3.5 rise=1 targ v(data) val=3.5 fall=1 failed!
+
+ngspice-42 done
+
+STDERR:
+Using SPARSE 1.3 as Direct Linear Solver
+
+Error: measure  tr_10_90  trig(TARG) : out of interval
+
+Error: measure  high_70_width  trig(TRIG) : out of interval

@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "ExtensionV13") (type "KiCad") (uri "${KIPRJMOD}/ExtensionV13.kicad_sym") (options "") (descr "Project circuit symbols")))

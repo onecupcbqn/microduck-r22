@@ -1,0 +1,262 @@
+(footprint "FP_D20"
+(version 20241229)
+(generator "pcbnew")
+		(layer "F.Cu")
+		(descr "SOD-882, DFN1006-2, body 1.0 x 0.6 x 0.48mm, pitch 0.65mm, https://assets.nexperia.com/documents/package-information/SOD882.pdf")
+		(tags "Diode SOD882 DFN1006-2")
+		(property "Reference" "D20"
+			(at 0 -1.35 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cd11e6bd-f687-46b4-861d-ae5e5b98bafa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "PESD5V0S1UL"
+			(at 0 1.35 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8946030-5d7b-4b03-974e-e027d1c22f99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "538eb704-0b11-4d39-a82e-928b17c9b455")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96c66871-8afe-4a9a-b1ac-97d9ea31a0b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "PESD5V0S1UL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "62d87743-6f00-4d67-a9c7-bca1fdc5f50a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.8 -0.6)
+			(end -0.8 0.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "a8d02665-7e37-4ab8-8182-353f300ac5f1")
+		)
+		(fp_line
+			(start -0.8 -0.6)
+			(end 0.8 -0.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e7e834e4-bec7-481d-acaa-39946bd5048a")
+		)
+		(fp_line
+			(start 0.8 -0.6)
+			(end 0.8 0.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "829aea70-25de-4457-a64c-b8d8ec71a28b")
+		)
+		(fp_line
+			(start 0.8 0.6)
+			(end -0.8 0.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e412d033-77ea-4776-a198-6719eca467d4")
+		)
+		(fp_line
+			(start -0.5 -0.3)
+			(end 0.5 -0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "980a4e0e-b003-41d0-b98a-54030242c0ef")
+		)
+		(fp_line
+			(start -0.5 0.3)
+			(end -0.5 -0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "7929272d-0f49-4e7a-8195-6535522cb365")
+		)
+		(fp_line
+			(start -0.15 0)
+			(end -0.3 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d139cba4-2d83-4127-8ae5-57aba24d7451")
+		)
+		(fp_line
+			(start -0.15 0)
+			(end 0.15 0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "99d27950-4e79-4fa6-94e6-2913ea9a4223")
+		)
+		(fp_line
+			(start -0.15 0.2)
+			(end -0.15 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "3fe82bbf-d2e5-43a8-8bbf-89b361a2c94f")
+		)
+		(fp_line
+			(start 0.15 -0.2)
+			(end -0.15 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "739b675e-a927-4aaa-b150-c727eb0ecc83")
+		)
+		(fp_line
+			(start 0.15 0)
+			(end 0.3 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "f9fe1bee-5b44-42cf-95f9-2d2aa00b128b")
+		)
+		(fp_line
+			(start 0.15 0.2)
+			(end 0.15 -0.2)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "110d7dae-2637-4510-bf16-67fbcefedb4a")
+		)
+		(fp_line
+			(start 0.5 -0.3)
+			(end 0.5 0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "2b7f6a22-5944-4f00-84c7-e9390264d5e3")
+		)
+		(fp_line
+			(start 0.5 0.3)
+			(end -0.5 0.3)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "07f522fc-fe12-4ca9-a297-d5cd61c65be3")
+		)
+		(fp_text user "${REFERENCE}"
+			(at -0.127 -1.35 0)
+			(layer "F.Fab")
+			(uuid "bc46cab3-ce25-42d0-af08-e0f9df79c13b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" smd rect
+			(at -0.35 0)
+			(size 0.3 0.6)
+			(layers "F.Paste")
+			(solder_paste_margin -0.05)
+			(uuid "bf874af9-87bc-417e-9944-a6c6f45d4614")
+		)
+		(pad "" smd rect
+			(at 0.35 0)
+			(size 0.3 0.6)
+			(layers "F.Paste")
+			(solder_paste_margin -0.05)
+			(uuid "d22e28bb-9435-40db-ab83-739eb14da140")
+		)
+		(pad "1" smd rect
+			(at -0.35 0)
+			(size 0.4 0.7)
+			(layers "F.Cu" "F.Mask")
+			(solder_paste_margin -0.05)
+			(uuid "c6376f70-4002-4ee4-bba6-60d7b0defab2")
+		)
+		(pad "2" smd rect
+			(at 0.35 0)
+			(size 0.4 0.7)
+			(layers "F.Cu" "F.Mask")
+			(solder_paste_margin -0.05)
+			(uuid "e610e7ce-3d2d-4c27-93a8-8c643defb51f")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/kicad/Diode_SMD.3dshapes/D_SOD-882.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
